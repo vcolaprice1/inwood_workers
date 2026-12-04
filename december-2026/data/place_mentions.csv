@@ -1,0 +1,601 @@
+﻿node_id,source,row,role,raw_place,uncertain
+D0001,Moggio,6,birth,Verzegnis,False
+D0002,Moggio,6,death,Udine,False
+D0003,Moggio,7,birth,Moggio,False
+D0004,Moggio,7,death,Fiume,False
+D0003,Moggio,8,birth,Moggio,False
+D0003,Moggio,8,residence,Moggio,False
+D0005,Moggio,8,death,Dogna,False
+D0003,Moggio,9,birth,Moggio,False
+D0006,Moggio,9,death,Magnano in Riviera,False
+D0003,Moggio,10,birth,Moggio,False
+D0007,Moggio,10,death,Graz,False
+D0003,Moggio,11,birth,Moggio,False
+D0008,Moggio,11,death,Arnoldstein,False
+D0003,Moggio,12,birth,Moggio,False
+D0009,Moggio,12,death,Hieflau,False
+D0003,Moggio,13,birth,Moggio,False
+D0010,Moggio,13,death,Žlobin,False
+D0003,Moggio,14,birth,Moggio,False
+D0011,Moggio,14,death,Medzilaborce,False
+D0003,Moggio,15,birth,Moggio,False
+D0012,Moggio,15,death,Klagenfurt,False
+D0003,Moggio,16,birth,Moggio,False
+D0013,Moggio,16,death,Versbichl,False
+D0003,Moggio,17,birth,Moggio,False
+D0012,Moggio,17,death,Klagenfurt,False
+D0003,Moggio,18,birth,Moggio,False
+D0014,Moggio,18,death,Trasaghis,False
+D0003,Moggio,19,birth,Moggio,False
+D0015,Moggio,19,death,Vordernberg,False
+D0003,Moggio,20,birth,Moggio,False
+D0016,Moggio,20,residence,Moggio di Sotto,False
+D0017,Moggio,20,death,Venezia,False
+D0003,Moggio,21,birth,Moggio,False
+D0003,Moggio,21,residence,Moggio,False
+D0005,Moggio,21,death,Dogna,False
+D0003,Moggio,22,birth,Moggio,False
+D0003,Moggio,22,residence,Moggio,False
+D0003,Moggio,22,death,Moggio,False
+D0003,Moggio,23,birth,Moggio,False
+D0018,Moggio,23,death,Bad Goisern am Hallstättersee,False
+D0003,Moggio,24,birth,Moggio,False
+D0019,Moggio,24,death,Sibiu,False
+D0003,Moggio,25,birth,Moggio,False
+D0020,Moggio,25,death,Amaro,False
+D0003,Moggio,26,birth,Moggio,False
+D0021,Moggio,26,death,Tainach,False
+D0022,Moggio,27,birth,Monteforte Alpone,False
+D0003,Moggio,27,residence,Moggio,False
+D0020,Moggio,27,death,Amaro,False
+D0003,Moggio,28,birth,Moggio,False
+D0023,Moggio,28,death,Murau,False
+D0003,Moggio,29,birth,Moggio,False
+D0024,Moggio,29,death,Udine,False
+D0025,Moggio,30,birth,Dordolla,False
+D0026,Moggio,30,death,Pontebba,False
+D0027,Moggio,31,birth,Collelongo,False
+D0003,Moggio,31,residence,Moggio,False
+D0024,Moggio,31,death,Udine,False
+D0003,Moggio,32,birth,Moggio,False
+D0003,Moggio,32,residence,Moggio,False
+D0017,Moggio,32,death,Venezia,False
+D0003,Moggio,33,birth,Moggio,False
+D0003,Moggio,33,residence,Moggio,False
+D0017,Moggio,33,death,Venezia,False
+D0003,Moggio,34,birth,Moggio,False
+D0028,Moggio,34,residence,Pordenone,False
+D0029,Moggio,34,death,Polcenigo,False
+D0003,Moggio,35,birth,Moggio,False
+D0030,Moggio,35,death,Ostbach,True
+D0003,Moggio,36,birth,Moggio,False
+D0031,Moggio,36,death,Bruckmühl,False
+D0003,Moggio,37,birth,Moggio,False
+D0032,Moggio,37,death,Celje,False
+D0003,Moggio,38,birth,Moggio,False
+D0033,Moggio,38,death,Landl,False
+D0003,Moggio,39,birth,Moggio,False
+D0034,Moggio,39,death,Pleolye,True
+D0003,Moggio,40,birth,Moggio,False
+D0024,Moggio,40,death,Udine,False
+D0003,Moggio,41,birth,Moggio,False
+D0035,Moggio,41,death,Zoločiv,False
+D0003,Moggio,42,birth,Moggio,False
+D0036,Moggio,42,death,Schloßberg,False
+D0003,Moggio,43,birth,Moggio,False
+D0024,Moggio,43,death,Udine,False
+D0003,Moggio,44,birth,Moggio,False
+D0037,Moggio,44,death,Knittelfeld,False
+D0003,Moggio,45,birth,Moggio,False
+D0038,Moggio,45,death,Steinakirchen am Forst,False
+D0003,Moggio,46,birth,Moggio,False
+D0039,Moggio,46,death,Feldkirchen in Kärnten,False
+D0003,Moggio,47,birth,Moggio,False
+D0040,Moggio,47,death,Sofia,False
+D0003,Moggio,48,birth,Moggio,False
+D0041,Moggio,48,death,Erlau,False
+D0003,Moggio,49,birth,Moggio,False
+D0042,Moggio,49,residence,Caserta,False
+D0043,Moggio,49,death,Caserta,False
+D0003,Moggio,50,birth,Moggio,False
+D0044,Moggio,50,death,Važec,False
+D0003,Moggio,51,birth,Moggio,False
+D0003,Moggio,51,residence,Moggio,False
+D0045,Moggio,51,death,Chiusaforte,False
+D0025,Moggio,52,birth,Dordolla,False
+D0046,Moggio,52,death,Malborghetto,False
+D0003,Moggio,53,birth,Moggio,False
+D0047,Moggio,53,death,Aflenz Kurort,False
+D0003,Moggio,54,birth,Moggio,False
+D0048,Moggio,54,death,Pontafel,False
+D0003,Moggio,55,birth,Moggio,False
+D0049,Moggio,55,death,Schela Cladovei,False
+D0003,Moggio,56,birth,Moggio,False
+D0050,Moggio,56,death,Neuhaus,False
+D0003,Moggio,57,birth,Moggio,False
+D0051,Moggio,57,death,Feistritz im Rosental,False
+D0003,Moggio,58,birth,Moggio,False
+D0052,Moggio,58,death,Ouled Rahmoune,False
+D0053,Moggio,59,birth,Chiusaforte,False
+D0003,Moggio,59,residence,Moggio,False
+D0024,Moggio,59,death,Udine,False
+D0003,Moggio,60,birth,Moggio,False
+D0054,Moggio,60,death,Fluntern,False
+D0003,Moggio,61,birth,Moggio,False
+D0055,Moggio,61,death,Bilek,True
+D0003,Moggio,62,birth,Moggio,False
+D0056,Moggio,62,death,Kapfenberg,False
+D0003,Moggio,63,birth,Moggio,False
+D0057,Moggio,63,death,Gräbern-Prebl,False
+D0003,Moggio,64,birth,Moggio,False
+D0058,Moggio,64,death,Leutschach an der Weinstraße,False
+D0003,Moggio,65,birth,Moggio,False
+D0059,Moggio,65,death,Sankt Marein im Mürztal,False
+D0003,Moggio,66,birth,Moggio,False
+D0060,Moggio,66,death,Trofaiach,False
+D0003,Moggio,67,birth,Moggio,False
+D0024,Moggio,67,death,Udine,False
+D0003,Moggio,68,birth,Moggio,False
+D0061,Moggio,68,death,Miskolc,False
+D0003,Moggio,69,birth,Moggio,False
+D0062,Moggio,69,death,Leoben,False
+D0063,Moggio,70,birth,Finkenstein am Faaker See,False
+D0063,Moggio,70,residence,Finkenstein am Faaker See,False
+D0064,Moggio,70,death,Finkenstein am Faaker See,False
+D0003,Moggio,71,birth,Moggio,False
+D0024,Moggio,71,death,Udine,False
+D0053,Moggio,72,birth,Chiusaforte,False
+D0003,Moggio,72,residence,Moggio,False
+D0065,Moggio,72,death,Tiffen,False
+D0003,Moggio,73,birth,Moggio,False
+D0066,Moggio,73,death,Čačak,True
+D0003,Moggio,74,birth,Moggio,False
+D0003,Moggio,74,residence,Moggio,False
+D0005,Moggio,74,death,Dogna,False
+D0003,Moggio,75,birth,Moggio,False
+D0067,Moggio,75,death,Bučač,False
+D0003,Moggio,76,birth,Moggio,False
+D0068,Moggio,76,death,Mürzzuschlag,False
+D0069,Moggio,77,birth,Wurchern,False
+D0070,Moggio,77,death,Radlje ob Dravi,False
+D0003,Moggio,78,birth,Moggio,False
+D0003,Moggio,78,residence,Moggio,False
+D0071,Moggio,78,death,Laipacco,False
+D0003,Moggio,79,birth,Moggio,False
+D0072,Moggio,79,death,Muscoli,False
+D0003,Moggio,80,birth,Moggio,False
+D0073,Moggio,80,death,Spittal an der Drau,False
+D0074,Moggio,81,birth,Catania,False
+D0003,Moggio,81,residence,Moggio,False
+D0024,Moggio,81,death,Udine,False
+D0003,Moggio,82,birth,Moggio,False
+D0075,Moggio,82,death,Brăila,False
+D0003,Moggio,83,birth,Moggio,False
+D0076,Moggio,83,death,Savok,True
+D0003,Moggio,84,birth,Moggio,False
+D0065,Moggio,84,death,Tiffen,False
+D0003,Moggio,85,birth,Moggio,False
+D0077,Moggio,85,death,Železná Ruda,False
+D0003,Moggio,86,birth,Moggio,False
+D0007,Moggio,86,death,Graz,False
+D0003,Moggio,87,birth,Moggio,False
+D0004,Moggio,87,death,Fiume,False
+D0003,Moggio,88,birth,Moggio,False
+D0078,Moggio,88,death,Wolfsberg,False
+D0003,Moggio,89,birth,Moggio,False
+D0079,Moggio,89,death,Gemona del Friuli,False
+D0003,Moggio,90,birth,Moggio,False
+D0080,Moggio,90,death,Massaua,False
+D0003,Moggio,91,birth,Moggio,False
+D0024,Moggio,91,death,Udine,False
+D0003,Moggio,92,birth,Moggio,False
+D0081,Moggio,92,death,Počitelj,False
+D0003,Moggio,93,birth,Moggio,False
+D0082,Moggio,93,death,San Daniele del Friuli,False
+D0003,Moggio,94,birth,Moggio,False
+D0083,Moggio,94,death,Deutschlandsberg,False
+D0003,Moggio,95,birth,Moggio,False
+D0025,Moggio,95,residence,Dordolla,False
+D0026,Moggio,95,death,Pontebba,False
+D0003,Moggio,96,birth,Moggio,False
+D0016,Moggio,96,residence,Moggio di Sotto,False
+D0017,Moggio,96,death,Venezia,False
+D0003,Moggio,97,birth,Moggio,False
+D0084,Moggio,97,death,Portogruaro,False
+D0003,Moggio,98,birth,Moggio,False
+D0024,Moggio,98,death,Udine,False
+D0003,Moggio,99,birth,Moggio,False
+D0007,Moggio,99,death,Graz,False
+D0003,Moggio,100,birth,Moggio,False
+D0007,Moggio,100,death,Graz,False
+D0003,Moggio,101,birth,Moggio,False
+D0050,Moggio,101,death,Neuhaus,False
+D0003,Moggio,102,birth,Moggio,False
+D0065,Moggio,102,death,Tiffen,False
+D0003,Moggio,103,birth,Moggio,False
+D0065,Moggio,103,death,Tiffen,False
+D0003,Moggio,104,birth,Moggio,False
+D0065,Moggio,104,death,Tiffen,False
+D0003,Moggio,105,birth,Moggio,False
+D0065,Moggio,105,death,Tiffen,False
+D0003,Moggio,106,birth,Moggio,False
+D0085,Moggio,106,death,Jambol,False
+D0003,Moggio,107,birth,Moggio,False
+D0086,Moggio,107,death,Târgu Jiu,False
+D0003,Moggio,108,birth,Moggio,False
+D0003,Moggio,108,residence,Moggio,False
+D0087,Moggio,108,death,Caporiacco,False
+D0003,Moggio,109,birth,Moggio,False
+D0012,Moggio,109,death,Klagenfurt,False
+D0088,Moggio,110,birth,Ovedasso,False
+D0089,Moggio,110,death,Segnacco,False
+D0003,Moggio,111,birth,Moggio,False
+D0040,Moggio,111,death,Sofia,False
+D0003,Moggio,112,birth,Moggio,False
+D0003,Moggio,112,residence,Moggio,False
+D0020,Moggio,112,death,Amaro,False
+D0003,Moggio,113,birth,Moggio,False
+D0090,Moggio,113,death,Caneva,False
+D0003,Moggio,114,birth,Moggio,False
+D0012,Moggio,114,death,Klagenfurt,False
+D0003,Moggio,115,birth,Moggio,False
+D0091,Moggio,115,death,Metnitz,False
+D0003,Moggio,116,birth,Moggio,False
+D0092,Moggio,116,death,Chiavenna,False
+D0003,Moggio,117,birth,Moggio,False
+D0060,Moggio,117,death,Trofaiach,False
+D0003,Moggio,118,birth,Moggio,False
+D0093,Moggio,118,death,Kanesberg,True
+D0003,Moggio,119,birth,Moggio,False
+D0094,Moggio,119,death,Fidenza,False
+D0095,Moggio,120,birth,Sofia,False
+D0040,Moggio,120,death,Sofia,False
+D0003,Moggio,121,birth,Moggio,False
+D0096,Moggio,121,death,Daruvar,False
+D0003,Moggio,122,birth,Moggio,False
+D0097,Moggio,122,death,Resiutta,False
+D0003,Moggio,123,birth,Moggio,False
+D0098,Moggio,123,death,Bruck an der Mur,False
+D0003,Moggio,124,birth,Moggio,False
+D0099,Moggio,124,death,Aussel,True
+D0003,Moggio,125,residence,Moggio,False
+D0064,Moggio,125,death,Finkenstein am Faaker See,False
+D0003,Moggio,126,birth,Moggio,False
+D0100,Moggio,126,death,Costanza,False
+D0003,Moggio,127,birth,Moggio,False
+D0026,Moggio,127,death,Pontebba,False
+D0003,Moggio,128,birth,Moggio,False
+D0101,Moggio,128,death,Giaffa,False
+D0003,Moggio,129,birth,Moggio,False
+D0007,Moggio,129,death,Graz,False
+D0102,Moggio,130,birth,Caneva,False
+D0003,Moggio,130,residence,Moggio,False
+D0103,Moggio,130,death,Tolmezzo,False
+D0104,Moggio,131,birth,Kappel,False
+D0003,Moggio,131,residence,Moggio,False
+D0012,Moggio,131,death,Klagenfurt,False
+D0003,Moggio,132,birth,Moggio,False
+D0105,Moggio,132,death,Asmara,False
+D0003,Moggio,133,birth,Moggio,False
+D0086,Moggio,133,death,Târgu Jiu,False
+D0003,Moggio,134,birth,Moggio,False
+D0106,Moggio,134,death,Atene,False
+D0003,Moggio,135,birth,Moggio,False
+D0107,Moggio,135,death,Ptuj,False
+D0003,Moggio,136,birth,Moggio,False
+D0079,Moggio,136,death,Gemona del Friuli,False
+D0003,Moggio,137,birth,Moggio,False
+D0070,Moggio,137,death,Radlje ob Dravi,False
+D0088,Moggio,138,birth,Ovedasso,False
+D0003,Moggio,138,residence,Moggio,False
+D0097,Moggio,138,death,Resiutta,False
+D0003,Moggio,139,birth,Moggio,False
+D0108,Moggio,139,death,Glarona,False
+D0003,Moggio,140,birth,Moggio,False
+D0109,Moggio,140,residence,Riesbach,False
+D0110,Moggio,140,death,Zurigo,False
+D0003,Moggio,141,birth,Moggio,False
+D0012,Moggio,141,death,Klagenfurt,False
+D0003,Moggio,142,birth,Moggio,False
+D0111,Moggio,142,death,Obodnica Donja,False
+D0003,Moggio,143,birth,Moggio,False
+D0112,Moggio,143,residence,San Daniele del Friuli,False
+D0082,Moggio,143,death,San Daniele del Friuli,False
+D0003,Moggio,144,birth,Moggio,False
+D0113,Moggio,144,death,Bucarest,False
+D0003,Moggio,145,birth,Moggio,False
+D0114,Moggio,145,residence,Venzone,False
+D0115,Moggio,145,death,Venzone,False
+D0003,Moggio,146,birth,Moggio,False
+D0040,Moggio,146,death,Sofia,False
+D0003,Moggio,150,birth,Moggio,False
+D0110,Moggio,150,death,Zurigo,False
+D0003,Moggio,151,birth,Moggio,False
+D0116,Moggio,151,death,Feldkirchen,False
+D0003,Moggio,152,birth,Moggio,False
+D0116,Moggio,152,death,Feldkirchen,False
+D0003,Moggio,153,birth,Moggio,False
+D0117,Moggio,153,death,Villach,False
+D0003,Moggio,154,birth,Moggio,False
+D0118,Moggio,154,death,Lamia,False
+D0003,Moggio,155,birth,Moggio,False
+D0003,Moggio,155,residence,Moggio,False
+D0119,Moggio,155,death,Zammelsberg,False
+D0003,Moggio,156,birth,Moggio,False
+D0120,Moggio,156,death,Krumpendorf am Wörthersee,False
+D0003,Moggio,157,birth,Moggio,False
+D0079,Moggio,157,residence,Gemona,False
+D0079,Moggio,157,death,Gemona,False
+D0121,Moggio,158,birth,Hart bei Graz,False
+D0122,Moggio,158,death,Waltendorf,False
+D0003,Moggio,159,birth,Moggio,False
+D0123,Moggio,159,death,Schalkendorf,False
+D0003,Moggio,160,birth,Moggio,False
+D0124,Moggio,160,death,Edessa,False
+D0003,Moggio,161,birth,Moggio,False
+D0125,Moggio,161,death,Klein St. Paul,False
+D0003,Moggio,162,birth,Moggio,False
+D0126,Moggio,162,death,Foggia,False
+D0003,Moggio,163,birth,Moggio,False
+D0110,Moggio,163,death,Zurigo,False
+D0003,Moggio,166,birth,Moggio,False
+D0127,Moggio,166,death,Thörl,False
+D0003,Moggio,167,birth,Moggio,False
+D0125,Moggio,167,death,Klein St. Paul,False
+D0003,Moggio,168,birth,Moggio,False
+D0024,Moggio,168,death,Udine,False
+D0128,Moggio,169,birth,Resiutta,False
+D0003,Moggio,169,residence,Moggio,False
+D0117,Moggio,169,death,Villacco,False
+D0003,Moggio,170,birth,Moggio,False
+D0129,Moggio,170,death,Perasto,False
+D0003,Moggio,171,birth,Moggio,False
+D0106,Moggio,171,death,Atene,False
+D0003,Moggio,172,birth,Moggio,False
+D0079,Moggio,172,death,Gemona,False
+D0003,Moggio,173,birth,Moggio,False
+D0130,Moggio,173,death,Campolaro,False
+D0003,Moggio,174,birth,Moggio,False
+D0012,Moggio,174,death,Klagenfurt,False
+D0003,Moggio,175,birth,Moggio,False
+D0106,Moggio,175,death,Atene,False
+D0003,Moggio,176,birth,Moggio,False
+D0131,Moggio,176,death,Bihać,False
+D0003,Moggio,177,birth,Moggio,False
+D0132,Moggio,177,death,Genova,False
+D0133,Moggio,178,birth,Resia,False
+D0003,Moggio,178,residence,Moggio,False
+D0024,Moggio,178,death,Udine,False
+D0003,Moggio,179,birth,Moggio,False
+D0134,Moggio,179,death,Niš,False
+D0003,Moggio,180,birth,Moggio,False
+D0135,Moggio,180,death,Istanbul,False
+D0003,Moggio,181,birth,Moggio,False
+D0136,Moggio,181,death,Tunisi,False
+D0088,Moggio,182,birth,Ovedasso,False
+D0137,Moggio,182,death,Bela Voda,False
+D0138,Moggio,183,birth,Pontecurone,False
+D0139,Moggio,183,death,Lissone,False
+D0003,Moggio,184,birth,Moggio,False
+D0140,Moggio,184,death,Braunau am Inn,False
+D0079,Moggio,185,birth,Gemona,False
+D0003,Moggio,185,residence,Moggio,False
+D0141,Moggio,185,death,Pezmata,True
+D0003,Moggio,186,birth,Moggio,False
+D0142,Moggio,186,death,Ebersdorf,False
+D0003,Moggio,187,birth,Moggio,False
+D0143,Moggio,187,death,Burgruine Prägrad,False
+D0003,Moggio,188,birth,Moggio,False
+D0144,Moggio,188,death,Tschwarzen,False
+D0145,Moggio,189,birth,Pernegg an der Mur,False
+D0146,Moggio,189,death,Pernegg an der Mur,False
+D0003,Moggio,190,birth,Moggio,False
+D0003,Moggio,190,residence,Moggio,False
+D0147,Moggio,190,death,Venzon,False
+D0003,Moggio,191,birth,Moggio,False
+D0148,Moggio,191,death,Heilbronn,False
+D0003,Moggio,192,birth,Moggio,False
+D0045,Moggio,192,death,Chiusaforte,False
+D0003,Moggio,193,birth,Moggio,False
+D0149,Moggio,193,death,Scheifling,False
+D0003,Moggio,194,birth,Moggio,False
+D0150,Moggio,194,death,Ruse,False
+D0003,Moggio,195,birth,Moggio,False
+D0012,Moggio,195,death,Klagenfurt,False
+D0151,Moggio,196,birth,Limberg,False
+D0152,Moggio,196,death,Sankt Urban,False
+D0003,Moggio,197,birth,Moggio,False
+D0153,Moggio,197,death,Kirchbach,False
+D0003,Moggio,198,birth,Moggio,False
+D0154,Moggio,198,death,Langenwang,False
+D0003,Moggio,199,birth,Moggio,False
+D0155,Moggio,199,death,Dřevěné Mlýny,False
+D0003,Moggio,200,birth,Moggio,False
+D0156,Moggio,200,death,Mengeš,False
+D0003,Moggio,201,birth,Moggio,False
+D0007,Moggio,201,death,Graz,False
+D0003,Moggio,202,birth,Moggio,False
+D0157,Moggio,202,death,Rottenmann,False
+D0003,Moggio,203,birth,Moggio,False
+D0158,Moggio,203,death,Pakrac,False
+D0003,Moggio,204,birth,Moggio,False
+D0065,Moggio,204,death,Tiffen,False
+D0003,Moggio,205,birth,Moggio,False
+D0065,Moggio,205,death,Tiffen,False
+D0003,Moggio,206,birth,Moggio,False
+D0117,Moggio,206,death,Villacco,False
+D0159,Moggio,207,birth,Košaki,False
+D0003,Moggio,207,residence,Moggio,False
+D0160,Moggio,207,death,Maribor,False
+D0003,Moggio,208,birth,Moggio,False
+D0116,Moggio,208,death,Feldkirchen,False
+D0161,Moggio,209,birth,Glanegg,True
+D0162,Moggio,209,death,Glanegg,True
+D0003,Moggio,210,birth,Moggio,False
+D0163,Moggio,210,death,Judendorf,False
+D0003,Moggio,211,birth,Moggio,False
+D0164,Moggio,211,death,Ansee,True
+D0003,Moggio,212,birth,Moggio,False
+D0165,Moggio,212,death,Abbazia,False
+D0003,Moggio,213,birth,Moggio,False
+D0165,Moggio,213,death,Abbazia,False
+D0003,Moggio,214,birth,Moggio,False
+D0166,Moggio,214,death,Resistencia,False
+D0003,Moggio,215,birth,Moggio,False
+D0150,Moggio,215,death,Ruse,False
+D0003,Moggio,216,birth,Moggio,False
+D0079,Moggio,216,residence,Gemona,False
+D0079,Moggio,216,death,Gemona,False
+D0167,Moggio,217,birth,Bucarest,False
+D0113,Moggio,217,death,Bucarest,False
+D0168,Moggio,218,birth,Sarajevo,False
+D0169,Moggio,218,death,Sarajevo,False
+D0003,Moggio,219,birth,Moggio,False
+D0168,Moggio,219,residence,Sarajevo,False
+D0169,Moggio,219,death,Sarajevo,False
+D0003,Moggio,220,birth,Moggio,False
+D0111,Moggio,220,death,Obodnica Donja,False
+D0003,Moggio,221,birth,Moggio,False
+D0170,Moggio,221,death,Vitez,False
+D0003,Moggio,222,birth,Moggio,False
+D0169,Moggio,222,death,Sarajevo,False
+D0003,Moggio,223,birth,Moggio,False
+D0131,Moggio,223,death,Bihać,False
+D0003,Moggio,224,birth,Moggio,False
+D0111,Moggio,224,death,Obodnica Donja,False
+D0003,Moggio,225,birth,Moggio,False
+D0171,Moggio,225,death,Offenburg,True
+D0003,Moggio,226,birth,Moggio,False
+D0098,Moggio,226,death,Bruck an der Mur,False
+D0003,Moggio,227,birth,Moggio,False
+D0024,Moggio,227,death,Udine,False
+D0003,Moggio,228,birth,Moggio,False
+D0172,Moggio,228,death,Pöls,False
+D0026,Transylvania,2,origin,"Pontebba, Province of Udine, Italy",False
+D0173,Transylvania,2,workplace_or_residence,"Gelencze–Fűrésztelep (Zernyefűrész), Háromszék County, Austria-Hungary",False
+D0173,Transylvania,3,origin,"Gelencze–Fűrésztelep, Háromszék County, Austria-Hungary",False
+D0026,Transylvania,4,origin,"Pontebba, Province of Udine, Italy",False
+D0173,Transylvania,4,workplace_or_residence,"Gelencze–Fűrésztelep (Zernyefűrész), Háromszék County, Austria-Hungary",False
+D0173,Transylvania,5,origin,"Gelencze in colonia comitis Mikes (Zernyefűrész), Háromszék County, Austria-Hungary",False
+D0026,Transylvania,6,origin,"Pontebba, Province of Udine, Italy",False
+D0173,Transylvania,6,workplace_or_residence,"Gelencze–Fűrésztelep (Zernyefűrész), Háromszék County, Austria-Hungary",False
+D0026,Transylvania,7,origin,"Pontebba, Province of Udine, Italy",False
+D0173,Transylvania,7,workplace_or_residence,"Gelencze–Fűrésztelep (Zernyefűrész), Háromszék County, Austria-Hungary",False
+D0173,Transylvania,8,origin,"Gelencze–Fűrésztelep (Zernyefűrész), Háromszék County, Austria-Hungary",False
+D0173,Transylvania,9,origin,"Gelencze–Fűrésztelep (Zernyefűrész), Háromszék County, Austria-Hungary",False
+D0026,Transylvania,10,origin,"Pontebba, Province of Udine, Italy",False
+D0173,Transylvania,10,workplace_or_residence,"Gelencze–Fűrésztelep (Zernyefűrész), Háromszék County, Austria-Hungary",False
+D0003,Transylvania,11,origin,"Moggio Udinese, Italy",False
+D0173,Transylvania,11,workplace_or_residence,"Gelencze–Fűrésztelep (Zernyefűrész), Háromszék County, Austria-Hungary",False
+D0173,Transylvania,12,origin,"Gelencze–Fűrésztelep (Zernyefűrész), Háromszék County, Austria-Hungary",False
+D0173,Transylvania,13,origin,"Gelencze in colonia comitis Mikes (Zernyefűrész), Háromszék County, Austria-Hungary",False
+D0173,Transylvania,14,origin,"Gelencze–Gróf Mikes telep (Zernyefűrész), Háromszék County, Austria-Hungary",False
+D0173,Transylvania,15,origin,"Gelencze–Fűrésztelep (Zernyefűrész), Háromszék County, Austria-Hungary",False
+D0026,Transylvania,16,origin,"Pontebba, Province of Udine, Italy (note: a reference to the Tolmezzo district – located in Carinthia, Austria-Hungary – appears, although the Austrian part of Pontebba, known as Pontafel, would have belonged to the Tarvis district).",False
+D0173,Transylvania,16,workplace_or_residence,"Gelencze–Fűrésztelep (Zernyefűrész), Háromszék County, Austria-Hungary",False
+D0026,Transylvania,17,origin,"Pontebba, Province of Udine, Italy",False
+D0173,Transylvania,17,workplace_or_residence,"Gelencze–Fűrésztelep (Zernyefűrész), Háromszék County, Austria-Hungary",False
+D0173,Transylvania,18,origin,"Gelencze–Fűrésztelep (Zernyefűrész), Háromszék County, Austria-Hungary",False
+D0005,Transylvania,19,origin,"Dogna, Province of Udine, Italy",False
+D0173,Transylvania,19,workplace_or_residence,"Gelencze–Gőzfűrésztelep (Zernyefűrész), Háromszék County, Austria-Hungary",False
+D0174,Transylvania,20,workplace_or_residence,"Szászsebes/Sebeș, Sibiu county, Austria-Hungary",False
+D0173,Transylvania,21,workplace_or_residence,"Gelencze–Zernyetelep (Zernyefűrész), Háromszék County, Austria-Hungary",False
+D0026,Transylvania,22,origin,"Pontebba, Province of Udine, Italy",False
+D0173,Transylvania,22,workplace_or_residence,"Gelencze in colonia Mikesiana (Zernyefűrész), Háromszék County, Austria-Hungary",False
+D0005,Transylvania,23,origin,"Dogna, Province of Udine, Italy",False
+D0175,Transylvania,23,workplace_or_residence,"Gelence - Putna (Mikestelep), Háromszék County, Austria-Hungary",False
+D0005,Transylvania,24,origin,"Dogna, Province of Udine, Italy",False
+D0173,Transylvania,24,workplace_or_residence,"Gelencze–Fűrésztelep (Zernyefűrész), Háromszék County, Austria-Hungary",False
+D0005,Transylvania,25,origin,"Dogna, Province of Udine, Italy",False
+D0173,Transylvania,25,workplace_or_residence,"Gelencze–Fűrésztelep (Zernyefűrész), Háromszék County, Austria-Hungary",False
+D0176,Transylvania,26,origin,"Terni de Sopra, Province of Udine, Italy",False
+D0175,Transylvania,26,workplace_or_residence,"Gelencze – Putnahavas (Mikestelep), Háromszék County, Austria-Hungary",False
+D0176,Transylvania,27,origin,"Terni de Sopra, Province of Udine, Italy",False
+D0175,Transylvania,27,workplace_or_residence,"Gelencze – Putnahavas (Mikestelep), Háromszék County, Austria-Hungary",False
+D0175,Transylvania,28,origin,"Gelencze – Putnahavas (Mikestelep), Háromszék County, Austria-Hungary",False
+D0026,Transylvania,29,origin,"Pontebba, Province of Udine, Italy",False
+D0175,Transylvania,29,workplace_or_residence,"Gelencze – Putnahavas (Mikestelep), Háromszék County, Austria-Hungary",False
+D0026,Transylvania,30,origin,"Pontebba, Province of Udine, Italy",False
+D0175,Transylvania,30,workplace_or_residence,"Gelencze – Putnahavas (Mikestelep), Háromszék County, Austria-Hungary",False
+D0026,Transylvania,31,origin,"Pontebba, Province of Udine, Italy",False
+D0175,Transylvania,31,workplace_or_residence,"Gelencze – Putnahavas (Mikestelep), Háromszék County, Austria-Hungary",False
+D0175,Transylvania,32,origin,"Gelencze – Putnatelep (Mikestelep), Háromszék County, Austria-Hungary",False
+D0175,Transylvania,33,origin,"Gelencze – Mikesputnatelep (Mikestelep), Háromszék County, Austria-Hungary",False
+D0175,Transylvania,34,origin,"Gelencze – Mikesputnatelep (Mikestelep), Háromszék County, Austria-Hungary",False
+D0026,Transylvania,35,origin,"Pontebba, Province of Udine, Italy",False
+D0175,Transylvania,35,workplace_or_residence,"Gelencze – Putnatelep (Mikestelep), Háromszék County, Austria-Hungary",False
+D0173,Transylvania,36,origin,"Gelence – Zernyetelep (Zernyefűrész), Háromszék County, Austria-Hungary",False
+D0177,Transylvania,37,origin,"Kufstein–Wörgl, Tyrol, Austria-Hungary",False
+D0178,Transylvania,37,workplace_or_residence,"Nagytalmács factory site, Sibiu County, Austria-Hungary",False
+D0178,Transylvania,38,origin,"Nagytalmács factory site, Sibiu County, Austria-Hungary",False
+D0179,Transylvania,39,origin,"Santa Giustina, Province of Belluno, Italy",False
+D0178,Transylvania,39,workplace_or_residence,"Nagytalmács factory site, Sibiu County, Austria-Hungary",False
+D0178,Transylvania,40,origin,"Nagytalmács factory site, Sibiu County, Austria-Hungary",False
+D0178,Transylvania,41,origin,"Nagytalmács factory site, Sibiu County, Austria-Hungary",False
+D0180,Transylvania,42,origin,"Fuenno/Fügen/Fuegen?, Tyrol, Austria-Hungary",True
+D0178,Transylvania,42,workplace_or_residence,"Nagytalmács factory site, Sibiu County, Austria-Hungary",False
+D0178,Transylvania,43,workplace_or_residence,"Nagytalmács factory site, Sibiu County, Austria-Hungary",False
+D0178,Transylvania,44,origin,"Nagytalmács factory site, Sibiu County, Austria-Hungary",False
+D0181,Transylvania,45,origin,"Felsőbánya, Szatmár County, Austria-Hungary",False
+D0005,Transylvania,46,origin,"Dogna, Province of Udine, Italy",False
+D0178,Transylvania,46,workplace_or_residence,"Nagytalmács factory site, Sibiu County, Austria-Hungary",False
+D0178,Transylvania,47,origin,"Nagytalmács factory site, Sibiu County, Austria-Hungary",False
+D0182,Transylvania,48,origin,"Montaione, Province of Florence, Italy",False
+D0178,Transylvania,48,workplace_or_residence,"Nagytalmács factory site, Sibiu County, Austria-Hungary",False
+D0178,Transylvania,49,origin,"Nagytalmács factory site, Sibiu County, Austria-Hungary",False
+D0183,Transylvania,50,origin,"Milan, Italy",False
+D0178,Transylvania,50,workplace_or_residence,"Nagytalmács factory site, Sibiu County, Austria-Hungary",False
+D0178,Transylvania,51,workplace_or_residence,"Nagytalmács factory site, Sibiu County, Austria-Hungary",False
+D0184,Transylvania,52,origin,"Longarone, Province of Belluno, Italy",False
+D0178,Transylvania,52,workplace_or_residence,"Nagytalmács factory site, Sibiu County, Austria-Hungary",False
+D0178,Transylvania,53,workplace_or_residence,"Nagytalmács factory site, Sibiu County, Austria-Hungary",False
+D0178,Transylvania,54,workplace_or_residence,"Nagytalmács factory site, Sibiu County, Austria-Hungary",False
+D0185,Transylvania,55,workplace_or_residence,"Riuszád (Rîul Sadului), Sibiu County, Austria-Hungary",False
+D0185,Transylvania,56,workplace_or_residence,"Riuszád (Rîul Sadului), Sibiu County, Austria-Hungary",False
+D0186,Transylvania,57,origin,"Paluzza, Province of Udine, Italy",False
+D0185,Transylvania,57,workplace_or_residence,"Riuszád (Rîul Sadului), Sibiu County, Austria-Hungary",False
+D0005,Transylvania,58,origin,"Dogna, Province of Udine, Italy",False
+D0187,Transylvania,58,workplace_or_residence,"Resinár (Rășinari)-Riuszád (Rîul Sadului) no. 175, Sibiu County, Austria-Hungary",False
+D0188,Transylvania,59,origin,"""Guggio"", Province of ""Aveno"" (reading uncertain), Italy",True
+D0189,Transylvania,59,workplace_or_residence,"Vesztény II. district, Sibiu County, Austria-Hungary",False
+D0190,Transylvania,60,origin,"Socchieve (recorded as ""Svechieve""), Province of Udine, Italy",False
+D0185,Transylvania,60,workplace_or_residence,"Riuszád (Rîul Sadului), Sibiu County, Austria-Hungary",False
+D0191,Transylvania,61,origin,"Socchieve?, Province of Udine, Italy",True
+D0192,Transylvania,61,workplace_or_residence,"Riuszád (Rîul Sadului)?, Sibiu County, Austria-Hungary",True
+D0193,Transylvania,62,origin,"Province of Belluno, Italy (recorded as ""Anozó"", possibly Auronzo di Cadore)",True
+D0185,Transylvania,62,workplace_or_residence,"Riuszád (Rîul Sadului), Sibiu County, Austria-Hungary",False
+D0194,Transylvania,63,origin,"Cerchio, Province of L'Aquila (today Abruzzo), Italy",False
+D0185,Transylvania,63,workplace_or_residence,"Riuszád (Rîul Sadului), Sibiu County, Austria-Hungary",False
+D0182,Transylvania,64,origin,"Montaione, Province of Florence, Italy",False
+D0189,Transylvania,64,workplace_or_residence,"Vesztény II. district, Sibiu County, Austria-Hungary",False
+D0178,Transylvania,65,workplace_or_residence,"Nagytalmács factory site, Sibiu County, Austria-Hungary",False
+D0026,Transylvania,66,origin,"Pontebba, Province of Udine, Italy",False
+D0185,Transylvania,66,workplace_or_residence,"Riuszád (Rîul Sadului), Sibiu County, Austria-Hungary",False
+D0005,Transylvania,67,origin,"Dogna, Province of Udine, Italy",False
+D0195,Transylvania,67,workplace_or_residence,"Riuszád (Rîul Sadului) - Balindru Mountain, Sibiu County, Austria-Hungary",False
+D0196,Transylvania,68,origin,"Province of Tyrol, Austria - Bis? perhaps Brixen/Bressanone (place name uncertain)",True
+D0197,Transylvania,68,workplace_or_residence,"Riuszád (Rîul Sadului) - Magura Mountain, Sibiu County, Austria-Hungary",False
+D0198,Transylvania,69,origin,"Cornedo Vicentino (recorded as Cernedo/Cornedo), Province of Vicenza, Italy",False
+D0185,Transylvania,69,workplace_or_residence,"Riuszád (Rîul Sadului), Sibiu County, Austria-Hungary",False
+D0199,Transylvania,70,workplace_or_residence,"Rîul Sadului, no. 145, Sibiu County, Romania",False
+D0185,Transylvania,71,workplace_or_residence,"newborn - Riuszád (Rîul Sadului), Sibiu County, Austria-Hungary",False
+D0185,Transylvania,72,workplace_or_residence,"newborn - Riuszád (Rîul Sadului), Bucsecs Mountain, Sibiu County, Austria-Hungary",False
+D0200,Transylvania,73,workplace_or_residence,"newborn - Cód, Part II – Ivántelep/Ivan Colony, Sibiu County, Austria-Hungary",False
+D0200,Transylvania,74,workplace_or_residence,"newborn - Cód, Part II, Sibiu County, Austria-Hungary",False
+D0185,Transylvania,75,workplace_or_residence,"newborn - Riuszád (Rîul Sadului), Sibiu County, Austria-Hungary",False
+D0185,Transylvania,76,workplace_or_residence,"newborn - Riuszád (Rîul Sadului), Sibiu County, Austria-Hungary",False
+D0201,Transylvania,77,workplace_or_residence,"Resinár (Rășinari) no. 129, Sibiu County, Austria-Hungary",False
+D0202,Transylvania,78,workplace_or_residence,"Czód (Sadu) no. 393, Sibiu County, Austria-Hungary",False
+D0202,Transylvania,79,workplace_or_residence,"newborn - Czód (Sadu) no. 393, Sibiu County, Austria-Hungary",False
+D0203,Transylvania,80,workplace_or_residence,"Czód (Sadu), Sibiu County, Austria-Hungary",False
+D0203,Transylvania,81,workplace_or_residence,"newborn - Czód (Sadu), Sibiu County, Austria-Hungary",False
+D0204,Transylvania,82,workplace_or_residence,"Czód (Sadu) no. 86, Sibiu County, Austria-Hungary",False
+D0205,Transylvania,83,workplace_or_residence,"Czód (Sadu) – Ivántelep/Ivan Colony, Sibiu County, Austria-Hungary",False
+D0206,Transylvania,84,workplace_or_residence,"10-month-old infant - Czód (Sadu) no. 156, Sibiu County, Austria-Hungary",False
+D0206,Transylvania,85,workplace_or_residence,"Czód (Sadu) no. 156, Sibiu County, Austria-Hungary (child's recorded address)",False
+D0207,Transylvania,86,origin,"Favaro, Province of Venezia, Italy (as recorded)",False
+D0208,Transylvania,86,workplace_or_residence,"Riuszád (Rîul Sadului) settlement, Sibiu County, Austria-Hungary",False
+D0209,Transylvania,87,workplace_or_residence,"4-month-old infant - Czód (Sadu) no. 212, Sibiu County, Austria-Hungary",False
+D0210,Transylvania,88,workplace_or_residence,"Vesztény (Veștem), Sibiu County, Romania",False
+D0210,Transylvania,89,workplace_or_residence,"newborn - Vesztény (Veștem), Sibiu County, Romania",False
+D0210,Transylvania,90,workplace_or_residence,"Vesztény (Veștem), no. 242, Sibiu County, Austria-Hungary",False

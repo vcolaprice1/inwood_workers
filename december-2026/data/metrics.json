@@ -1,0 +1,206 @@
+{
+  "All": {
+    "nodes": 375,
+    "directed_pairs": 383,
+    "typed_links": 383,
+    "weight": 612,
+    "weak_components": 20,
+    "largest_component": 335,
+    "density": 0.0027308377896613193,
+    "top": [
+      {
+        "place": "Pontebba",
+        "strength": 337
+      },
+      {
+        "place": "Moggio Udinese",
+        "strength": 183
+      },
+      {
+        "place": "Udine",
+        "strength": 60
+      },
+      {
+        "place": "Oțelu Roșu",
+        "strength": 17
+      },
+      {
+        "place": "Gemona del Friuli",
+        "strength": 15
+      },
+      {
+        "place": "Nădrag",
+        "strength": 13
+      },
+      {
+        "place": "Dogna",
+        "strength": 13
+      },
+      {
+        "place": "Zernyefűrész (Mikes factory colony)",
+        "strength": 12
+      },
+      {
+        "place": "Graz",
+        "strength": 10
+      },
+      {
+        "place": "Klagenfurt",
+        "strength": 9
+      }
+    ]
+  },
+  "Pontebba": {
+    "nodes": 224,
+    "directed_pairs": 216,
+    "typed_links": 216,
+    "weight": 373,
+    "weak_components": 13,
+    "largest_component": 198,
+    "density": 0.0043241511851377324,
+    "top": [
+      {
+        "place": "Pontebba",
+        "strength": 321
+      },
+      {
+        "place": "Udine",
+        "strength": 46
+      },
+      {
+        "place": "Oțelu Roșu",
+        "strength": 17
+      },
+      {
+        "place": "Nădrag",
+        "strength": 13
+      },
+      {
+        "place": "Gemona del Friuli",
+        "strength": 10
+      },
+      {
+        "place": "Petroșani",
+        "strength": 8
+      },
+      {
+        "place": "Pietratagliata",
+        "strength": 8
+      },
+      {
+        "place": "Tury Remety",
+        "strength": 7
+      },
+      {
+        "place": "Villach",
+        "strength": 7
+      },
+      {
+        "place": "Livezeni",
+        "strength": 6
+      }
+    ]
+  },
+  "Moggio": {
+    "nodes": 152,
+    "directed_pairs": 146,
+    "typed_links": 146,
+    "weight": 205,
+    "weak_components": 8,
+    "largest_component": 138,
+    "density": 0.006361101429069362,
+    "top": [
+      {
+        "place": "Moggio Udinese",
+        "strength": 180
+      },
+      {
+        "place": "Udine",
+        "strength": 14
+      },
+      {
+        "place": "Klagenfurt",
+        "strength": 8
+      },
+      {
+        "place": "Tiffen",
+        "strength": 8
+      },
+      {
+        "place": "Graz",
+        "strength": 6
+      },
+      {
+        "place": "Gemona del Friuli",
+        "strength": 5
+      },
+      {
+        "place": "Venezia",
+        "strength": 4
+      },
+      {
+        "place": "Sofia",
+        "strength": 4
+      },
+      {
+        "place": "Chiusaforte",
+        "strength": 4
+      },
+      {
+        "place": "Dogna",
+        "strength": 3
+      }
+    ]
+  },
+  "Transylvania": {
+    "nodes": 22,
+    "directed_pairs": 21,
+    "typed_links": 21,
+    "weight": 34,
+    "weak_components": 2,
+    "largest_component": 20,
+    "density": 0.045454545454545456,
+    "top": [
+      {
+        "place": "Pontebba",
+        "strength": 13
+      },
+      {
+        "place": "Zernyefűrész (Mikes factory colony)",
+        "strength": 12
+      },
+      {
+        "place": "Dogna",
+        "strength": 7
+      },
+      {
+        "place": "Mikestelep (Putna)",
+        "strength": 7
+      },
+      {
+        "place": "Nagytalmács factory site",
+        "strength": 6
+      },
+      {
+        "place": "Riuszád (Rîul Sadului)",
+        "strength": 5
+      },
+      {
+        "place": "Terni de Sopra",
+        "strength": 2
+      },
+      {
+        "place": "Montaione",
+        "strength": 2
+      },
+      {
+        "place": "Moggio Udinese",
+        "strength": 1
+      },
+      {
+        "place": "Kufstein–Wörgl",
+        "strength": 1
+      }
+    ]
+  }
+}

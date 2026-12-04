@@ -1,0 +1,186 @@
+﻿source,row,field,value,reason
+Moggio,35,S35,Ostbach,Source cell highlighted; retain for review
+Moggio,39,S39,Pleolye,Source cell highlighted; retain for review
+Moggio,61,S61,Bilek,Source cell highlighted; retain for review
+Moggio,61,V61,Repubblica Ceca,Source cell highlighted; retain for review
+Moggio,73,S73,Čačak,Source cell highlighted; retain for review
+Moggio,83,S83,Savok,Source cell highlighted; retain for review
+Moggio,83,T83,Galizia,Source cell highlighted; retain for review
+Moggio,118,S118,Kanesberg,Source cell highlighted; retain for review
+Moggio,121,J121,Di Gallo,Source cell highlighted; retain for review
+Moggio,124,S124,Aussel,Source cell highlighted; retain for review
+Moggio,125,birth/death,,Missing endpoint for birth-to-death relation
+Moggio,147,birth/death,,Missing endpoint for birth-to-death relation
+Moggio,148,birth/death,,Missing endpoint for birth-to-death relation
+Moggio,149,birth/death,,Missing endpoint for birth-to-death relation
+Moggio,164,D164,13/09/1894,Source cell highlighted; retain for review
+Moggio,164,birth/death,,Missing endpoint for birth-to-death relation
+Moggio,165,birth/death,,Missing endpoint for birth-to-death relation
+Moggio,185,S185,Pezmata,Source cell highlighted; retain for review
+Moggio,209,Q209,Glanegg,Source cell highlighted; retain for review
+Moggio,209,S209,Glanegg,Source cell highlighted; retain for review
+Moggio,211,S211,Ansee,Source cell highlighted; retain for review
+Moggio,225,S225,Offenburg,Source cell highlighted; retain for review
+Moggio,225,T225,Baden-Württemberg,Source cell highlighted; retain for review
+Moggio,225,U225,Friburgo in Brisgovia,Source cell highlighted; retain for review
+Moggio,225,V225,Germania,Source cell highlighted; retain for review
+Transylvania,2,date arrive/date leave,not recorded | not recorded,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,3,workplace_or_residence,newborn,"Biographical status, not a geographical destination"
+Transylvania,3,origin/destination,"Gelencze–Fűrésztelep, Háromszék County, Austria-Hungary -> newborn","Incomplete geographical pair; retained in mentions, excluded from edges"
+Transylvania,3,date arrive/date leave,1896 | not recorded,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,4,date arrive/date leave,not recorded | not recorded,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,5,workplace_or_residence,20-day-old newborn,"Biographical status, not a geographical destination"
+Transylvania,5,origin/destination,"Gelencze in colonia comitis Mikes (Zernyefűrész), Háromszék County, Austria-Hungary -> 20-day-old newborn","Incomplete geographical pair; retained in mentions, excluded from edges"
+Transylvania,5,date arrive/date leave,1895 | 1895,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,6,date arrive/date leave,not recorded | not recorded,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,7,date arrive/date leave,not recorded | not recorded,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,8,workplace_or_residence,newborn,"Biographical status, not a geographical destination"
+Transylvania,8,origin/destination,"Gelencze–Fűrésztelep (Zernyefűrész), Háromszék County, Austria-Hungary -> newborn","Incomplete geographical pair; retained in mentions, excluded from edges"
+Transylvania,8,date arrive/date leave,1897 | likely never left; on 30 October 1932 she became the wife of Stan Ștefan,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,9,workplace_or_residence,newborn,"Biographical status, not a geographical destination"
+Transylvania,9,origin/destination,"Gelencze–Fűrésztelep (Zernyefűrész), Háromszék County, Austria-Hungary -> newborn","Incomplete geographical pair; retained in mentions, excluded from edges"
+Transylvania,9,date arrive/date leave,1905 | not recorded,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,10,date arrive/date leave,not recorded | not recorded,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,11,date arrive/date leave,not recorded | not recorded,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,12,workplace_or_residence,newborn,"Biographical status, not a geographical destination"
+Transylvania,12,origin/destination,"Gelencze–Fűrésztelep (Zernyefűrész), Háromszék County, Austria-Hungary -> newborn","Incomplete geographical pair; retained in mentions, excluded from edges"
+Transylvania,12,date arrive/date leave,1895 | 1895,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,13,workplace_or_residence,one-day-old newborn,"Biographical status, not a geographical destination"
+Transylvania,13,origin/destination,"Gelencze in colonia comitis Mikes (Zernyefűrész), Háromszék County, Austria-Hungary -> one-day-old newborn","Incomplete geographical pair; retained in mentions, excluded from edges"
+Transylvania,13,date arrive/date leave,1895 | 1895,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,14,workplace_or_residence,newborn,"Biographical status, not a geographical destination"
+Transylvania,14,origin/destination,"Gelencze–Gróf Mikes telep (Zernyefűrész), Háromszék County, Austria-Hungary -> newborn","Incomplete geographical pair; retained in mentions, excluded from edges"
+Transylvania,14,date arrive/date leave,1897 | not recorded,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,15,workplace_or_residence,newborn,"Biographical status, not a geographical destination"
+Transylvania,15,origin/destination,"Gelencze–Fűrésztelep (Zernyefűrész), Háromszék County, Austria-Hungary -> newborn","Incomplete geographical pair; retained in mentions, excluded from edges"
+Transylvania,15,date arrive/date leave,1899 | not recorded,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,16,date arrive/date leave,not recorded | not recorded,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,17,date arrive/date leave,not recorded | not recorded,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,18,workplace_or_residence,newborn,"Biographical status, not a geographical destination"
+Transylvania,18,origin/destination,"Gelencze–Fűrésztelep (Zernyefűrész), Háromszék County, Austria-Hungary -> newborn","Incomplete geographical pair; retained in mentions, excluded from edges"
+Transylvania,18,date arrive/date leave,1904 | not recorded,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,19,date arrive/date leave,not recorded | not recorded,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,20,origin/destination,"not recorded -> Szászsebes/Sebeș, Sibiu county, Austria-Hungary","Incomplete geographical pair; retained in mentions, excluded from edges"
+Transylvania,20,date arrive/date leave,not recorded | not recorded,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,21,origin/destination,"not recorded -> Gelencze–Zernyetelep (Zernyefűrész), Háromszék County, Austria-Hungary","Incomplete geographical pair; retained in mentions, excluded from edges"
+Transylvania,21,date arrive/date leave,not recorded | not recorded,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,22,date arrive/date leave,not recorded | not recorded,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,23,date arrive/date leave,not recorded | 1905,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,24,date arrive/date leave,not recorded | not recorded,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,25,date arrive/date leave,not recorded | not recorded,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,26,date arrive/date leave,not recorded | not recorded,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,27,date arrive/date leave,not recorded | not recorded,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,28,workplace_or_residence,28-day-old newborn,"Biographical status, not a geographical destination"
+Transylvania,28,origin/destination,"Gelencze – Putnahavas (Mikestelep), Háromszék County, Austria-Hungary -> 28-day-old newborn","Incomplete geographical pair; retained in mentions, excluded from edges"
+Transylvania,28,date arrive/date leave,1910 | 1910,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,29,date arrive/date leave,not recorded | not recorded,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,30,date arrive/date leave,not recorded | not recorded,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,31,date arrive/date leave,not recorded | not recorded,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,32,workplace_or_residence,5-month-old infant,"Biographical status, not a geographical destination"
+Transylvania,32,origin/destination,"Gelencze – Putnatelep (Mikestelep), Háromszék County, Austria-Hungary -> 5-month-old infant","Incomplete geographical pair; retained in mentions, excluded from edges"
+Transylvania,32,date arrive/date leave,1910 | 1911,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,33,workplace_or_residence,young child,"Biographical status, not a geographical destination"
+Transylvania,33,origin/destination,"Gelencze – Mikesputnatelep (Mikestelep), Háromszék County, Austria-Hungary -> young child","Incomplete geographical pair; retained in mentions, excluded from edges"
+Transylvania,33,date arrive/date leave,not recorded | 1911,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,34,workplace_or_residence,16-month-old infant,"Biographical status, not a geographical destination"
+Transylvania,34,origin/destination,"Gelencze – Mikesputnatelep (Mikestelep), Háromszék County, Austria-Hungary -> 16-month-old infant","Incomplete geographical pair; retained in mentions, excluded from edges"
+Transylvania,34,date arrive/date leave,not recorded | 1911,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,35,date arrive/date leave,not recorded | 1911,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,36,workplace_or_residence,2-month-old infant,"Biographical status, not a geographical destination"
+Transylvania,36,origin/destination,"Gelence – Zernyetelep (Zernyefűrész), Háromszék County, Austria-Hungary -> 2-month-old infant","Incomplete geographical pair; retained in mentions, excluded from edges"
+Transylvania,36,date arrive/date leave,1917 | 1917,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,37,date arrive/date leave,not recorded | not recorded,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,38,workplace_or_residence,newborn,"Biographical status, not a geographical destination"
+Transylvania,38,origin/destination,"Nagytalmács factory site, Sibiu County, Austria-Hungary -> newborn","Incomplete geographical pair; retained in mentions, excluded from edges"
+Transylvania,38,date arrive/date leave,1909 | not recorded,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,39,date arrive/date leave,"not recorded | not recorded, but an entry dated 17 October 1936 contains information about his divorce from his second wife",Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,40,workplace_or_residence,newborn,"Biographical status, not a geographical destination"
+Transylvania,40,origin/destination,"Nagytalmács factory site, Sibiu County, Austria-Hungary -> newborn","Incomplete geographical pair; retained in mentions, excluded from edges"
+Transylvania,40,date arrive/date leave,1909 | not recorded,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,41,workplace_or_residence,newborn,"Biographical status, not a geographical destination"
+Transylvania,41,origin/destination,"Nagytalmács factory site, Sibiu County, Austria-Hungary -> newborn","Incomplete geographical pair; retained in mentions, excluded from edges"
+Transylvania,41,date arrive/date leave,1911 | not recorded,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,42,date arrive/date leave,not recorded | not recorded,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,43,origin/destination,"not recorded -> Nagytalmács factory site, Sibiu County, Austria-Hungary","Incomplete geographical pair; retained in mentions, excluded from edges"
+Transylvania,43,date arrive/date leave,not recorded | not recorded,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,44,workplace_or_residence,newborn,"Biographical status, not a geographical destination"
+Transylvania,44,origin/destination,"Nagytalmács factory site, Sibiu County, Austria-Hungary -> newborn","Incomplete geographical pair; retained in mentions, excluded from edges"
+Transylvania,44,date arrive/date leave,1914 | not recorded,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,45,workplace_or_residence,"Czód (1912); Nagytalmács factory site (1914), Sibiu County, Austria-Hungary",Multiple dated places: requires event-by-event transcription
+Transylvania,45,origin/destination,"Felsőbánya, Szatmár County, Austria-Hungary -> Czód (1912); Nagytalmács factory site (1914), Sibiu County, Austria-Hungary","Incomplete geographical pair; retained in mentions, excluded from edges"
+Transylvania,45,date arrive/date leave,not recorded | not recorded,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,46,date arrive/date leave,not recorded | not recorded,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,47,workplace_or_residence,newborn,"Biographical status, not a geographical destination"
+Transylvania,47,origin/destination,"Nagytalmács factory site, Sibiu County, Austria-Hungary -> newborn","Incomplete geographical pair; retained in mentions, excluded from edges"
+Transylvania,47,date arrive/date leave,1914 | not recorded,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,48,date arrive/date leave,not recorded | not recorded,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,49,workplace_or_residence,newborn,"Biographical status, not a geographical destination"
+Transylvania,49,origin/destination,"Nagytalmács factory site, Sibiu County, Austria-Hungary -> newborn","Incomplete geographical pair; retained in mentions, excluded from edges"
+Transylvania,49,date arrive/date leave,1915 | not recorded,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,50,date arrive/date leave,not recorded | 1913,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,51,origin/destination,"not recorded -> Nagytalmács factory site, Sibiu County, Austria-Hungary","Incomplete geographical pair; retained in mentions, excluded from edges"
+Transylvania,51,date arrive/date leave,not recorded | not recorded,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,52,date arrive/date leave,not recorded | not recorded,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,53,origin/destination,"not recorded -> Nagytalmács factory site, Sibiu County, Austria-Hungary","Incomplete geographical pair; retained in mentions, excluded from edges"
+Transylvania,53,date arrive/date leave,not recorded | not recorded,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,54,origin/destination,"not recorded -> Nagytalmács factory site, Sibiu County, Austria-Hungary","Incomplete geographical pair; retained in mentions, excluded from edges"
+Transylvania,54,date arrive/date leave,not recorded | not recorded,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,55,origin/destination,"not recorded -> Riuszád (Rîul Sadului), Sibiu County, Austria-Hungary","Incomplete geographical pair; retained in mentions, excluded from edges"
+Transylvania,55,date arrive/date leave,not recorded | 1909,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,56,origin/destination,"not recorded -> Riuszád (Rîul Sadului), Sibiu County, Austria-Hungary","Incomplete geographical pair; retained in mentions, excluded from edges"
+Transylvania,56,date arrive/date leave,not recorded | 1909,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,57,date arrive/date leave,not recorded | 1912,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,58,date arrive/date leave,not recorded | 1912,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,59,date arrive/date leave,not recorded | 1914,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,60,date arrive/date leave,not recorded | 1914,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,61,date arrive/date leave,not recorded | not recorded,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,62,date arrive/date leave,not recorded | not recorded,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,63,date arrive/date leave,not recorded | not recorded,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,64,date arrive/date leave,not recorded | not recorded,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,65,origin/destination,"not recorded -> Nagytalmács factory site, Sibiu County, Austria-Hungary","Incomplete geographical pair; retained in mentions, excluded from edges"
+Transylvania,65,date arrive/date leave,not recorded | not recorded,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,66,date arrive/date leave,not recorded | not recorded,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,67,date arrive/date leave,not recorded | not recorded,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,68,date arrive/date leave,not recorded | not recorded,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,69,date arrive/date leave,not recorded | not recorded,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,70,origin/destination,"not recorded -> Rîul Sadului, no. 145, Sibiu County, Romania","Incomplete geographical pair; retained in mentions, excluded from edges"
+Transylvania,70,date arrive/date leave,not recorded | not recorded,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,71,origin/destination,"not recorded -> newborn - Riuszád (Rîul Sadului), Sibiu County, Austria-Hungary","Incomplete geographical pair; retained in mentions, excluded from edges"
+Transylvania,71,date arrive/date leave,1911 | not recorded,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,72,origin/destination,"not recorded -> newborn - Riuszád (Rîul Sadului), Bucsecs Mountain, Sibiu County, Austria-Hungary","Incomplete geographical pair; retained in mentions, excluded from edges"
+Transylvania,72,date arrive/date leave,1912 | not recorded,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,73,origin/destination,"not recorded -> newborn - Cód, Part II – Ivántelep/Ivan Colony, Sibiu County, Austria-Hungary","Incomplete geographical pair; retained in mentions, excluded from edges"
+Transylvania,73,date arrive/date leave,1914 | not recorded,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,74,origin/destination,"not recorded -> newborn - Cód, Part II, Sibiu County, Austria-Hungary","Incomplete geographical pair; retained in mentions, excluded from edges"
+Transylvania,74,date arrive/date leave,1914 | not recorded,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,75,origin/destination,"not recorded -> newborn - Riuszád (Rîul Sadului), Sibiu County, Austria-Hungary","Incomplete geographical pair; retained in mentions, excluded from edges"
+Transylvania,75,date arrive/date leave,1915 | not recorded,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,76,origin/destination,"not recorded -> newborn - Riuszád (Rîul Sadului), Sibiu County, Austria-Hungary","Incomplete geographical pair; retained in mentions, excluded from edges"
+Transylvania,76,date arrive/date leave,1917 | not recorded,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,77,origin/destination,"not recorded -> Resinár (Rășinari) no. 129, Sibiu County, Austria-Hungary","Incomplete geographical pair; retained in mentions, excluded from edges"
+Transylvania,77,date arrive/date leave,not recorded | not recorded,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,78,origin/destination,"not recorded -> Czód (Sadu) no. 393, Sibiu County, Austria-Hungary","Incomplete geographical pair; retained in mentions, excluded from edges"
+Transylvania,78,date arrive/date leave,not recorded | not recorded,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,79,origin/destination,"not recorded -> newborn - Czód (Sadu) no. 393, Sibiu County, Austria-Hungary","Incomplete geographical pair; retained in mentions, excluded from edges"
+Transylvania,79,date arrive/date leave,1909 | not recorded,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,80,origin/destination,"not recorded -> Czód (Sadu), Sibiu County, Austria-Hungary","Incomplete geographical pair; retained in mentions, excluded from edges"
+Transylvania,80,date arrive/date leave,not recorded | not recorded,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,81,origin/destination,"not recorded -> newborn - Czód (Sadu), Sibiu County, Austria-Hungary","Incomplete geographical pair; retained in mentions, excluded from edges"
+Transylvania,81,date arrive/date leave,1912 | 1912,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,82,origin/destination,"not recorded -> Czód (Sadu) no. 86, Sibiu County, Austria-Hungary","Incomplete geographical pair; retained in mentions, excluded from edges"
+Transylvania,82,date arrive/date leave,not recorded | not recorded,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,83,origin/destination,"not recorded -> Czód (Sadu) – Ivántelep/Ivan Colony, Sibiu County, Austria-Hungary","Incomplete geographical pair; retained in mentions, excluded from edges"
+Transylvania,83,date arrive/date leave,not recorded | not recorded,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,84,origin/destination,"not recorded -> 10-month-old infant - Czód (Sadu) no. 156, Sibiu County, Austria-Hungary","Incomplete geographical pair; retained in mentions, excluded from edges"
+Transylvania,84,date arrive/date leave,not recorded | 1908,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,85,origin/destination,"not recorded -> Czód (Sadu) no. 156, Sibiu County, Austria-Hungary (child's recorded address)","Incomplete geographical pair; retained in mentions, excluded from edges"
+Transylvania,85,date arrive/date leave,not recorded | not recorded,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,86,date arrive/date leave,not recorded | 1909,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,87,origin/destination,"not recorded -> 4-month-old infant - Czód (Sadu) no. 212, Sibiu County, Austria-Hungary","Incomplete geographical pair; retained in mentions, excluded from edges"
+Transylvania,87,date arrive/date leave,1912 | 1912,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,88,origin/destination,"not recorded -> Vesztény (Veștem), Sibiu County, Romania","Incomplete geographical pair; retained in mentions, excluded from edges"
+Transylvania,88,date arrive/date leave,not recorded | not recorded,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,89,origin/destination,"not recorded -> newborn - Vesztény (Veștem), Sibiu County, Romania","Incomplete geographical pair; retained in mentions, excluded from edges"
+Transylvania,89,date arrive/date leave,1920 | not recorded,Date semantics require checking: births/deaths are not automatically arrivals/departures
+Transylvania,90,origin/destination,"not recorded -> Vesztény (Veștem), no. 242, Sibiu County, Austria-Hungary","Incomplete geographical pair; retained in mentions, excluded from edges"
+Transylvania,90,date arrive/date leave,not recorded | not recorded,Date semantics require checking: births/deaths are not automatically arrivals/departures

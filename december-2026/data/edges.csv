@@ -1,0 +1,467 @@
+﻿from,to,relation,source,weight,uncertain,refs
+P0001,P0013,birth_to_death,Pontebba,38,False,E00001
+P0001,P0084,birth_to_death,Pontebba,17,False,E00002
+P0001,P0007,birth_to_death,Pontebba,13,False,E00003
+P0001,P0052,birth_to_death,Pontebba,8,False,E00004
+P0001,P0034,birth_to_death,Pontebba,7,False,E00005
+P0001,P0029,birth_to_death,Pontebba,7,False,E00006
+P0001,P0162,birth_to_death,Pontebba,6,False,E00007
+P0001,P0102,birth_to_death,Pontebba,5,False,E00008
+P0007,P0007,birth_to_death,Pontebba,4,False,E00009
+P0001,P0108,birth_to_death,Pontebba,4,False,E00010
+P0001,P0119,birth_to_death,Pontebba,4,False,E00011
+P0001,P0095,birth_to_death,Pontebba,4,False,E00012
+P0001,P0230,birth_to_death,Pontebba,4,False,E00013
+P0001,P0147,birth_to_death,Pontebba,4,False,E00014
+P0162,P0162,birth_to_death,Pontebba,3,False,E00015
+P0001,P0053,birth_to_death,Pontebba,3,False,E00016
+P0001,P0117,birth_to_death,Pontebba,3,False,E00017
+P0001,P0076,birth_to_death,Pontebba,3,False,E00018
+P0001,P0080,birth_to_death,Pontebba,3,False,E00019
+P0001,P0030,birth_to_death,Pontebba,3,False,E00020
+P0001,P0024,birth_to_death,Pontebba,3,False,E00021
+P0001,P0015,birth_to_death,Pontebba,3,False,E00022
+P0001,P0045,birth_to_death,Pontebba,3,False,E00023
+P0001,P0189,birth_to_death,Pontebba,3,False,E00024
+P0001,P0046,birth_to_death,Pontebba,3,False,E00025
+P0001,P0170,birth_to_death,Pontebba,3,False,E00026
+P0001,P0207,birth_to_death,Pontebba,3,False,E00027
+P0201,P0202,birth_to_death,Pontebba,3,False,E00028
+P0013,P0013,birth_to_death,Pontebba,3,False,E00029
+P0004,P0004,birth_to_death,Pontebba,2,False,E00030
+P0143,P0114,birth_to_death,Pontebba,2,False,E00031
+P0084,P0084,birth_to_death,Pontebba,2,False,E00032
+P0001,P0081,birth_to_death,Pontebba,2,False,E00033
+P0001,P0026,birth_to_death,Pontebba,2,False,E00034
+P0001,P0004,birth_to_death,Pontebba,2,False,E00035
+P0001,P0141,birth_to_death,Pontebba,2,False,E00036
+P0001,P0208,birth_to_death,Pontebba,2,False,E00037
+P0001,P0104,birth_to_death,Pontebba,2,False,E00038
+P0001,P0071,birth_to_death,Pontebba,2,False,E00039
+P0001,P0008,birth_to_death,Pontebba,2,False,E00040
+P0001,P0125,birth_to_death,Pontebba,2,False,E00041
+P0001,P0033,birth_to_death,Pontebba,2,False,E00042
+P0001,P0146,birth_to_death,Pontebba,2,False,E00043
+P0001,P0057,birth_to_death,Pontebba,2,False,E00044
+P0001,P0220,birth_to_death,Pontebba,2,False,E00045
+P0001,P0157,birth_to_death,Pontebba,2,False,E00046
+P0001,P0107,birth_to_death,Pontebba,2,False,E00047
+P0001,P0171,birth_to_death,Pontebba,2,False,E00048
+P0001,P0183,birth_to_death,Pontebba,2,False,E00049
+P0001,P0041,birth_to_death,Pontebba,2,False,E00050
+P0001,P0016,birth_to_death,Pontebba,2,False,E00051
+P0001,P0037,birth_to_death,Pontebba,2,False,E00052
+P0133,P0134,birth_to_death,Pontebba,2,False,E00053
+P0140,P0102,birth_to_death,Pontebba,2,False,E00054
+P0060,P0239,birth_to_death,Pontebba,1,False,E00055
+P0060,P0061,birth_to_death,Pontebba,1,False,E00056
+P0203,P0023,birth_to_death,Pontebba,1,False,E00057
+P0185,P0186,birth_to_death,Pontebba,1,False,E00058
+P0204,P0206,birth_to_death,Pontebba,1,False,E00059
+P0149,P0149,birth_to_death,Pontebba,1,False,E00060
+P0228,P0228,birth_to_death,Pontebba,1,False,E00061
+P0248,P0013,birth_to_death,Pontebba,1,False,E00062
+P0068,P0069,birth_to_death,Pontebba,1,False,E00063
+P0210,P0211,birth_to_death,Pontebba,1,False,E00064
+P0135,P0136,birth_to_death,Pontebba,1,False,E00065
+P0187,P0013,birth_to_death,Pontebba,1,False,E00066
+P0052,P0013,birth_to_death,Pontebba,1,False,E00067
+P0091,P0092,birth_to_death,Pontebba,1,False,E00068
+P0142,P0104,birth_to_death,Pontebba,1,False,E00069
+P0215,P0013,birth_to_death,Pontebba,1,False,E00070
+P0218,P0004,birth_to_death,Pontebba,1,False,E00071
+P0192,P0192,birth_to_death,Pontebba,1,False,E00072
+P0075,P0213,birth_to_death,Pontebba,1,False,E00073
+P0075,P0074,birth_to_death,Pontebba,1,False,E00074
+P0031,P0032,birth_to_death,Pontebba,1,False,E00075
+P0076,P0076,birth_to_death,Pontebba,1,False,E00076
+P0212,P0013,birth_to_death,Pontebba,1,False,E00077
+P0206,P0206,birth_to_death,Pontebba,1,False,E00078
+P0246,P0235,birth_to_death,Pontebba,1,False,E00079
+P0034,P0207,birth_to_death,Pontebba,1,False,E00080
+P0047,P0149,birth_to_death,Pontebba,1,False,E00081
+P0047,P0209,birth_to_death,Pontebba,1,False,E00082
+P0047,P0052,birth_to_death,Pontebba,1,False,E00083
+P0047,P0144,birth_to_death,Pontebba,1,False,E00084
+P0047,P0110,birth_to_death,Pontebba,1,False,E00085
+P0047,P0095,birth_to_death,Pontebba,1,False,E00086
+P0047,P0064,birth_to_death,Pontebba,1,False,E00087
+P0047,P0048,birth_to_death,Pontebba,1,False,E00088
+P0001,P0235,birth_to_death,Pontebba,1,False,E00089
+P0001,P0224,birth_to_death,Pontebba,1,False,E00090
+P0001,P0121,birth_to_death,Pontebba,1,False,E00091
+P0001,P0222,birth_to_death,Pontebba,1,False,E00092
+P0001,P0111,birth_to_death,Pontebba,1,False,E00093
+P0001,P0180,birth_to_death,Pontebba,1,False,E00094
+P0001,P0149,birth_to_death,Pontebba,1,False,E00095
+P0001,P0221,birth_to_death,Pontebba,1,False,E00096
+P0001,P0023,birth_to_death,Pontebba,1,False,E00097
+P0001,P0106,birth_to_death,Pontebba,1,False,E00098
+P0001,P0022,birth_to_death,Pontebba,1,False,E00099
+P0001,P0191,birth_to_death,Pontebba,1,False,E00100
+P0001,P0158,birth_to_death,Pontebba,1,False,E00101
+P0001,P0093,birth_to_death,Pontebba,1,False,E00102
+P0001,P0044,birth_to_death,Pontebba,1,False,E00103
+P0001,P0036,birth_to_death,Pontebba,1,False,E00104
+P0001,P0136,birth_to_death,Pontebba,1,False,E00105
+P0001,P0129,birth_to_death,Pontebba,1,False,E00106
+P0001,P0156,birth_to_death,Pontebba,1,False,E00107
+P0001,P0113,birth_to_death,Pontebba,1,False,E00108
+P0001,P0217,birth_to_death,Pontebba,1,False,E00109
+P0001,P0038,birth_to_death,Pontebba,1,False,E00110
+P0001,P0231,birth_to_death,Pontebba,1,False,E00111
+P0001,P0094,birth_to_death,Pontebba,1,False,E00112
+P0001,P0009,birth_to_death,Pontebba,1,False,E00113
+P0001,P0161,birth_to_death,Pontebba,1,False,E00114
+P0001,P0098,birth_to_death,Pontebba,1,False,E00115
+P0001,P0005,birth_to_death,Pontebba,1,False,E00116
+P0001,P0059,birth_to_death,Pontebba,1,False,E00117
+P0001,P0089,birth_to_death,Pontebba,1,False,E00118
+P0001,P0164,birth_to_death,Pontebba,1,False,E00119
+P0001,P0018,birth_to_death,Pontebba,1,False,E00120
+P0001,P0101,birth_to_death,Pontebba,1,False,E00121
+P0001,P0139,birth_to_death,Pontebba,1,False,E00122
+P0001,P0021,birth_to_death,Pontebba,1,False,E00123
+P0001,P0006,birth_to_death,Pontebba,1,False,E00124
+P0001,P0039,birth_to_death,Pontebba,1,False,E00125
+P0001,P0179,birth_to_death,Pontebba,1,False,E00126
+P0001,P0232,birth_to_death,Pontebba,1,False,E00127
+P0001,P0103,birth_to_death,Pontebba,1,False,E00128
+P0001,P0152,birth_to_death,Pontebba,1,False,E00129
+P0001,P0154,birth_to_death,Pontebba,1,False,E00130
+P0001,P0122,birth_to_death,Pontebba,1,False,E00131
+P0001,P0099,birth_to_death,Pontebba,1,False,E00132
+P0001,P0072,birth_to_death,Pontebba,1,False,E00133
+P0001,P0148,birth_to_death,Pontebba,1,False,E00134
+P0001,P0109,birth_to_death,Pontebba,1,False,E00135
+P0001,P0112,birth_to_death,Pontebba,1,False,E00136
+P0001,P0035,birth_to_death,Pontebba,1,False,E00137
+P0001,P0105,birth_to_death,Pontebba,1,False,E00138
+P0001,P0178,birth_to_death,Pontebba,1,False,E00139
+P0001,P0150,birth_to_death,Pontebba,1,False,E00140
+P0001,P0100,birth_to_death,Pontebba,1,False,E00141
+P0001,P0040,birth_to_death,Pontebba,1,False,E00142
+P0001,P0063,birth_to_death,Pontebba,1,False,E00143
+P0001,P0197,birth_to_death,Pontebba,1,False,E00144
+P0001,P0151,birth_to_death,Pontebba,1,False,E00145
+P0001,P0168,birth_to_death,Pontebba,1,False,E00146
+P0001,P0145,birth_to_death,Pontebba,1,False,E00147
+P0001,P0233,birth_to_death,Pontebba,1,False,E00148
+P0001,P0225,birth_to_death,Pontebba,1,False,E00149
+P0001,P0190,birth_to_death,Pontebba,1,False,E00150
+P0001,P0245,birth_to_death,Pontebba,1,False,E00151
+P0001,P0166,birth_to_death,Pontebba,1,False,E00152
+P0001,P0090,birth_to_death,Pontebba,1,False,E00153
+P0001,P0070,birth_to_death,Pontebba,1,False,E00154
+P0001,P0251,birth_to_death,Pontebba,1,False,E00155
+P0001,P0219,birth_to_death,Pontebba,1,False,E00156
+P0001,P0019,birth_to_death,Pontebba,1,False,E00157
+P0001,P0116,birth_to_death,Pontebba,1,False,E00158
+P0001,P0001,birth_to_death,Pontebba,1,False,E00159
+P0001,P0194,birth_to_death,Pontebba,1,False,E00160
+P0001,P0250,birth_to_death,Pontebba,1,False,E00161
+P0001,P0061,birth_to_death,Pontebba,1,False,E00162
+P0001,P0042,birth_to_death,Pontebba,1,False,E00163
+P0001,P0028,birth_to_death,Pontebba,1,False,E00164
+P0001,P0073,birth_to_death,Pontebba,1,False,E00165
+P0001,P0017,birth_to_death,Pontebba,1,False,E00166
+P0001,P0176,birth_to_death,Pontebba,1,False,E00167
+P0001,P0078,birth_to_death,Pontebba,1,False,E00168
+P0001,P0252,birth_to_death,Pontebba,1,False,E00169
+P0001,P0198,birth_to_death,Pontebba,1,False,E00170
+P0001,P0062,birth_to_death,Pontebba,1,False,E00171
+P0001,P0114,birth_to_death,Pontebba,1,False,E00172
+P0001,P0128,birth_to_death,Pontebba,1,False,E00173
+P0001,P0132,birth_to_death,Pontebba,1,False,E00174
+P0001,P0054,birth_to_death,Pontebba,1,False,E00175
+P0001,P0002,birth_to_death,Pontebba,1,False,E00176
+P0001,P0077,birth_to_death,Pontebba,1,False,E00177
+P0001,P0003,birth_to_death,Pontebba,1,False,E00178
+P0001,P0067,birth_to_death,Pontebba,1,False,E00179
+P0001,P0097,birth_to_death,Pontebba,1,False,E00180
+P0001,P0193,birth_to_death,Pontebba,1,False,E00181
+P0001,P0223,birth_to_death,Pontebba,1,False,E00182
+P0001,P0155,birth_to_death,Pontebba,1,False,E00183
+P0001,P0174,birth_to_death,Pontebba,1,False,E00184
+P0001,P0163,birth_to_death,Pontebba,1,False,E00185
+P0001,P0244,birth_to_death,Pontebba,1,False,E00186
+P0001,P0177,birth_to_death,Pontebba,1,False,E00187
+P0001,P0184,birth_to_death,Pontebba,1,False,E00188
+P0001,P0043,birth_to_death,Pontebba,1,False,E00189
+P0001,P0086,birth_to_death,Pontebba,1,False,E00190
+P0001,P0079,birth_to_death,Pontebba,1,False,E00191
+P0001,P0056,birth_to_death,Pontebba,1,False,E00192
+P0001,P0025,birth_to_death,Pontebba,1,False,E00193
+P0001,P0049,birth_to_death,Pontebba,1,False,E00194
+P0001,P0173,birth_to_death,Pontebba,1,False,E00195
+P0001,P0181,birth_to_death,Pontebba,1,False,E00196
+P0001,P0066,birth_to_death,Pontebba,1,False,E00197
+P0001,P0096,birth_to_death,Pontebba,1,False,E00198
+P0001,P0138,birth_to_death,Pontebba,1,False,E00199
+P0001,P0014,birth_to_death,Pontebba,1,False,E00200
+P0001,P0050,birth_to_death,Pontebba,1,False,E00201
+P0001,P0200,birth_to_death,Pontebba,1,False,E00202
+P0001,P0055,birth_to_death,Pontebba,1,False,E00203
+P0001,P0118,birth_to_death,Pontebba,1,False,E00204
+P0001,P0082,birth_to_death,Pontebba,1,False,E00205
+P0001,P0115,birth_to_death,Pontebba,1,False,E00206
+P0001,P0012,birth_to_death,Pontebba,1,False,E00207
+P0001,P0020,birth_to_death,Pontebba,1,False,E00208
+P0001,P0175,birth_to_death,Pontebba,1,False,E00209
+P0001,P0227,birth_to_death,Pontebba,1,False,E00210
+P0001,P0087,birth_to_death,Pontebba,1,False,E00211
+P0001,P0126,birth_to_death,Pontebba,1,False,E00212
+P0001,P0083,birth_to_death,Pontebba,1,False,E00213
+P0051,P0013,birth_to_death,Pontebba,1,False,E00214
+P0061,P0013,birth_to_death,Pontebba,1,False,E00215
+P0073,P0074,birth_to_death,Pontebba,1,False,E00216
+P0247,P0013,birth_to_death,Pontebba,1,False,E00217
+P0030,P0030,birth_to_death,Pontebba,1,False,E00218
+P0236,P0237,birth_to_death,Pontebba,1,False,E00219
+P0159,P0160,birth_to_death,Pontebba,1,False,E00220
+P0159,P0229,birth_to_death,Pontebba,1,False,E00221
+P0010,P0011,birth_to_death,Pontebba,1,False,E00222
+P0010,P0027,birth_to_death,Pontebba,1,False,E00223
+P0226,P0163,birth_to_death,Pontebba,1,False,E00224
+P0167,P0168,birth_to_death,Pontebba,1,False,E00225
+P0240,P0242,birth_to_death,Pontebba,1,False,E00226
+P0130,P0132,birth_to_death,Pontebba,1,False,E00227
+P0147,P0147,birth_to_death,Pontebba,1,False,E00228
+P0029,P0029,birth_to_death,Pontebba,1,False,E00229
+P0234,P0235,birth_to_death,Pontebba,1,False,E00230
+P0102,P0102,birth_to_death,Pontebba,1,False,E00231
+P0083,P0083,birth_to_death,Pontebba,1,False,E00232
+P0254,P0013,birth_to_death,Moggio,1,False,Moggio row 6
+P0168,P0231,birth_to_death,Moggio,2,False,Moggio row 7;Moggio row 87
+P0168,P0004,birth_to_death,Moggio,3,False,Moggio row 8;Moggio row 21;Moggio row 74
+P0168,P0168,birth_to_residence,Moggio,12,False,Moggio row 8;Moggio row 21;Moggio row 22;Moggio row 32;Moggio row 33;Moggio row 51;Moggio row 74;Moggio row 78;Moggio row 108;Moggio row 112;Moggio row 155;Moggio row 190
+P0168,P0004,residence_to_death,Moggio,3,False,Moggio row 8;Moggio row 21;Moggio row 74
+P0168,P0255,birth_to_death,Moggio,1,False,Moggio row 9
+P0168,P0119,birth_to_death,Moggio,6,False,Moggio row 10;Moggio row 86;Moggio row 99;Moggio row 100;Moggio row 129;Moggio row 201
+P0168,P0256,birth_to_death,Moggio,1,False,Moggio row 11
+P0168,P0257,birth_to_death,Moggio,1,False,Moggio row 12
+P0168,P0258,birth_to_death,Moggio,1,False,Moggio row 13
+P0168,P0100,birth_to_death,Moggio,1,False,Moggio row 14
+P0168,P0122,birth_to_death,Moggio,7,False,Moggio row 15;Moggio row 17;Moggio row 109;Moggio row 114;Moggio row 141;Moggio row 174;Moggio row 195
+P0168,P0259,birth_to_death,Moggio,1,False,Moggio row 16
+P0168,P0260,birth_to_death,Moggio,1,False,Moggio row 18
+P0168,P0261,birth_to_death,Moggio,1,False,Moggio row 19
+P0168,P0046,birth_to_death,Moggio,4,False,Moggio row 20;Moggio row 32;Moggio row 33;Moggio row 96
+P0168,P0262,birth_to_residence,Moggio,2,False,Moggio row 20;Moggio row 96
+P0262,P0046,residence_to_death,Moggio,2,False,Moggio row 20;Moggio row 96
+P0168,P0168,birth_to_death,Moggio,1,False,Moggio row 22
+P0168,P0168,residence_to_death,Moggio,1,False,Moggio row 22
+P0168,P0263,birth_to_death,Moggio,1,False,Moggio row 23
+P0168,P0230,birth_to_death,Moggio,1,False,Moggio row 24
+P0168,P0264,birth_to_death,Moggio,2,False,Moggio row 25;Moggio row 112
+P0168,P0265,birth_to_death,Moggio,1,False,Moggio row 26
+P0266,P0264,birth_to_death,Moggio,1,False,Moggio row 27
+P0266,P0168,birth_to_residence,Moggio,1,False,Moggio row 27
+P0168,P0264,residence_to_death,Moggio,2,False,Moggio row 27;Moggio row 112
+P0168,P0233,birth_to_death,Moggio,1,False,Moggio row 28
+P0168,P0013,birth_to_death,Moggio,9,False,Moggio row 29;Moggio row 40;Moggio row 43;Moggio row 67;Moggio row 71;Moggio row 91;Moggio row 98;Moggio row 168;Moggio row 227
+P0267,P0001,birth_to_death,Moggio,1,False,Moggio row 30
+P0268,P0013,birth_to_death,Moggio,1,False,Moggio row 31
+P0268,P0168,birth_to_residence,Moggio,1,False,Moggio row 31
+P0168,P0013,residence_to_death,Moggio,4,False,Moggio row 31;Moggio row 59;Moggio row 81;Moggio row 178
+P0168,P0046,residence_to_death,Moggio,2,False,Moggio row 32;Moggio row 33
+P0168,P0270,birth_to_death,Moggio,1,False,Moggio row 34
+P0168,P0269,birth_to_residence,Moggio,1,False,Moggio row 34
+P0269,P0270,residence_to_death,Moggio,1,False,Moggio row 34
+P0168,P0271,birth_to_death,Moggio,1,True,Moggio row 35
+P0168,P0272,birth_to_death,Moggio,1,False,Moggio row 36
+P0168,P0273,birth_to_death,Moggio,1,False,Moggio row 37
+P0168,P0274,birth_to_death,Moggio,1,False,Moggio row 38
+P0168,P0275,birth_to_death,Moggio,1,True,Moggio row 39
+P0168,P0276,birth_to_death,Moggio,1,False,Moggio row 41
+P0168,P0277,birth_to_death,Moggio,1,False,Moggio row 42
+P0168,P0278,birth_to_death,Moggio,1,False,Moggio row 44
+P0168,P0279,birth_to_death,Moggio,1,False,Moggio row 45
+P0168,P0280,birth_to_death,Moggio,1,False,Moggio row 46
+P0168,P0281,birth_to_death,Moggio,3,False,Moggio row 47;Moggio row 111;Moggio row 146
+P0168,P0282,birth_to_death,Moggio,1,False,Moggio row 48
+P0168,P0284,birth_to_death,Moggio,1,False,Moggio row 49
+P0168,P0283,birth_to_residence,Moggio,1,False,Moggio row 49
+P0283,P0284,residence_to_death,Moggio,1,False,Moggio row 49
+P0168,P0285,birth_to_death,Moggio,1,False,Moggio row 50
+P0168,P0022,birth_to_death,Moggio,2,False,Moggio row 51;Moggio row 192
+P0168,P0022,residence_to_death,Moggio,1,False,Moggio row 51
+P0267,P0105,birth_to_death,Moggio,1,False,Moggio row 52
+P0168,P0286,birth_to_death,Moggio,1,False,Moggio row 53
+P0168,P0287,birth_to_death,Moggio,1,False,Moggio row 54
+P0168,P0288,birth_to_death,Moggio,1,False,Moggio row 55
+P0168,P0289,birth_to_death,Moggio,2,False,Moggio row 56;Moggio row 101
+P0168,P0290,birth_to_death,Moggio,1,False,Moggio row 57
+P0168,P0291,birth_to_death,Moggio,1,False,Moggio row 58
+P0022,P0013,birth_to_death,Moggio,1,False,Moggio row 59
+P0022,P0168,birth_to_residence,Moggio,2,False,Moggio row 59;Moggio row 72
+P0168,P0292,birth_to_death,Moggio,1,False,Moggio row 60
+P0168,P0293,birth_to_death,Moggio,1,True,Moggio row 61
+P0168,P0294,birth_to_death,Moggio,1,False,Moggio row 62
+P0168,P0295,birth_to_death,Moggio,1,False,Moggio row 63
+P0168,P0296,birth_to_death,Moggio,1,False,Moggio row 64
+P0168,P0297,birth_to_death,Moggio,1,False,Moggio row 65
+P0168,P0298,birth_to_death,Moggio,2,False,Moggio row 66;Moggio row 117
+P0168,P0299,birth_to_death,Moggio,1,False,Moggio row 68
+P0168,P0300,birth_to_death,Moggio,1,False,Moggio row 69
+P0301,P0302,birth_to_death,Moggio,1,False,Moggio row 70
+P0301,P0301,birth_to_residence,Moggio,1,False,Moggio row 70
+P0301,P0302,residence_to_death,Moggio,1,False,Moggio row 70
+P0022,P0303,birth_to_death,Moggio,1,False,Moggio row 72
+P0168,P0303,residence_to_death,Moggio,1,False,Moggio row 72
+P0168,P0304,birth_to_death,Moggio,1,True,Moggio row 73
+P0168,P0305,birth_to_death,Moggio,1,False,Moggio row 75
+P0168,P0306,birth_to_death,Moggio,1,False,Moggio row 76
+P0307,P0308,birth_to_death,Moggio,1,False,Moggio row 77
+P0168,P0309,birth_to_death,Moggio,1,False,Moggio row 78
+P0168,P0309,residence_to_death,Moggio,1,False,Moggio row 78
+P0168,P0310,birth_to_death,Moggio,1,False,Moggio row 79
+P0168,P0311,birth_to_death,Moggio,1,False,Moggio row 80
+P0312,P0013,birth_to_death,Moggio,1,False,Moggio row 81
+P0312,P0168,birth_to_residence,Moggio,1,False,Moggio row 81
+P0168,P0313,birth_to_death,Moggio,1,False,Moggio row 82
+P0168,P0314,birth_to_death,Moggio,1,True,Moggio row 83
+P0168,P0303,birth_to_death,Moggio,7,False,Moggio row 84;Moggio row 102;Moggio row 103;Moggio row 104;Moggio row 105;Moggio row 204;Moggio row 205
+P0168,P0315,birth_to_death,Moggio,1,False,Moggio row 85
+P0168,P0227,birth_to_death,Moggio,1,False,Moggio row 88
+P0168,P0052,birth_to_death,Moggio,5,False,Moggio row 89;Moggio row 136;Moggio row 157;Moggio row 172;Moggio row 216
+P0168,P0316,birth_to_death,Moggio,1,False,Moggio row 90
+P0168,P0317,birth_to_death,Moggio,1,False,Moggio row 92
+P0168,P0095,birth_to_death,Moggio,2,False,Moggio row 93;Moggio row 143
+P0168,P0318,birth_to_death,Moggio,1,False,Moggio row 94
+P0168,P0001,birth_to_death,Moggio,2,False,Moggio row 95;Moggio row 127
+P0168,P0267,birth_to_residence,Moggio,1,False,Moggio row 95
+P0267,P0001,residence_to_death,Moggio,1,False,Moggio row 95
+P0168,P0319,birth_to_death,Moggio,1,False,Moggio row 97
+P0168,P0320,birth_to_death,Moggio,1,False,Moggio row 106
+P0168,P0321,birth_to_death,Moggio,2,False,Moggio row 107;Moggio row 133
+P0168,P0322,birth_to_death,Moggio,1,False,Moggio row 108
+P0168,P0322,residence_to_death,Moggio,1,False,Moggio row 108
+P0323,P0324,birth_to_death,Moggio,1,False,Moggio row 110
+P0168,P0325,birth_to_death,Moggio,1,False,Moggio row 113
+P0168,P0326,birth_to_death,Moggio,1,False,Moggio row 115
+P0168,P0327,birth_to_death,Moggio,1,False,Moggio row 116
+P0168,P0328,birth_to_death,Moggio,1,True,Moggio row 118
+P0168,P0329,birth_to_death,Moggio,1,False,Moggio row 119
+P0330,P0281,birth_to_death,Moggio,1,False,Moggio row 120
+P0168,P0331,birth_to_death,Moggio,1,False,Moggio row 121
+P0168,P0332,birth_to_death,Moggio,1,False,Moggio row 122
+P0168,P0333,birth_to_death,Moggio,2,False,Moggio row 123;Moggio row 226
+P0168,P0334,birth_to_death,Moggio,1,True,Moggio row 124
+P0168,P0302,residence_to_death,Moggio,1,False,Moggio row 125
+P0168,P0335,birth_to_death,Moggio,1,False,Moggio row 126
+P0168,P0336,birth_to_death,Moggio,1,False,Moggio row 128
+P0337,P0041,birth_to_death,Moggio,1,False,Moggio row 130
+P0337,P0168,birth_to_residence,Moggio,1,False,Moggio row 130
+P0168,P0041,residence_to_death,Moggio,1,False,Moggio row 130
+P0338,P0122,birth_to_death,Moggio,1,False,Moggio row 131
+P0338,P0168,birth_to_residence,Moggio,1,False,Moggio row 131
+P0168,P0122,residence_to_death,Moggio,1,False,Moggio row 131
+P0168,P0339,birth_to_death,Moggio,1,False,Moggio row 132
+P0168,P0340,birth_to_death,Moggio,3,False,Moggio row 134;Moggio row 171;Moggio row 175
+P0168,P0341,birth_to_death,Moggio,1,False,Moggio row 135
+P0168,P0308,birth_to_death,Moggio,1,False,Moggio row 137
+P0323,P0332,birth_to_death,Moggio,1,False,Moggio row 138
+P0323,P0168,birth_to_residence,Moggio,1,False,Moggio row 138
+P0168,P0332,residence_to_death,Moggio,1,False,Moggio row 138
+P0168,P0342,birth_to_death,Moggio,1,False,Moggio row 139
+P0168,P0344,birth_to_death,Moggio,3,False,Moggio row 140;Moggio row 150;Moggio row 163
+P0168,P0343,birth_to_residence,Moggio,1,False,Moggio row 140
+P0343,P0344,residence_to_death,Moggio,1,False,Moggio row 140
+P0168,P0345,birth_to_death,Moggio,3,False,Moggio row 142;Moggio row 220;Moggio row 224
+P0168,P0346,birth_to_residence,Moggio,1,False,Moggio row 143
+P0346,P0095,residence_to_death,Moggio,1,False,Moggio row 143
+P0168,P0347,birth_to_death,Moggio,1,False,Moggio row 144
+P0168,P0138,birth_to_death,Moggio,1,False,Moggio row 145
+P0168,P0348,birth_to_residence,Moggio,1,False,Moggio row 145
+P0348,P0138,residence_to_death,Moggio,1,False,Moggio row 145
+P0168,P0243,birth_to_death,Moggio,3,False,Moggio row 151;Moggio row 152;Moggio row 208
+P0168,P0349,birth_to_death,Moggio,2,False,Moggio row 153;Moggio row 206
+P0168,P0350,birth_to_death,Moggio,1,False,Moggio row 154
+P0168,P0351,birth_to_death,Moggio,1,False,Moggio row 155
+P0168,P0351,residence_to_death,Moggio,1,False,Moggio row 155
+P0168,P0352,birth_to_death,Moggio,1,False,Moggio row 156
+P0168,P0052,birth_to_residence,Moggio,2,False,Moggio row 157;Moggio row 216
+P0052,P0052,residence_to_death,Moggio,2,False,Moggio row 157;Moggio row 216
+P0353,P0354,birth_to_death,Moggio,1,False,Moggio row 158
+P0168,P0355,birth_to_death,Moggio,1,False,Moggio row 159
+P0168,P0356,birth_to_death,Moggio,1,False,Moggio row 160
+P0168,P0357,birth_to_death,Moggio,2,False,Moggio row 161;Moggio row 167
+P0168,P0358,birth_to_death,Moggio,1,False,Moggio row 162
+P0168,P0359,birth_to_death,Moggio,1,False,Moggio row 166
+P0360,P0349,birth_to_death,Moggio,1,False,Moggio row 169
+P0360,P0168,birth_to_residence,Moggio,1,False,Moggio row 169
+P0168,P0349,residence_to_death,Moggio,1,False,Moggio row 169
+P0168,P0361,birth_to_death,Moggio,1,False,Moggio row 170
+P0168,P0362,birth_to_death,Moggio,1,False,Moggio row 173
+P0168,P0363,birth_to_death,Moggio,2,False,Moggio row 176;Moggio row 223
+P0168,P0364,birth_to_death,Moggio,1,False,Moggio row 177
+P0028,P0013,birth_to_death,Moggio,1,False,Moggio row 178
+P0028,P0168,birth_to_residence,Moggio,1,False,Moggio row 178
+P0168,P0365,birth_to_death,Moggio,1,False,Moggio row 179
+P0168,P0366,birth_to_death,Moggio,1,False,Moggio row 180
+P0168,P0367,birth_to_death,Moggio,1,False,Moggio row 181
+P0323,P0368,birth_to_death,Moggio,1,False,Moggio row 182
+P0369,P0370,birth_to_death,Moggio,1,False,Moggio row 183
+P0168,P0371,birth_to_death,Moggio,1,False,Moggio row 184
+P0052,P0372,birth_to_death,Moggio,1,True,Moggio row 185
+P0052,P0168,birth_to_residence,Moggio,1,False,Moggio row 185
+P0168,P0372,residence_to_death,Moggio,1,True,Moggio row 185
+P0168,P0373,birth_to_death,Moggio,1,False,Moggio row 186
+P0168,P0374,birth_to_death,Moggio,1,False,Moggio row 187
+P0168,P0375,birth_to_death,Moggio,1,False,Moggio row 188
+P0376,P0377,birth_to_death,Moggio,1,False,Moggio row 189
+P0168,P0378,birth_to_death,Moggio,1,False,Moggio row 190
+P0168,P0378,residence_to_death,Moggio,1,False,Moggio row 190
+P0168,P0379,birth_to_death,Moggio,1,False,Moggio row 191
+P0168,P0380,birth_to_death,Moggio,1,False,Moggio row 193
+P0168,P0381,birth_to_death,Moggio,2,False,Moggio row 194;Moggio row 215
+P0382,P0383,birth_to_death,Moggio,1,False,Moggio row 196
+P0168,P0384,birth_to_death,Moggio,1,False,Moggio row 197
+P0168,P0385,birth_to_death,Moggio,1,False,Moggio row 198
+P0168,P0386,birth_to_death,Moggio,1,False,Moggio row 199
+P0168,P0387,birth_to_death,Moggio,1,False,Moggio row 200
+P0168,P0388,birth_to_death,Moggio,1,False,Moggio row 202
+P0168,P0389,birth_to_death,Moggio,1,False,Moggio row 203
+P0390,P0391,birth_to_death,Moggio,1,False,Moggio row 207
+P0390,P0168,birth_to_residence,Moggio,1,False,Moggio row 207
+P0168,P0391,residence_to_death,Moggio,1,False,Moggio row 207
+P0392,P0393,birth_to_death,Moggio,1,True,Moggio row 209
+P0168,P0104,birth_to_death,Moggio,1,False,Moggio row 210
+P0168,P0394,birth_to_death,Moggio,1,True,Moggio row 211
+P0168,P0395,birth_to_death,Moggio,2,False,Moggio row 212;Moggio row 213
+P0168,P0396,birth_to_death,Moggio,1,False,Moggio row 214
+P0397,P0347,birth_to_death,Moggio,1,False,Moggio row 217
+P0398,P0399,birth_to_death,Moggio,1,False,Moggio row 218
+P0168,P0399,birth_to_death,Moggio,2,False,Moggio row 219;Moggio row 222
+P0168,P0398,birth_to_residence,Moggio,1,False,Moggio row 219
+P0398,P0399,residence_to_death,Moggio,1,False,Moggio row 219
+P0168,P0400,birth_to_death,Moggio,1,False,Moggio row 221
+P0168,P0401,birth_to_death,Moggio,1,True,Moggio row 225
+P0168,P0402,birth_to_death,Moggio,1,False,Moggio row 228
+P0001,P0403,origin_to_workplace_or_residence,Transylvania,8,False,Transylvania row 2;Transylvania row 4;Transylvania row 6;Transylvania row 7;Transylvania row 10;Transylvania row 16;Transylvania row 17;Transylvania row 22
+P0168,P0403,origin_to_workplace_or_residence,Transylvania,1,False,Transylvania row 11
+P0004,P0403,origin_to_workplace_or_residence,Transylvania,3,False,Transylvania row 19;Transylvania row 24;Transylvania row 25
+P0004,P0404,origin_to_workplace_or_residence,Transylvania,1,False,Transylvania row 23
+P0405,P0404,origin_to_workplace_or_residence,Transylvania,2,False,Transylvania row 26;Transylvania row 27
+P0001,P0404,origin_to_workplace_or_residence,Transylvania,4,False,Transylvania row 29;Transylvania row 30;Transylvania row 31;Transylvania row 35
+P0406,P0407,origin_to_workplace_or_residence,Transylvania,1,False,Transylvania row 37
+P0408,P0407,origin_to_workplace_or_residence,Transylvania,1,False,Transylvania row 39
+P0409,P0407,origin_to_workplace_or_residence,Transylvania,1,True,Transylvania row 42
+P0004,P0407,origin_to_workplace_or_residence,Transylvania,1,False,Transylvania row 46
+P0411,P0407,origin_to_workplace_or_residence,Transylvania,1,False,Transylvania row 48
+P0412,P0407,origin_to_workplace_or_residence,Transylvania,1,False,Transylvania row 50
+P0413,P0407,origin_to_workplace_or_residence,Transylvania,1,False,Transylvania row 52
+P0415,P0414,origin_to_workplace_or_residence,Transylvania,1,False,Transylvania row 57
+P0004,P0416,origin_to_workplace_or_residence,Transylvania,1,False,Transylvania row 58
+P0417,P0418,origin_to_workplace_or_residence,Transylvania,1,True,Transylvania row 59
+P0419,P0414,origin_to_workplace_or_residence,Transylvania,1,False,Transylvania row 60
+P0420,P0421,origin_to_workplace_or_residence,Transylvania,1,True,Transylvania row 61
+P0422,P0414,origin_to_workplace_or_residence,Transylvania,1,True,Transylvania row 62
+P0423,P0414,origin_to_workplace_or_residence,Transylvania,1,False,Transylvania row 63
+P0411,P0418,origin_to_workplace_or_residence,Transylvania,1,False,Transylvania row 64
+P0001,P0414,origin_to_workplace_or_residence,Transylvania,1,False,Transylvania row 66
+P0004,P0424,origin_to_workplace_or_residence,Transylvania,1,False,Transylvania row 67
+P0425,P0426,origin_to_workplace_or_residence,Transylvania,1,True,Transylvania row 68
+P0427,P0414,origin_to_workplace_or_residence,Transylvania,1,False,Transylvania row 69
+P0436,P0437,origin_to_workplace_or_residence,Transylvania,1,False,Transylvania row 86

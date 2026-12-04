@@ -1,0 +1,211 @@
+﻿id,label,country_current,status,sources,roles,mentions
+D0001,Verzegnis,,provisional,Moggio,birth,1
+D0002,Udine,,provisional,Moggio,death,1
+D0003,Moggio Udinese,Italia,provisional,Moggio;Transylvania,birth;death;origin;residence,217
+D0004,Fiume,Croazia,provisional,Moggio,death,2
+D0005,Dogna,Italia,provisional,Moggio;Transylvania,death;origin,10
+D0006,Magnano in Riviera,Italia,provisional,Moggio,death,1
+D0007,Graz,Austria,provisional,Moggio,death,6
+D0008,Arnoldstein,Austria,provisional,Moggio,death,1
+D0009,Hieflau,Austria,provisional,Moggio,death,1
+D0010,Žlobin,Bielorussia,provisional,Moggio,death,1
+D0011,Medzilaborce,Slovacchia,provisional,Moggio,death,1
+D0012,Klagenfurt,Austria,provisional,Moggio,death,8
+D0013,Versbichl,Austria,provisional,Moggio,death,1
+D0014,Trasaghis,Italia,provisional,Moggio,death,1
+D0015,Vordernberg,Austria,provisional,Moggio,death,1
+D0016,Moggio di Sotto,,provisional,Moggio,residence,2
+D0017,Venezia,Italia,provisional,Moggio,death,4
+D0018,Bad Goisern am Hallstättersee,Austria,provisional,Moggio,death,1
+D0019,Sibiu,Romania,provisional,Moggio,death,1
+D0020,Amaro,Italia,provisional,Moggio,death,3
+D0021,Tainach,Austria,provisional,Moggio,death,1
+D0022,Monteforte Alpone,,provisional,Moggio,birth,1
+D0023,Murau,Austria,provisional,Moggio,death,1
+D0024,Udine,Italia,provisional,Moggio,death,13
+D0025,Dordolla,,provisional,Moggio,birth;residence,3
+D0026,Pontebba,Italia,provisional,Moggio;Transylvania,death;origin,16
+D0027,Collelongo,,provisional,Moggio,birth,1
+D0028,Pordenone,,provisional,Moggio,residence,1
+D0029,Polcenigo,Italia,provisional,Moggio,death,1
+D0030,Ostbach,Austria,uncertain,Moggio,death,1
+D0031,Bruckmühl,Germania,provisional,Moggio,death,1
+D0032,Celje,Slovenia,provisional,Moggio,death,1
+D0033,Landl,Austria,provisional,Moggio,death,1
+D0034,Pleolye,Bosnia ed Erzegovina,uncertain,Moggio,death,1
+D0035,Zoločiv,Ucraina,provisional,Moggio,death,1
+D0036,Schloßberg,Austria,provisional,Moggio,death,1
+D0037,Knittelfeld,Austria,provisional,Moggio,death,1
+D0038,Steinakirchen am Forst,Austria,provisional,Moggio,death,1
+D0039,Feldkirchen in Kärnten,Austria,provisional,Moggio,death,1
+D0040,Sofia,Bulgaria,provisional,Moggio,death,4
+D0041,Erlau,Ungheria,provisional,Moggio,death,1
+D0042,Caserta,,provisional,Moggio,residence,1
+D0043,Caserta,Italia,provisional,Moggio,death,1
+D0044,Važec,Slovacchia,provisional,Moggio,death,1
+D0045,Chiusaforte,Italia,provisional,Moggio,death,2
+D0046,Malborghetto,Italia,provisional,Moggio,death,1
+D0047,Aflenz Kurort,Austria,provisional,Moggio,death,1
+D0048,Pontafel,Italia,provisional,Moggio,death,1
+D0049,Schela Cladovei,Romania,provisional,Moggio,death,1
+D0050,Neuhaus,Austria,provisional,Moggio,death,2
+D0051,Feistritz im Rosental,Austria,provisional,Moggio,death,1
+D0052,Ouled Rahmoune,Algeria,provisional,Moggio,death,1
+D0053,Chiusaforte,,provisional,Moggio,birth,2
+D0054,Fluntern,Svizzera,provisional,Moggio,death,1
+D0055,Bilek,Repubblica Ceca,uncertain,Moggio,death,1
+D0056,Kapfenberg,Austria,provisional,Moggio,death,1
+D0057,Gräbern-Prebl,Austria,provisional,Moggio,death,1
+D0058,Leutschach an der Weinstraße,Austria,provisional,Moggio,death,1
+D0059,Sankt Marein im Mürztal,Austria,provisional,Moggio,death,1
+D0060,Trofaiach,Austria,provisional,Moggio,death,2
+D0061,Miskolc,Ungheria,provisional,Moggio,death,1
+D0062,Leoben,Austria,provisional,Moggio,death,1
+D0063,Finkenstein am Faaker See,,provisional,Moggio,birth;residence,2
+D0064,Finkenstein am Faaker See,Austria,provisional,Moggio,death,2
+D0065,Tiffen,Austria,provisional,Moggio,death,8
+D0066,Čačak,Serbia,uncertain,Moggio,death,1
+D0067,Bučač,Ucraina,provisional,Moggio,death,1
+D0068,Mürzzuschlag,Austria,provisional,Moggio,death,1
+D0069,Wurchern,,provisional,Moggio,birth,1
+D0070,Radlje ob Dravi,Slovenia,provisional,Moggio,death,2
+D0071,Laipacco,Italia,provisional,Moggio,death,1
+D0072,Muscoli,Italia,provisional,Moggio,death,1
+D0073,Spittal an der Drau,Italia,provisional,Moggio,death,1
+D0074,Catania,,provisional,Moggio,birth,1
+D0075,Brăila,Romania,provisional,Moggio,death,1
+D0076,Savok,,uncertain,Moggio,death,1
+D0077,Železná Ruda,Repubblica Ceca,provisional,Moggio,death,1
+D0078,Wolfsberg,Austria,provisional,Moggio,death,1
+D0079,Gemona del Friuli,Italia,provisional,Moggio,birth;death;residence,8
+D0080,Massaua,Eritrea,provisional,Moggio,death,1
+D0081,Počitelj,Bosnia ed Erzegovina,provisional,Moggio,death,1
+D0082,San Daniele del Friuli,Italia,provisional,Moggio,death,2
+D0083,Deutschlandsberg,Austria,provisional,Moggio,death,1
+D0084,Portogruaro,Italia,provisional,Moggio,death,1
+D0085,Jambol,Bulgaria,provisional,Moggio,death,1
+D0086,Târgu Jiu,Romania,provisional,Moggio,death,2
+D0087,Caporiacco,Italia,provisional,Moggio,death,1
+D0088,Ovedasso,,provisional,Moggio,birth,3
+D0089,Segnacco,Italia,provisional,Moggio,death,1
+D0090,Caneva,Italia,provisional,Moggio,death,1
+D0091,Metnitz,Austria,provisional,Moggio,death,1
+D0092,Chiavenna,Italia,provisional,Moggio,death,1
+D0093,Kanesberg,Austria,uncertain,Moggio,death,1
+D0094,Fidenza,Italia,provisional,Moggio,death,1
+D0095,Sofia,,provisional,Moggio,birth,1
+D0096,Daruvar,Croazia,provisional,Moggio,death,1
+D0097,Resiutta,Italia,provisional,Moggio,death,2
+D0098,Bruck an der Mur,Austria,provisional,Moggio,death,2
+D0099,Aussel,,uncertain,Moggio,death,1
+D0100,Costanza,Romania,provisional,Moggio,death,1
+D0101,Giaffa,Israle,provisional,Moggio,death,1
+D0102,Caneva,,provisional,Moggio,birth,1
+D0103,Tolmezzo,Italia,provisional,Moggio,death,1
+D0104,Kappel,,provisional,Moggio,birth,1
+D0105,Asmara,Eritrea,provisional,Moggio,death,1
+D0106,Atene,Grecia,provisional,Moggio,death,3
+D0107,Ptuj,Slovenia,provisional,Moggio,death,1
+D0108,Glarona,Svizzera,provisional,Moggio,death,1
+D0109,Riesbach,,provisional,Moggio,residence,1
+D0110,Zurigo,Svizzera,provisional,Moggio,death,3
+D0111,Obodnica Donja,Bosnia ed Erzegovina,provisional,Moggio,death,3
+D0112,San Daniele del Friuli,,provisional,Moggio,residence,1
+D0113,Bucarest,Romania,provisional,Moggio,death,2
+D0114,Venzone,,provisional,Moggio,residence,1
+D0115,Venzone,Italia,provisional,Moggio,death,1
+D0116,Feldkirchen,Austria,provisional,Moggio,death,3
+D0117,Villach,Austria,provisional,Moggio,death,3
+D0118,Lamia,Grecia,provisional,Moggio,death,1
+D0119,Zammelsberg,Austria,provisional,Moggio,death,1
+D0120,Krumpendorf am Wörthersee,Austria,provisional,Moggio,death,1
+D0121,Hart bei Graz,,provisional,Moggio,birth,1
+D0122,Waltendorf,Austria,provisional,Moggio,death,1
+D0123,Schalkendorf,Francia,provisional,Moggio,death,1
+D0124,Edessa,Grecia,provisional,Moggio,death,1
+D0125,Klein St. Paul,Austria,provisional,Moggio,death,2
+D0126,Foggia,Italia,provisional,Moggio,death,1
+D0127,Thörl,Austria,provisional,Moggio,death,1
+D0128,Resiutta,,provisional,Moggio,birth,1
+D0129,Perasto,Montenegro,provisional,Moggio,death,1
+D0130,Campolaro,Italia,provisional,Moggio,death,1
+D0131,Bihać,Bosnia ed Erzegovina,provisional,Moggio,death,2
+D0132,Genova,Italia,provisional,Moggio,death,1
+D0133,Resia,,provisional,Moggio,birth,1
+D0134,Niš,Serbia,provisional,Moggio,death,1
+D0135,Istanbul,Turchia,provisional,Moggio,death,1
+D0136,Tunisi,Tunisia,provisional,Moggio,death,1
+D0137,Bela Voda,Serbia,provisional,Moggio,death,1
+D0138,Pontecurone,,provisional,Moggio,birth,1
+D0139,Lissone,Italia,provisional,Moggio,death,1
+D0140,Braunau am Inn,Austria,provisional,Moggio,death,1
+D0141,Pezmata,Turchia,uncertain,Moggio,death,1
+D0142,Ebersdorf,Austria,provisional,Moggio,death,1
+D0143,Burgruine Prägrad,Austria,provisional,Moggio,death,1
+D0144,Tschwarzen,Austria,provisional,Moggio,death,1
+D0145,Pernegg an der Mur,,provisional,Moggio,birth,1
+D0146,Pernegg an der Mur,Austria,provisional,Moggio,death,1
+D0147,Venzon,Italia,provisional,Moggio,death,1
+D0148,Heilbronn,Germania,provisional,Moggio,death,1
+D0149,Scheifling,Austria,provisional,Moggio,death,1
+D0150,Ruse,Bulgaria,provisional,Moggio,death,2
+D0151,Limberg,,provisional,Moggio,birth,1
+D0152,Sankt Urban,Austria,provisional,Moggio,death,1
+D0153,Kirchbach,Austria,provisional,Moggio,death,1
+D0154,Langenwang,Austria,provisional,Moggio,death,1
+D0155,Dřevěné Mlýny,Repubblica Ceca,provisional,Moggio,death,1
+D0156,Mengeš,Slovenia,provisional,Moggio,death,1
+D0157,Rottenmann,Austria,provisional,Moggio,death,1
+D0158,Pakrac,Croazia,provisional,Moggio,death,1
+D0159,Košaki,,provisional,Moggio,birth,1
+D0160,Maribor,Slovenia,provisional,Moggio,death,1
+D0161,Glanegg,,uncertain,Moggio,birth,1
+D0162,Glanegg,Austria,uncertain,Moggio,death,1
+D0163,Judendorf,Austria,provisional,Moggio,death,1
+D0164,Ansee,,uncertain,Moggio,death,1
+D0165,Abbazia,Croazia,provisional,Moggio,death,2
+D0166,Resistencia,Argentina,provisional,Moggio,death,1
+D0167,Bucarest,,provisional,Moggio,birth,1
+D0168,Sarajevo,,provisional,Moggio,birth;residence,2
+D0169,Sarajevo,Bosnia ed Erzegovina,provisional,Moggio,death,3
+D0170,Vitez,Bosnia ed Erzegovina,provisional,Moggio,death,1
+D0171,Offenburg,Germania,uncertain,Moggio,death,1
+D0172,Pöls,Austria,provisional,Moggio,death,1
+D0173,Zernyefűrész (Mikes factory colony),Romania,provisional,Transylvania,origin;workplace_or_residence,23
+D0174,Sebeș,Romania,provisional,Transylvania,workplace_or_residence,1
+D0175,Mikestelep (Putna),Romania,provisional,Transylvania,origin;workplace_or_residence,11
+D0176,Terni de Sopra,Italia,provisional,Transylvania,origin,2
+D0177,Kufstein–Wörgl,,provisional,Transylvania,origin,1
+D0178,Nagytalmács factory site,Romania,provisional,Transylvania,origin;workplace_or_residence,18
+D0179,Santa Giustina,Italia,provisional,Transylvania,origin,1
+D0180,Fuenno/Fügen/Fuegen?,,uncertain,Transylvania,origin,1
+D0181,Felsőbánya,,provisional,Transylvania,origin,1
+D0182,Montaione,Italia,provisional,Transylvania,origin,2
+D0183,Milan,Italia,provisional,Transylvania,origin,1
+D0184,Longarone,Italia,provisional,Transylvania,origin,1
+D0185,Riuszád (Rîul Sadului),Romania,provisional,Transylvania,workplace_or_residence,12
+D0186,Paluzza,Italia,provisional,Transylvania,origin,1
+D0187,Resinár (Rășinari)-Riuszád (Rîul Sadului) no. 175,Romania,provisional,Transylvania,workplace_or_residence,1
+D0188,"""Guggio""",Italia,uncertain,Transylvania,origin,1
+D0189,Vesztény II. district,Romania,provisional,Transylvania,workplace_or_residence,2
+D0190,"Socchieve (recorded as ""Svechieve"")",Italia,provisional,Transylvania,origin,1
+D0191,Socchieve?,Italia,uncertain,Transylvania,origin,1
+D0192,Riuszád (Rîul Sadului)?,Romania,uncertain,Transylvania,workplace_or_residence,1
+D0193,Province of Belluno,Italia,uncertain,Transylvania,origin,1
+D0194,Cerchio,Italia,provisional,Transylvania,origin,1
+D0195,Riuszád (Rîul Sadului) - Balindru Mountain,Romania,provisional,Transylvania,workplace_or_residence,1
+D0196,Province of Tyrol,,uncertain,Transylvania,origin,1
+D0197,Riuszád (Rîul Sadului) - Magura Mountain,Romania,provisional,Transylvania,workplace_or_residence,1
+D0198,Cornedo Vicentino (recorded as Cernedo/Cornedo),Italia,provisional,Transylvania,origin,1
+D0199,Rîul Sadului,Romania,provisional,Transylvania,workplace_or_residence,1
+D0200,Cód,Romania,provisional,Transylvania,workplace_or_residence,2
+D0201,Resinár (Rășinari) no. 129,Romania,provisional,Transylvania,workplace_or_residence,1
+D0202,Czód (Sadu) no. 393,Romania,provisional,Transylvania,workplace_or_residence,2
+D0203,Czód (Sadu),Romania,provisional,Transylvania,workplace_or_residence,2
+D0204,Czód (Sadu) no. 86,Romania,provisional,Transylvania,workplace_or_residence,1
+D0205,Czód (Sadu) – Ivántelep/Ivan Colony,Romania,provisional,Transylvania,workplace_or_residence,1
+D0206,Czód (Sadu) no. 156,Romania,provisional,Transylvania,workplace_or_residence,2
+D0207,Favaro,Italia,provisional,Transylvania,origin,1
+D0208,Riuszád (Rîul Sadului) settlement,Romania,provisional,Transylvania,workplace_or_residence,1
+D0209,Czód (Sadu) no. 212,Romania,provisional,Transylvania,workplace_or_residence,1
+D0210,Vesztény (Veștem),Romania,provisional,Transylvania,workplace_or_residence,3
