@@ -1,0 +1,5573 @@
+[
+  {
+    "source": "Moggio",
+    "row": 6,
+    "surname": "Fior",
+    "name": "Margherita",
+    "origin": "Verzegnis",
+    "destination": "Udine",
+    "occupation": "tessitrice",
+    "date_evidence": "Death: 23/12/1871",
+    "source_reference": "Moggio civil death register 3007, entry 24",
+    "country": "",
+    "notes": "",
+    "node_ids": [
+      "P0013",
+      "P0254"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 7,
+    "surname": "Tessitori",
+    "name": "Andrea",
+    "origin": "Moggio",
+    "destination": "Fiume",
+    "occupation": "",
+    "date_evidence": "Death: 26/05/1873",
+    "source_reference": "Moggio civil death register 3018, entry 31",
+    "country": "Croazia",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0231"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 8,
+    "surname": "Treu",
+    "name": "Maria",
+    "origin": "Moggio",
+    "destination": "Moggio | Dogna",
+    "occupation": "",
+    "date_evidence": "Death: 1873",
+    "source_reference": "Moggio civil death register 3018, entry 32",
+    "country": "Italia",
+    "notes": "",
+    "node_ids": [
+      "P0004",
+      "P0168"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 9,
+    "surname": "Foramitti",
+    "name": "Giuseppe",
+    "origin": "Moggio",
+    "destination": "Magnano in Riviera",
+    "occupation": "",
+    "date_evidence": "Death: 03/11/1873",
+    "source_reference": "Moggio civil death register 3018, entry 65",
+    "country": "Italia",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0255"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 10,
+    "surname": "Forabosco",
+    "name": "Giuseppe",
+    "origin": "Moggio",
+    "destination": "Graz",
+    "occupation": "garzone tagliapietra",
+    "date_evidence": "Death: 02/02/1874",
+    "source_reference": "Moggio civil death register 3026, entry 7",
+    "country": "Austria",
+    "notes": "",
+    "node_ids": [
+      "P0119",
+      "P0168"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 11,
+    "surname": "Della Schiava",
+    "name": "Andrea",
+    "origin": "Moggio",
+    "destination": "Arnoldstein",
+    "occupation": "operaio",
+    "date_evidence": "Death: 08/03/1874",
+    "source_reference": "Moggio civil death register 3026, entry 14",
+    "country": "Austria",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0256"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 12,
+    "surname": "Bulfon",
+    "name": "Giovanni",
+    "origin": "Moggio",
+    "destination": "Hieflau",
+    "occupation": "fornaciaio",
+    "date_evidence": "Death: 1873",
+    "source_reference": "Moggio civil death register 3026, entry 15",
+    "country": "Austria",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0257"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 13,
+    "surname": "Missoni",
+    "name": "Giovanni",
+    "origin": "Moggio",
+    "destination": "Žlobin",
+    "occupation": "",
+    "date_evidence": "Death: 1873",
+    "source_reference": "Moggio civil death register 3026, entry 18",
+    "country": "Bielorussia",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0258"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 14,
+    "surname": "Fabbro",
+    "name": "Pietro",
+    "origin": "Moggio",
+    "destination": "Medzilaborce",
+    "occupation": "operaio muratore presso la ferrovia Mezo-Laborense",
+    "date_evidence": "Death: 01/07/1874",
+    "source_reference": "Moggio civil death register 3026, entry 37",
+    "country": "Slovacchia",
+    "notes": "",
+    "node_ids": [
+      "P0100",
+      "P0168"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 15,
+    "surname": "Chieu",
+    "name": "Andrea",
+    "origin": "Moggio",
+    "destination": "Klagenfurt",
+    "occupation": "operaio",
+    "date_evidence": "Death: 12/06/1874",
+    "source_reference": "Moggio civil death register 3026, entry 38",
+    "country": "Austria",
+    "notes": "",
+    "node_ids": [
+      "P0122",
+      "P0168"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 16,
+    "surname": "Tolazzi",
+    "name": "Giovanni Battista",
+    "origin": "Moggio",
+    "destination": "Versbichl",
+    "occupation": "muratore",
+    "date_evidence": "Death: 12/06/1874",
+    "source_reference": "Moggio civil death register 3026, entry 39",
+    "country": "Austria",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0259"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 17,
+    "surname": "Simonetti",
+    "name": "Giuseppe",
+    "origin": "Moggio",
+    "destination": "Klagenfurt",
+    "occupation": "operaio",
+    "date_evidence": "Death: 01/09/1874",
+    "source_reference": "Moggio civil death register 3026, entry 58",
+    "country": "Austria",
+    "notes": "",
+    "node_ids": [
+      "P0122",
+      "P0168"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 18,
+    "surname": "Filaferro",
+    "name": "Caterina",
+    "origin": "Moggio",
+    "destination": "Trasaghis",
+    "occupation": "",
+    "date_evidence": "Death: 20/09/1871",
+    "source_reference": "Moggio civil death register 3026, entry 64",
+    "country": "Italia",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0260"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 19,
+    "surname": "Tessitori",
+    "name": "Daniele",
+    "origin": "Moggio",
+    "destination": "Vordernberg",
+    "occupation": "muratore",
+    "date_evidence": "Death: 1874",
+    "source_reference": "Moggio civil death register 3026, entry 69",
+    "country": "Austria",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0261"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 20,
+    "surname": "Missoni",
+    "name": "Antonio",
+    "origin": "Moggio",
+    "destination": "Moggio di Sotto | Venezia",
+    "occupation": "tintore",
+    "date_evidence": "Death: 1878",
+    "source_reference": "Moggio civil death register 3043, entry 1",
+    "country": "Italia",
+    "notes": "",
+    "node_ids": [
+      "P0046",
+      "P0168",
+      "P0262"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 21,
+    "surname": "Foraboschi",
+    "name": "Gioseffa",
+    "origin": "Moggio",
+    "destination": "Moggio | Dogna",
+    "occupation": "esercente",
+    "date_evidence": "Death: 1878",
+    "source_reference": "Moggio civil death register 3043, entry 2",
+    "country": "Italia",
+    "notes": "",
+    "node_ids": [
+      "P0004",
+      "P0168"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 22,
+    "surname": "Gallizia",
+    "name": "Pietro Davide",
+    "origin": "Moggio",
+    "destination": "Moggio | Moggio",
+    "occupation": "muratore",
+    "date_evidence": "Death: 1878",
+    "source_reference": "Moggio civil death register 3043, entry 3",
+    "country": "Italia",
+    "notes": "Muore in Somp Louf. Va tolto dal computo complessivo. Non so perché sia in questa parte del registro.",
+    "node_ids": [
+      "P0168"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 23,
+    "surname": "Marcon",
+    "name": "Angelo",
+    "origin": "Moggio",
+    "destination": "Bad Goisern am Hallstättersee",
+    "occupation": "",
+    "date_evidence": "Death: 1877",
+    "source_reference": "Moggio civil death register 3043, entry 4",
+    "country": "Austria",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0263"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 24,
+    "surname": "Schiava",
+    "name": "Giovanni Pietro",
+    "origin": "Moggio",
+    "destination": "Sibiu",
+    "occupation": "muratore",
+    "date_evidence": "Death: 1878",
+    "source_reference": "Moggio civil death register 3043, entry 5",
+    "country": "Romania",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0230"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 25,
+    "surname": "Pugnetti",
+    "name": "Giacomo",
+    "origin": "Moggio",
+    "destination": "Amaro",
+    "occupation": "formaggiaio",
+    "date_evidence": "Death: 1878",
+    "source_reference": "Moggio civil death register 3043, entry 6",
+    "country": "Italia",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0264"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 26,
+    "surname": "Fabbro",
+    "name": "Giovanni",
+    "origin": "Moggio",
+    "destination": "Tainach",
+    "occupation": "lavorante di mattoni",
+    "date_evidence": "Death: 1876",
+    "source_reference": "Moggio civil death register 3043, entry 7",
+    "country": "Austria",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0265"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 27,
+    "surname": "Bogoni",
+    "name": "Giovanni Battista",
+    "origin": "Monteforte Alpone",
+    "destination": "Moggio | Amaro",
+    "occupation": "guardia centrica",
+    "date_evidence": "Death: 1878",
+    "source_reference": "Moggio civil death register 3043, entry 8",
+    "country": "Italia",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0264",
+      "P0266"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 28,
+    "surname": "Clonfero",
+    "name": "Giovanni",
+    "origin": "Moggio",
+    "destination": "Murau",
+    "occupation": "capomastro",
+    "date_evidence": "Death: 1878",
+    "source_reference": "Moggio civil death register 3051, entry 1",
+    "country": "Austria",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0233"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 29,
+    "surname": "Faleschini",
+    "name": "Antonio",
+    "origin": "Moggio",
+    "destination": "Udine",
+    "occupation": "muratore",
+    "date_evidence": "Death: 1879",
+    "source_reference": "Moggio civil death register 3051, entry 2",
+    "country": "Italia",
+    "notes": "",
+    "node_ids": [
+      "P0013",
+      "P0168"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 30,
+    "surname": "Di Gallo",
+    "name": "Floreano",
+    "origin": "Dordolla",
+    "destination": "Pontebba",
+    "occupation": "boschiere",
+    "date_evidence": "Death: 1879",
+    "source_reference": "Moggio civil death register 3051, entry 3",
+    "country": "Italia",
+    "notes": "",
+    "node_ids": [
+      "P0001",
+      "P0267"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 31,
+    "surname": "Zanier",
+    "name": "Maria",
+    "origin": "Collelongo",
+    "destination": "Moggio | Udine",
+    "occupation": "contadina",
+    "date_evidence": "Death: 1879",
+    "source_reference": "Moggio civil death register 3051, entry 4",
+    "country": "Italia",
+    "notes": "Muore all'ospedale di Udine.",
+    "node_ids": [
+      "P0013",
+      "P0168",
+      "P0268"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 32,
+    "surname": "Zearo",
+    "name": "Maddalena",
+    "origin": "Moggio",
+    "destination": "Moggio | Venezia",
+    "occupation": "",
+    "date_evidence": "Death: 1879",
+    "source_reference": "Moggio civil death register 3051, entry 5",
+    "country": "Italia",
+    "notes": "Muore nel manicomio femminile di San Clemente.",
+    "node_ids": [
+      "P0046",
+      "P0168"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 33,
+    "surname": "Tolazzi",
+    "name": "Maria",
+    "origin": "Moggio",
+    "destination": "Moggio | Venezia",
+    "occupation": "casalinga",
+    "date_evidence": "Death: 1880",
+    "source_reference": "Moggio civil death register 3059, entry 1",
+    "country": "Italia",
+    "notes": "Muore nel manicomio femminile di San Clemente.",
+    "node_ids": [
+      "P0046",
+      "P0168"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 34,
+    "surname": "Gallizia",
+    "name": "Margherita",
+    "origin": "Moggio",
+    "destination": "Pordenone | Polcenigo",
+    "occupation": "attendente a casa",
+    "date_evidence": "Death: 1879",
+    "source_reference": "Moggio civil death register 3059, entry 2",
+    "country": "Italia",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0269",
+      "P0270"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 35,
+    "surname": "Zanotti",
+    "name": "Felice",
+    "origin": "Moggio",
+    "destination": "Ostbach",
+    "occupation": "tagliapietra",
+    "date_evidence": "Death: 1879",
+    "source_reference": "Moggio civil death register 3059, entry 3",
+    "country": "Austria",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0271"
+    ],
+    "uncertain": true
+  },
+  {
+    "source": "Moggio",
+    "row": 36,
+    "surname": "Missoni",
+    "name": "Andrea",
+    "origin": "Moggio",
+    "destination": "Bruckmühl",
+    "occupation": "annegamento",
+    "date_evidence": "Death: 1879",
+    "source_reference": "Moggio civil death register 3059, entry 4",
+    "country": "Germania",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0272"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 37,
+    "surname": "Missoni",
+    "name": "Giovanni",
+    "origin": "Moggio",
+    "destination": "Celje",
+    "occupation": "",
+    "date_evidence": "Death: 1879",
+    "source_reference": "Moggio civil death register 3059, entry 5",
+    "country": "Slovenia",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0273"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 38,
+    "surname": "Tessitori",
+    "name": "Antonio",
+    "origin": "Moggio",
+    "destination": "Landl",
+    "occupation": "operaio della via ferrata",
+    "date_evidence": "Death: 1880",
+    "source_reference": "Moggio civil death register 3059, entry 6",
+    "country": "Austria",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0274"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 39,
+    "surname": "Tolazzi",
+    "name": "Luigi",
+    "origin": "Moggio",
+    "destination": "Pleolye",
+    "occupation": "muratore",
+    "date_evidence": "Death: 1880",
+    "source_reference": "Moggio civil death register 3059, entry 7",
+    "country": "Bosnia ed Erzegovina",
+    "notes": "Potrebbe trattarsi di Prevlje, oppure di Polje, Busovača.",
+    "node_ids": [
+      "P0168",
+      "P0275"
+    ],
+    "uncertain": true
+  },
+  {
+    "source": "Moggio",
+    "row": 40,
+    "surname": "Treu",
+    "name": "Maria",
+    "origin": "Moggio",
+    "destination": "Udine",
+    "occupation": "serva",
+    "date_evidence": "Death: 1880",
+    "source_reference": "Moggio civil death register 3059, entry 8",
+    "country": "Italia",
+    "notes": "Muore all'ospedale di Udine.",
+    "node_ids": [
+      "P0013",
+      "P0168"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 41,
+    "surname": "Moretti",
+    "name": "Bortolomeo",
+    "origin": "Moggio",
+    "destination": "Zoločiv",
+    "occupation": "muratore",
+    "date_evidence": "Death: 1855",
+    "source_reference": "Moggio civil death register 3068, entry 1",
+    "country": "Ucraina",
+    "notes": "Va escluso; è troppo presto. Anche se è un dato significativo.",
+    "node_ids": [
+      "P0168",
+      "P0276"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 42,
+    "surname": "Simonetti",
+    "name": "Andrea",
+    "origin": "Moggio",
+    "destination": "Schloßberg",
+    "occupation": "muratore",
+    "date_evidence": "Death: 1881",
+    "source_reference": "Moggio civil death register 3068, entry 2",
+    "country": "Austria",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0277"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 43,
+    "surname": "Pitocco",
+    "name": "Francesca",
+    "origin": "Moggio",
+    "destination": "Udine",
+    "occupation": "attendente a casa",
+    "date_evidence": "Death: 1881",
+    "source_reference": "Moggio civil death register 3068, entry 3",
+    "country": "Italia",
+    "notes": "Muore all'ospedale di Udine.",
+    "node_ids": [
+      "P0013",
+      "P0168"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 44,
+    "surname": "Pugnetti",
+    "name": "Andrea",
+    "origin": "Moggio",
+    "destination": "Knittelfeld",
+    "occupation": "muratore",
+    "date_evidence": "Death: 1881",
+    "source_reference": "Moggio civil death register 3068, entry 4",
+    "country": "Austria",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0278"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 45,
+    "surname": "Fabbro",
+    "name": "Luigi",
+    "origin": "Moggio",
+    "destination": "Steinakirchen am Forst",
+    "occupation": "capo muratore",
+    "date_evidence": "Death: 24/12/1881",
+    "source_reference": "Moggio civil death register 3068, entry 5",
+    "country": "Austria",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0279"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 46,
+    "surname": "Fabbro",
+    "name": "Nicolò",
+    "origin": "Moggio",
+    "destination": "Feldkirchen in Kärnten",
+    "occupation": "fornaciaio",
+    "date_evidence": "Death: 1881",
+    "source_reference": "Moggio civil death register 3068, entry 6",
+    "country": "Austria",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0280"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 47,
+    "surname": "Filippi",
+    "name": "Antonio",
+    "origin": "Moggio",
+    "destination": "Sofia",
+    "occupation": "",
+    "date_evidence": "Death: 1881",
+    "source_reference": "Moggio civil death register 3075, entry 1",
+    "country": "Bulgaria",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0281"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 48,
+    "surname": "Zearo",
+    "name": "Daniele",
+    "origin": "Moggio",
+    "destination": "Erlau",
+    "occupation": "operaio sulla via ferrata",
+    "date_evidence": "Death: 1881",
+    "source_reference": "Moggio civil death register 3075, entry 2",
+    "country": "Ungheria",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0282"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 49,
+    "surname": "Della Schiava",
+    "name": "Pietro",
+    "origin": "Moggio",
+    "destination": "Caserta | Caserta",
+    "occupation": "",
+    "date_evidence": "Death: 1882",
+    "source_reference": "Moggio civil death register 3075, entry 3",
+    "country": "Italia",
+    "notes": "All'ospedale militare di Caserta. Fa il soldato.",
+    "node_ids": [
+      "P0168",
+      "P0283",
+      "P0284"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 50,
+    "surname": "Simonetti",
+    "name": "Giuseppe",
+    "origin": "Moggio",
+    "destination": "Važec",
+    "occupation": "operaio sui lavori ferroviari",
+    "date_evidence": "Death: 1870",
+    "source_reference": "Moggio civil death register 3075, entry 4",
+    "country": "Slovacchia",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0285"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 51,
+    "surname": "Bulfon",
+    "name": "Pietro",
+    "origin": "Moggio",
+    "destination": "Moggio | Chiusaforte",
+    "occupation": "tagliapietra",
+    "date_evidence": "Death: 1882",
+    "source_reference": "Moggio civil death register 3075, entry 5",
+    "country": "Italia",
+    "notes": "",
+    "node_ids": [
+      "P0022",
+      "P0168"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 52,
+    "surname": "Gallizia",
+    "name": "Giovanni",
+    "origin": "Dordolla",
+    "destination": "Malborghetto",
+    "occupation": "lavorante alla fortezza di Malborghetto",
+    "date_evidence": "Death: 1881",
+    "source_reference": "Moggio civil death register 3075, entry 6",
+    "country": "Italia",
+    "notes": "",
+    "node_ids": [
+      "P0105",
+      "P0267"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 53,
+    "surname": "Simonetti",
+    "name": "Luigi",
+    "origin": "Moggio",
+    "destination": "Aflenz Kurort",
+    "occupation": "muratore",
+    "date_evidence": "Death: 1881",
+    "source_reference": "Moggio civil death register 3075, entry 7",
+    "country": "Austria",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0286"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 54,
+    "surname": "Pitocco",
+    "name": "Luigi",
+    "origin": "Moggio",
+    "destination": "Pontafel",
+    "occupation": "fornaciaio",
+    "date_evidence": "Death: 1881",
+    "source_reference": "Moggio civil death register 3075, entry 8",
+    "country": "Italia",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0287"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 55,
+    "surname": "Di Gallo",
+    "name": "Giovanni",
+    "origin": "Moggio",
+    "destination": "Schela Cladovei",
+    "occupation": "",
+    "date_evidence": "Death: 1879",
+    "source_reference": "Moggio civil death register 3084, entry 1",
+    "country": "Romania",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0288"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 56,
+    "surname": "Simonetti",
+    "name": "Giovanni",
+    "origin": "Moggio",
+    "destination": "Neuhaus",
+    "occupation": "",
+    "date_evidence": "Death: 1883",
+    "source_reference": "Moggio civil death register 3084, entry 2",
+    "country": "Austria",
+    "notes": "Unterdorf dovrebbe essere una borgata di Neuhaus",
+    "node_ids": [
+      "P0168",
+      "P0289"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 57,
+    "surname": "Missoni",
+    "name": "Andrea",
+    "origin": "Moggio",
+    "destination": "Feistritz im Rosental",
+    "occupation": "fabbro",
+    "date_evidence": "Death: 1883",
+    "source_reference": "Moggio civil death register 3084, entry 3",
+    "country": "Austria",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0290"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 58,
+    "surname": "Gallizia",
+    "name": "Giuseppe",
+    "origin": "Moggio",
+    "destination": "Ouled Rahmoune",
+    "occupation": "muratore",
+    "date_evidence": "Death: 1879",
+    "source_reference": "Moggio civil death register 3084, entry 4",
+    "country": "Algeria",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0291"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 59,
+    "surname": "Linassi",
+    "name": "Rosalia",
+    "origin": "Chiusaforte",
+    "destination": "Moggio | Udine",
+    "occupation": "contadina",
+    "date_evidence": "Death: 1883",
+    "source_reference": "Moggio civil death register 3084, entry 5",
+    "country": "Italia",
+    "notes": "Muore all'ospedale di Udine.",
+    "node_ids": [
+      "P0013",
+      "P0022",
+      "P0168"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 60,
+    "surname": "Cozzi",
+    "name": "Luigi",
+    "origin": "Moggio",
+    "destination": "Fluntern",
+    "occupation": "muratore",
+    "date_evidence": "Death: 1882",
+    "source_reference": "Moggio civil death register 3084, entry 6",
+    "country": "Svizzera",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0292"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 61,
+    "surname": "Simonetti",
+    "name": "Vincenzo",
+    "origin": "Moggio",
+    "destination": "Bilek",
+    "occupation": "operaio",
+    "date_evidence": "Death: 1883",
+    "source_reference": "Moggio civil death register 3084, entry 7",
+    "country": "Repubblica Ceca",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0293"
+    ],
+    "uncertain": true
+  },
+  {
+    "source": "Moggio",
+    "row": 62,
+    "surname": "Simonetti",
+    "name": "Davide",
+    "origin": "Moggio",
+    "destination": "Kapfenberg",
+    "occupation": "muratore",
+    "date_evidence": "Death: 1882",
+    "source_reference": "Moggio civil death register 3084, entry 8",
+    "country": "Austria",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0294"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 63,
+    "surname": "Fabbro",
+    "name": "Giuseppe",
+    "origin": "Moggio",
+    "destination": "Gräbern-Prebl",
+    "occupation": "fornaciaio",
+    "date_evidence": "Death: 1882",
+    "source_reference": "Moggio civil death register 3084, entry 9",
+    "country": "Austria",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0295"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 64,
+    "surname": "Simonetti",
+    "name": "Giovanni",
+    "origin": "Moggio",
+    "destination": "Leutschach an der Weinstraße",
+    "occupation": "operaio",
+    "date_evidence": "Death: 1883",
+    "source_reference": "Moggio civil death register 3084, entry 10",
+    "country": "Austria",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0296"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 65,
+    "surname": "Missoni",
+    "name": "Massimino",
+    "origin": "Moggio",
+    "destination": "Sankt Marein im Mürztal",
+    "occupation": "",
+    "date_evidence": "Death: 1883",
+    "source_reference": "Moggio civil death register 3084, entry 11",
+    "country": "Austria",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0297"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 66,
+    "surname": "Faleschini",
+    "name": "Michele",
+    "origin": "Moggio",
+    "destination": "Trofaiach",
+    "occupation": "muratore",
+    "date_evidence": "Death: 1883",
+    "source_reference": "Moggio civil death register 3091, entry 1",
+    "country": "Austria",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0298"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 67,
+    "surname": "Faleschini",
+    "name": "Michele",
+    "origin": "Moggio",
+    "destination": "Udine",
+    "occupation": "imprenditore",
+    "date_evidence": "Death: 1884",
+    "source_reference": "Moggio civil death register 3091, entry 2",
+    "country": "Italia",
+    "notes": "",
+    "node_ids": [
+      "P0013",
+      "P0168"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 68,
+    "surname": "Della Schiava",
+    "name": "Giovanni",
+    "origin": "Moggio",
+    "destination": "Miskolc",
+    "occupation": "muratore",
+    "date_evidence": "Death: 1883",
+    "source_reference": "Moggio civil death register 3091, entry 3",
+    "country": "Ungheria",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0299"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 69,
+    "surname": "Treu",
+    "name": "Giuseppe",
+    "origin": "Moggio",
+    "destination": "Leoben",
+    "occupation": "operaio",
+    "date_evidence": "Death: 1883",
+    "source_reference": "Moggio civil death register 3096, entry 1",
+    "country": "Austria",
+    "notes": "Muore all'osperale di Leoben.",
+    "node_ids": [
+      "P0168",
+      "P0300"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 70,
+    "surname": "Bulfon",
+    "name": "Anna",
+    "origin": "Finkenstein am Faaker See",
+    "destination": "Finkenstein am Faaker See | Finkenstein am Faaker See",
+    "occupation": "",
+    "date_evidence": "Death: 1883",
+    "source_reference": "Moggio civil death register 3096, entry 2",
+    "country": "Austria",
+    "notes": "",
+    "node_ids": [
+      "P0301",
+      "P0302"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 71,
+    "surname": "Chieu",
+    "name": "Andrea",
+    "origin": "Moggio",
+    "destination": "Udine",
+    "occupation": "",
+    "date_evidence": "Death: 1887",
+    "source_reference": "Moggio civil death register 3104, entry 1",
+    "country": "Italia",
+    "notes": "Muore all'ospedale di Udine.",
+    "node_ids": [
+      "P0013",
+      "P0168"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 72,
+    "surname": "Marcon",
+    "name": "Lucia",
+    "origin": "Chiusaforte",
+    "destination": "Moggio | Tiffen",
+    "occupation": "",
+    "date_evidence": "Death: 1886",
+    "source_reference": "Moggio civil death register 3104, entry 2",
+    "country": "Austria",
+    "notes": "",
+    "node_ids": [
+      "P0022",
+      "P0168",
+      "P0303"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 73,
+    "surname": "Gallizia",
+    "name": "Pietro",
+    "origin": "Moggio",
+    "destination": "Čačak",
+    "occupation": "operaio",
+    "date_evidence": "Death: 1886",
+    "source_reference": "Moggio civil death register 3104, entry 3",
+    "country": "Serbia",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0304"
+    ],
+    "uncertain": true
+  },
+  {
+    "source": "Moggio",
+    "row": 74,
+    "surname": "Franz",
+    "name": "Anna",
+    "origin": "Moggio",
+    "destination": "Moggio | Dogna",
+    "occupation": "agiata",
+    "date_evidence": "Death: 1887",
+    "source_reference": "Moggio civil death register 3104, entry 4",
+    "country": "Italia",
+    "notes": "",
+    "node_ids": [
+      "P0004",
+      "P0168"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 75,
+    "surname": "Treu",
+    "name": "Pietro",
+    "origin": "Moggio",
+    "destination": "Bučač",
+    "occupation": "",
+    "date_evidence": "Death: 1884",
+    "source_reference": "Moggio civil death register 3104, entry 5",
+    "country": "Ucraina",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0305"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 76,
+    "surname": "Treu",
+    "name": "Andrea",
+    "origin": "Moggio",
+    "destination": "Mürzzuschlag",
+    "occupation": "muratore",
+    "date_evidence": "Death: 1885",
+    "source_reference": "Moggio civil death register 3104, entry 6",
+    "country": "Austria",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0306"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 77,
+    "surname": "Di Gallo",
+    "name": "Angelo",
+    "origin": "Wurchern",
+    "destination": "Radlje ob Dravi",
+    "occupation": "muratore",
+    "date_evidence": "Death: 1886",
+    "source_reference": "Moggio civil death register 3104, entry 7",
+    "country": "Slovenia",
+    "notes": "",
+    "node_ids": [
+      "P0307",
+      "P0308"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 78,
+    "surname": "Vittore",
+    "name": "Maria",
+    "origin": "Moggio",
+    "destination": "Moggio | Laipacco",
+    "occupation": "villica",
+    "date_evidence": "Death: 1887",
+    "source_reference": "Moggio civil death register 3104, entry 8",
+    "country": "Italia",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0309"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 79,
+    "surname": "Bulfon",
+    "name": "Luigi",
+    "origin": "Moggio",
+    "destination": "Muscoli",
+    "occupation": "",
+    "date_evidence": "Death: 1886",
+    "source_reference": "Moggio civil death register 3104, entry 9",
+    "country": "Italia",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0310"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 80,
+    "surname": "Della Schiava",
+    "name": "Giuseppe",
+    "origin": "Moggio",
+    "destination": "Spittal an der Drau",
+    "occupation": "",
+    "date_evidence": "Death: 1886",
+    "source_reference": "Moggio civil death register 3104, entry 10",
+    "country": "Italia",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0311"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 81,
+    "surname": "Battaglia",
+    "name": "Nicolò",
+    "origin": "Catania",
+    "destination": "Moggio | Udine",
+    "occupation": "pensionato",
+    "date_evidence": "Death: 1888",
+    "source_reference": "Moggio civil death register 3104, entry 1",
+    "country": "Italia",
+    "notes": "Muore all'ospedale di Udine.",
+    "node_ids": [
+      "P0013",
+      "P0168",
+      "P0312"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 82,
+    "surname": "Missoni",
+    "name": "Pietro Paolo",
+    "origin": "Moggio",
+    "destination": "Brăila",
+    "occupation": "muratore",
+    "date_evidence": "Death: 1887",
+    "source_reference": "Moggio civil death register 3104, entry 2",
+    "country": "Romania",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0313"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 83,
+    "surname": "Pitocco",
+    "name": "Pietro",
+    "origin": "Moggio",
+    "destination": "Savok",
+    "occupation": "operaio",
+    "date_evidence": "Death: 1887",
+    "source_reference": "Moggio civil death register 3104, entry 3",
+    "country": "",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0314"
+    ],
+    "uncertain": true
+  },
+  {
+    "source": "Moggio",
+    "row": 84,
+    "surname": "Di Gallo",
+    "name": "Maria",
+    "origin": "Moggio",
+    "destination": "Tiffen",
+    "occupation": "attendente a casa",
+    "date_evidence": "Death: 1887",
+    "source_reference": "Moggio civil death register 3104, entry 4",
+    "country": "Austria",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0303"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 85,
+    "surname": "Marcon",
+    "name": "Giuseppe",
+    "origin": "Moggio",
+    "destination": "Železná Ruda",
+    "occupation": "",
+    "date_evidence": "Death: 1884",
+    "source_reference": "Moggio civil death register 3104, entry 5",
+    "country": "Repubblica Ceca",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0315"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 86,
+    "surname": "Di Gallo",
+    "name": "Carlo",
+    "origin": "Moggio",
+    "destination": "Graz",
+    "occupation": "muratore",
+    "date_evidence": "Death: 1887",
+    "source_reference": "Moggio civil death register 3104, entry 6",
+    "country": "Austria",
+    "notes": "",
+    "node_ids": [
+      "P0119",
+      "P0168"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 87,
+    "surname": "Simonetti",
+    "name": "Carlo",
+    "origin": "Moggio",
+    "destination": "Fiume",
+    "occupation": "muratore",
+    "date_evidence": "Death: 1887",
+    "source_reference": "Moggio civil death register 3104, entry 7",
+    "country": "Croazia",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0231"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 88,
+    "surname": "Vidoni",
+    "name": "Roberto",
+    "origin": "Moggio",
+    "destination": "Wolfsberg",
+    "occupation": "",
+    "date_evidence": "Death: 1887",
+    "source_reference": "Moggio civil death register 3104, entry 8",
+    "country": "Austria",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0227"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 89,
+    "surname": "Bulfon",
+    "name": "Domenico",
+    "origin": "Moggio",
+    "destination": "Gemona del Friuli",
+    "occupation": "questuante",
+    "date_evidence": "Death: 1888",
+    "source_reference": "Moggio civil death register 3104, entry 9",
+    "country": "Italia",
+    "notes": "",
+    "node_ids": [
+      "P0052",
+      "P0168"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 90,
+    "surname": "Fuso",
+    "name": "Tommaso",
+    "origin": "Moggio",
+    "destination": "Massaua",
+    "occupation": "",
+    "date_evidence": "Death: 1887",
+    "source_reference": "Moggio civil death register 3104, entry 10",
+    "country": "Eritrea",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0316"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 91,
+    "surname": "Zearo",
+    "name": "Orsola",
+    "origin": "Moggio",
+    "destination": "Udine",
+    "occupation": "contadina",
+    "date_evidence": "Death: 1888",
+    "source_reference": "Moggio civil death register 3104, entry 11",
+    "country": "Italia",
+    "notes": "Muore all'ospedale di Udine.",
+    "node_ids": [
+      "P0013",
+      "P0168"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 92,
+    "surname": "Missoni",
+    "name": "Luigi",
+    "origin": "Moggio",
+    "destination": "Počitelj",
+    "occupation": "",
+    "date_evidence": "Death: 1886",
+    "source_reference": "Moggio civil death register 3104, entry 12",
+    "country": "Bosnia ed Erzegovina",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0317"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 93,
+    "surname": "Berti",
+    "name": "Eugenio",
+    "origin": "Moggio",
+    "destination": "San Daniele del Friuli",
+    "occupation": "villico",
+    "date_evidence": "Death: 1887",
+    "source_reference": "Moggio civil death register 3104, entry 13",
+    "country": "Italia",
+    "notes": "Muore all'ospedale di San Daniele del Friuli.",
+    "node_ids": [
+      "P0095",
+      "P0168"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 94,
+    "surname": "Del Fabbro",
+    "name": "Andrea",
+    "origin": "Moggio",
+    "destination": "Deutschlandsberg",
+    "occupation": "capomastro",
+    "date_evidence": "Death: 1887",
+    "source_reference": "Moggio civil death register 3104, entry 14",
+    "country": "Austria",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0318"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 95,
+    "surname": "Tolazzi",
+    "name": "Daniele",
+    "origin": "Moggio",
+    "destination": "Dordolla | Pontebba",
+    "occupation": "muratore",
+    "date_evidence": "Death: 1888",
+    "source_reference": "Moggio civil death register 3104, entry 15",
+    "country": "Italia",
+    "notes": "",
+    "node_ids": [
+      "P0001",
+      "P0168",
+      "P0267"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 96,
+    "surname": "Di Gallo",
+    "name": "Orsola",
+    "origin": "Moggio",
+    "destination": "Moggio di Sotto | Venezia",
+    "occupation": "",
+    "date_evidence": "Death: 1888",
+    "source_reference": "Moggio civil death register 3104, entry 16",
+    "country": "Italia",
+    "notes": "",
+    "node_ids": [
+      "P0046",
+      "P0168",
+      "P0262"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 97,
+    "surname": "Fuso",
+    "name": "Michele",
+    "origin": "Moggio",
+    "destination": "Portogruaro",
+    "occupation": "",
+    "date_evidence": "Death: 1888",
+    "source_reference": "Moggio civil death register 3104, entry 17",
+    "country": "Italia",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0319"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 98,
+    "surname": "Resman",
+    "name": "Giacomo",
+    "origin": "Moggio",
+    "destination": "Udine",
+    "occupation": "fornaciaio",
+    "date_evidence": "Death: 1890",
+    "source_reference": "Moggio civil death register 3114, entry 1",
+    "country": "Italia",
+    "notes": "Muore all'ospedale di Udine.",
+    "node_ids": [
+      "P0013",
+      "P0168"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 99,
+    "surname": "Treu",
+    "name": "Edoardo",
+    "origin": "Moggio",
+    "destination": "Graz",
+    "occupation": "",
+    "date_evidence": "Death: 1889",
+    "source_reference": "Moggio civil death register 3114, entry 2",
+    "country": "Austria",
+    "notes": "",
+    "node_ids": [
+      "P0119",
+      "P0168"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 100,
+    "surname": "Faleschini",
+    "name": "Giovanni",
+    "origin": "Moggio",
+    "destination": "Graz",
+    "occupation": "operaio",
+    "date_evidence": "Death: 1889",
+    "source_reference": "Moggio civil death register 3114, entry 3",
+    "country": "Austria",
+    "notes": "Muore all'ospedale di Graz.",
+    "node_ids": [
+      "P0119",
+      "P0168"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 101,
+    "surname": "Fabbro",
+    "name": "Daniele",
+    "origin": "Moggio",
+    "destination": "Neuhaus",
+    "occupation": "muratore",
+    "date_evidence": "Death: 1889",
+    "source_reference": "Moggio civil death register 3114, entry 4",
+    "country": "Austria",
+    "notes": "Ort Schwabegg / Žvabek è oggi nel comune di Neuhaus. Interpreto Oberdorf come una parte di quella comunità.",
+    "node_ids": [
+      "P0168",
+      "P0289"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 102,
+    "surname": "Treu",
+    "name": "Anna Maria",
+    "origin": "Moggio",
+    "destination": "Tiffen",
+    "occupation": "",
+    "date_evidence": "Death: 1889",
+    "source_reference": "Moggio civil death register 3114, entry 5",
+    "country": "Austria",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0303"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 103,
+    "surname": "Vidoni",
+    "name": "Virginia",
+    "origin": "Moggio",
+    "destination": "Tiffen",
+    "occupation": "",
+    "date_evidence": "Death: 1889",
+    "source_reference": "Moggio civil death register 3114, entry 6",
+    "country": "Austria",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0303"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 104,
+    "surname": "Vidoni",
+    "name": "Antonio Pietro",
+    "origin": "Moggio",
+    "destination": "Tiffen",
+    "occupation": "muratore",
+    "date_evidence": "Death: 1889",
+    "source_reference": "Moggio civil death register 3114, entry 7",
+    "country": "Austria",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0303"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 105,
+    "surname": "Bulfon",
+    "name": "Francesco",
+    "origin": "Moggio",
+    "destination": "Tiffen",
+    "occupation": "capomastro muratore",
+    "date_evidence": "Death: 1889",
+    "source_reference": "Moggio civil death register 3114, entry 8",
+    "country": "Austria",
+    "notes": "L'età non si indica",
+    "node_ids": [
+      "P0168",
+      "P0303"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 106,
+    "surname": "Di Gallo",
+    "name": "Domenico",
+    "origin": "Moggio",
+    "destination": "Jambol",
+    "occupation": "",
+    "date_evidence": "Death: 1889",
+    "source_reference": "Moggio civil death register 3114, entry 9",
+    "country": "Bulgaria",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0320"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 107,
+    "surname": "Melocco",
+    "name": "Biagio",
+    "origin": "Moggio",
+    "destination": "Târgu Jiu",
+    "occupation": "fiammiferaio",
+    "date_evidence": "Death: 1889",
+    "source_reference": "Moggio civil death register 3114, entry 10",
+    "country": "Romania",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0321"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 108,
+    "surname": "Faleschini",
+    "name": "Osualdo",
+    "origin": "Moggio",
+    "destination": "Moggio | Caporiacco",
+    "occupation": "muratore",
+    "date_evidence": "Death: 1890",
+    "source_reference": "Moggio civil death register 3114, entry 11",
+    "country": "Italia",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0322"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 109,
+    "surname": "Gardel",
+    "name": "Gio Batta",
+    "origin": "Moggio",
+    "destination": "Klagenfurt",
+    "occupation": "muratore",
+    "date_evidence": "Death: 1889",
+    "source_reference": "Moggio civil death register 3114, entry 12",
+    "country": "Austria",
+    "notes": "",
+    "node_ids": [
+      "P0122",
+      "P0168"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 110,
+    "surname": "Bulfon",
+    "name": "Ferdinando",
+    "origin": "Ovedasso",
+    "destination": "Segnacco",
+    "occupation": "contadino",
+    "date_evidence": "Death: 1890",
+    "source_reference": "Moggio civil death register 3114, entry 13",
+    "country": "Italia",
+    "notes": "… residente in Molinis-Segnacco, nato in Ovedasso di Moggio da Giuseppe, contadino, residente in Molinis-Segnacco, e dalla fua Maria Schiavi, era villica, domiciliata in vita in detto Ovedasso, celibe. …",
+    "node_ids": [
+      "P0323",
+      "P0324"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 111,
+    "surname": "Pitocco",
+    "name": "Nicolò",
+    "origin": "Moggio",
+    "destination": "Sofia",
+    "occupation": "muratore",
+    "date_evidence": "Death: 1890",
+    "source_reference": "Moggio civil death register 3114, entry 14",
+    "country": "Bulgaria",
+    "notes": "L'atto viene registrato nel Consolato italiano di Sofia.",
+    "node_ids": [
+      "P0168",
+      "P0281"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 112,
+    "surname": "Foraboschi",
+    "name": "Francesca",
+    "origin": "Moggio",
+    "destination": "Moggio | Amaro",
+    "occupation": "contadina",
+    "date_evidence": "Death: 1890",
+    "source_reference": "Moggio civil death register 3115, entry 15",
+    "country": "Italia",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0264"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 113,
+    "surname": "Di Gallo",
+    "name": "Lucia",
+    "origin": "Moggio",
+    "destination": "Caneva",
+    "occupation": "villica",
+    "date_evidence": "Death: 1890",
+    "source_reference": "Moggio civil death register 3115, entry 16",
+    "country": "Italia",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0325"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 114,
+    "surname": "Gardel",
+    "name": "Giovanni Battista",
+    "origin": "Moggio",
+    "destination": "Klagenfurt",
+    "occupation": "",
+    "date_evidence": "Death: 1890",
+    "source_reference": "Moggio civil death register 3115, entry 17",
+    "country": "Austria",
+    "notes": "",
+    "node_ids": [
+      "P0122",
+      "P0168"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 115,
+    "surname": "Gallizia",
+    "name": "Pietro",
+    "origin": "Moggio",
+    "destination": "Metnitz",
+    "occupation": "operaio muratore",
+    "date_evidence": "Death: 1890",
+    "source_reference": "Moggio civil death register 3115, entry 18",
+    "country": "Austria",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0326"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 116,
+    "surname": "Foramitti",
+    "name": "Canciano",
+    "origin": "Moggio",
+    "destination": "Chiavenna",
+    "occupation": "",
+    "date_evidence": "Death: 1890",
+    "source_reference": "Moggio civil death register 3115, entry 19",
+    "country": "Italia",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0327"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 117,
+    "surname": "Gardel",
+    "name": "Pietro",
+    "origin": "Moggio",
+    "destination": "Trofaiach",
+    "occupation": "muratore",
+    "date_evidence": "Death: 1890",
+    "source_reference": "Moggio civil death register 3119, entry 1",
+    "country": "Austria",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0298"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 118,
+    "surname": "Zanier",
+    "name": "Francesco",
+    "origin": "Moggio",
+    "destination": "Kanesberg",
+    "occupation": "scolaro",
+    "date_evidence": "Death: 1890",
+    "source_reference": "Moggio civil death register 3119, entry 2",
+    "country": "Austria",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0328"
+    ],
+    "uncertain": true
+  },
+  {
+    "source": "Moggio",
+    "row": 119,
+    "surname": "Gallizia",
+    "name": "Pietro",
+    "origin": "Moggio",
+    "destination": "Fidenza",
+    "occupation": "soldato",
+    "date_evidence": "Death: 1891",
+    "source_reference": "Moggio civil death register 3119, entry 3",
+    "country": "Italia",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0329"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 120,
+    "surname": "Pitocco",
+    "name": "Nicolò",
+    "origin": "Sofia",
+    "destination": "Sofia",
+    "occupation": "",
+    "date_evidence": "Death: 1890",
+    "source_reference": "Moggio civil death register 3119, entry 4",
+    "country": "Bulgaria",
+    "notes": "",
+    "node_ids": [
+      "P0281",
+      "P0330"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 121,
+    "surname": "Di Gallo",
+    "name": "Sebastiano",
+    "origin": "Moggio",
+    "destination": "Daruvar",
+    "occupation": "operaio nel bosco",
+    "date_evidence": "Death: 1890",
+    "source_reference": "Moggio civil death register 3119, entry 5",
+    "country": "Croazia",
+    "notes": "L'età non si dichiara, e nemmeno la causa di morte.",
+    "node_ids": [
+      "P0168",
+      "P0331"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 122,
+    "surname": "Di Gallo",
+    "name": "Lucia",
+    "origin": "Moggio",
+    "destination": "Resiutta",
+    "occupation": "domestica",
+    "date_evidence": "Death: 1891",
+    "source_reference": "Moggio civil death register 3119, entry 6",
+    "country": "Italia",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0332"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 123,
+    "surname": "Filaferro",
+    "name": "Eustachio",
+    "origin": "Moggio",
+    "destination": "Bruck an der Mur",
+    "occupation": "garzone muratore",
+    "date_evidence": "Death: 1890",
+    "source_reference": "Moggio civil death register 3119, entry 7",
+    "country": "Austria",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0333"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 124,
+    "surname": "Cordignano",
+    "name": "Alberto",
+    "origin": "Moggio",
+    "destination": "Aussel",
+    "occupation": "",
+    "date_evidence": "Death: 1888",
+    "source_reference": "Moggio civil death register 3119, entry 8",
+    "country": "",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0334"
+    ],
+    "uncertain": true
+  },
+  {
+    "source": "Moggio",
+    "row": 125,
+    "surname": "Benedičič",
+    "name": "Anna",
+    "origin": "",
+    "destination": "Moggio | Finkenstein am Faaker See",
+    "occupation": "",
+    "date_evidence": "Death: 1890",
+    "source_reference": "Moggio civil death register 3119, entry 9",
+    "country": "Austria",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0302"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 126,
+    "surname": "Faleschini",
+    "name": "Emma",
+    "origin": "Moggio",
+    "destination": "Costanza",
+    "occupation": "",
+    "date_evidence": "Death: 1891",
+    "source_reference": "Moggio civil death register 3119, entry 11",
+    "country": "Romania",
+    "notes": "Il n. 10 è una rettifica, per errata registrazione del nome del padre del defunto. Per ora non trascrivo.",
+    "node_ids": [
+      "P0168",
+      "P0335"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 127,
+    "surname": "Zearo",
+    "name": "Caterina",
+    "origin": "Moggio",
+    "destination": "Pontebba",
+    "occupation": "casalinga",
+    "date_evidence": "Death: 1891",
+    "source_reference": "Moggio civil death register 3119, entry 12",
+    "country": "Italia",
+    "notes": "",
+    "node_ids": [
+      "P0001",
+      "P0168"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 128,
+    "surname": "Filippi",
+    "name": "Daniele",
+    "origin": "Moggio",
+    "destination": "Giaffa",
+    "occupation": "muratore",
+    "date_evidence": "Death: 1891",
+    "source_reference": "Moggio civil death register 3119, entry 13",
+    "country": "Israle",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0336"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 129,
+    "surname": "Di Gallo",
+    "name": "Luigi",
+    "origin": "Moggio",
+    "destination": "Graz",
+    "occupation": "muratore",
+    "date_evidence": "Death: 1884",
+    "source_reference": "Moggio civil death register 3119, entry 14",
+    "country": "Austria",
+    "notes": "",
+    "node_ids": [
+      "P0119",
+      "P0168"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 130,
+    "surname": "Biancolini",
+    "name": "Giacomo",
+    "origin": "Caneva",
+    "destination": "Moggio | Tolmezzo",
+    "occupation": "",
+    "date_evidence": "Death: 1892",
+    "source_reference": "Moggio civil death register 3123, entry 1",
+    "country": "Italia",
+    "notes": "",
+    "node_ids": [
+      "P0041",
+      "P0168",
+      "P0337"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 131,
+    "surname": "Treu",
+    "name": "Ludovico",
+    "origin": "Kappel",
+    "destination": "Moggio | Klagenfurt",
+    "occupation": "garzone pittore",
+    "date_evidence": "Death: 1891",
+    "source_reference": "Moggio civil death register 3123, entry 2",
+    "country": "Austria",
+    "notes": "",
+    "node_ids": [
+      "P0122",
+      "P0168",
+      "P0338"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 132,
+    "surname": "Bulfon",
+    "name": "Giovanni",
+    "origin": "Moggio",
+    "destination": "Asmara",
+    "occupation": "carabiniere",
+    "date_evidence": "Death: 1891",
+    "source_reference": "Moggio civil death register 3123, entry 3",
+    "country": "Eritrea",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0339"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 133,
+    "surname": "Franz",
+    "name": "Giuseppe",
+    "origin": "Moggio",
+    "destination": "Târgu Jiu",
+    "occupation": "muratore",
+    "date_evidence": "Death: 1891",
+    "source_reference": "Moggio civil death register 3123, entry 4",
+    "country": "Romania",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0321"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 134,
+    "surname": "Lavagnol",
+    "name": "Pietro",
+    "origin": "Moggio",
+    "destination": "Atene",
+    "occupation": "",
+    "date_evidence": "Death: 1892",
+    "source_reference": "Moggio civil death register 3123, entry 5",
+    "country": "Grecia",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0340"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 135,
+    "surname": "Tolazzi",
+    "name": "Isidoro",
+    "origin": "Moggio",
+    "destination": "Ptuj",
+    "occupation": "muratore",
+    "date_evidence": "Death: 12/08/1892",
+    "source_reference": "Moggio civil death register 3123, entry 6",
+    "country": "Slovenia",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0341"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 136,
+    "surname": "Zearo",
+    "name": "Francesca",
+    "origin": "Moggio",
+    "destination": "Gemona del Friuli",
+    "occupation": "contadina",
+    "date_evidence": "Death: 1892",
+    "source_reference": "Moggio civil death register 3123, entry 7",
+    "country": "Italia",
+    "notes": "Muore all'ospedale di Gemona.",
+    "node_ids": [
+      "P0052",
+      "P0168"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 137,
+    "surname": "Gallo",
+    "name": "Luigi",
+    "origin": "Moggio",
+    "destination": "Radlje ob Dravi",
+    "occupation": "muratore",
+    "date_evidence": "Death: 1891",
+    "source_reference": "Moggio civil death register 3123, entry 8",
+    "country": "Slovenia",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0308"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 138,
+    "surname": "Bulfon",
+    "name": "Giovanni",
+    "origin": "Ovedasso",
+    "destination": "Moggio | Resiutta",
+    "occupation": "fornaciaio",
+    "date_evidence": "Death: 1892",
+    "source_reference": "Moggio civil death register 3123, entry 9",
+    "country": "Italia",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0323",
+      "P0332"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 139,
+    "surname": "Di Gallo",
+    "name": "Tommaso",
+    "origin": "Moggio",
+    "destination": "Glarona",
+    "occupation": "muratore",
+    "date_evidence": "Death: 1892",
+    "source_reference": "Moggio civil death register 3123, entry 10",
+    "country": "Svizzera",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0342"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 140,
+    "surname": "Missoni",
+    "name": "Andrea",
+    "origin": "Moggio",
+    "destination": "Riesbach | Zurigo",
+    "occupation": "albergatore",
+    "date_evidence": "Death: 1892",
+    "source_reference": "Moggio civil death register 3123, entry 11",
+    "country": "Svizzera",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0343",
+      "P0344"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 141,
+    "surname": "Marcon",
+    "name": "Paolo",
+    "origin": "Moggio",
+    "destination": "Klagenfurt",
+    "occupation": "",
+    "date_evidence": "Death: 1892",
+    "source_reference": "Moggio civil death register 3127, entry 1",
+    "country": "Austria",
+    "notes": "",
+    "node_ids": [
+      "P0122",
+      "P0168"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 142,
+    "surname": "Cordignano",
+    "name": "Silvio",
+    "origin": "Moggio",
+    "destination": "Obodnica Donja",
+    "occupation": "muratore",
+    "date_evidence": "Death: 1892",
+    "source_reference": "Moggio civil death register 3127, entry 2",
+    "country": "Bosnia ed Erzegovina",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0345"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 143,
+    "surname": "Locatelli",
+    "name": "Giacomo",
+    "origin": "Moggio",
+    "destination": "San Daniele del Friuli | San Daniele del Friuli",
+    "occupation": "pizzicagnolo",
+    "date_evidence": "Death: 1893",
+    "source_reference": "Moggio civil death register 3127, entry 3",
+    "country": "Italia",
+    "notes": "",
+    "node_ids": [
+      "P0095",
+      "P0168",
+      "P0346"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 144,
+    "surname": "Ferrazzi",
+    "name": "Giacomo",
+    "origin": "Moggio",
+    "destination": "Bucarest",
+    "occupation": "muratore",
+    "date_evidence": "Death: 1892",
+    "source_reference": "Moggio civil death register 3127, entry 4",
+    "country": "Romania",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0347"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 145,
+    "surname": "Cordignano",
+    "name": "Maria",
+    "origin": "Moggio",
+    "destination": "Venzone | Venzone",
+    "occupation": "casalinga",
+    "date_evidence": "Death: 1893",
+    "source_reference": "Moggio civil death register 3127, entry 5",
+    "country": "Italia",
+    "notes": "",
+    "node_ids": [
+      "P0138",
+      "P0168",
+      "P0348"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 146,
+    "surname": "Missoni",
+    "name": "Nicolò",
+    "origin": "Moggio",
+    "destination": "Sofia",
+    "occupation": "",
+    "date_evidence": "Death: 1892",
+    "source_reference": "Moggio civil death register 3127, entry 6",
+    "country": "Bulgaria",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0281"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 147,
+    "surname": "",
+    "name": "",
+    "origin": "",
+    "destination": "",
+    "occupation": "",
+    "date_evidence": "Death: ",
+    "source_reference": "Moggio civil death register 3127, entry 7",
+    "country": "",
+    "notes": "",
+    "node_ids": [],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 148,
+    "surname": "",
+    "name": "",
+    "origin": "",
+    "destination": "",
+    "occupation": "",
+    "date_evidence": "Death: ",
+    "source_reference": "Moggio civil death register 3127, entry 8",
+    "country": "",
+    "notes": "",
+    "node_ids": [],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 149,
+    "surname": "",
+    "name": "",
+    "origin": "",
+    "destination": "",
+    "occupation": "",
+    "date_evidence": "Death: ",
+    "source_reference": "Moggio civil death register 3127, entry 9",
+    "country": "",
+    "notes": "",
+    "node_ids": [],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 150,
+    "surname": "Di Gallo",
+    "name": "Maria Elvina",
+    "origin": "Moggio",
+    "destination": "Zurigo",
+    "occupation": "",
+    "date_evidence": "Death: 1893",
+    "source_reference": "Moggio civil death register 3127, entry 10",
+    "country": "Svizzera",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0344"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 151,
+    "surname": "Gallizia",
+    "name": "Antonio",
+    "origin": "Moggio",
+    "destination": "Feldkirchen",
+    "occupation": "muratore",
+    "date_evidence": "Death: 1893",
+    "source_reference": "Moggio civil death register 3127, entry 11",
+    "country": "Austria",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0243"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 152,
+    "surname": "Di Gallo",
+    "name": "Giovanni",
+    "origin": "Moggio",
+    "destination": "Feldkirchen",
+    "occupation": "muratore",
+    "date_evidence": "Death: 1892",
+    "source_reference": "Moggio civil death register 3127, entry 12",
+    "country": "Austria",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0243"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 153,
+    "surname": "Della Schiava",
+    "name": "Giuseppe",
+    "origin": "Moggio",
+    "destination": "Villach",
+    "occupation": "scalpellino",
+    "date_evidence": "Death: 1892",
+    "source_reference": "Moggio civil death register 3127, entry 13",
+    "country": "Austria",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0349"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 154,
+    "surname": "Missoni",
+    "name": "Daniele",
+    "origin": "Moggio",
+    "destination": "Lamia",
+    "occupation": "",
+    "date_evidence": "Death: 1892",
+    "source_reference": "Moggio civil death register 3127, entry 14",
+    "country": "Grecia",
+    "notes": "Il n. 15 è una rettifica relativa a Di Gallo Anselmo.",
+    "node_ids": [
+      "P0168",
+      "P0350"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 155,
+    "surname": "Tolazzi",
+    "name": "Adelina",
+    "origin": "Moggio",
+    "destination": "Moggio | Zammelsberg",
+    "occupation": "",
+    "date_evidence": "Death: 1892",
+    "source_reference": "Moggio civil death register 3131, entry 1",
+    "country": "Austria",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0351"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 156,
+    "surname": "Fabbro",
+    "name": "Maria",
+    "origin": "Moggio",
+    "destination": "Krumpendorf am Wörthersee",
+    "occupation": "",
+    "date_evidence": "Death: 1892",
+    "source_reference": "Moggio civil death register 3131, entry 2",
+    "country": "Austria",
+    "notes": "Pirk è una località di Krumpendorf am Wörthersee.",
+    "node_ids": [
+      "P0168",
+      "P0352"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 157,
+    "surname": "Della Schiava",
+    "name": "Silvio",
+    "origin": "Moggio",
+    "destination": "Gemona | Gemona",
+    "occupation": "negoziante",
+    "date_evidence": "Death: 1893",
+    "source_reference": "Moggio civil death register 3131, entry 3",
+    "country": "Italia",
+    "notes": "La notizia al Comune di Gemona avviene dal pretore.",
+    "node_ids": [
+      "P0052",
+      "P0168"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 158,
+    "surname": "Poegl",
+    "name": "Luigia",
+    "origin": "Hart bei Graz",
+    "destination": "Waltendorf",
+    "occupation": "",
+    "date_evidence": "Death: 1893",
+    "source_reference": "Moggio civil death register 3131, entry 4",
+    "country": "Austria",
+    "notes": "",
+    "node_ids": [
+      "P0353",
+      "P0354"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 159,
+    "surname": "Gallizia",
+    "name": "Pietro",
+    "origin": "Moggio",
+    "destination": "Schalkendorf",
+    "occupation": "muratore",
+    "date_evidence": "Death: 1894",
+    "source_reference": "Moggio civil death register 3131, entry 5",
+    "country": "Francia",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0355"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 160,
+    "surname": "Marcon",
+    "name": "Andrea",
+    "origin": "Moggio",
+    "destination": "Edessa",
+    "occupation": "",
+    "date_evidence": "Death: 1893",
+    "source_reference": "Moggio civil death register 3131, entry 6",
+    "country": "Grecia",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0356"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 161,
+    "surname": "Foraboschi",
+    "name": "Pietro",
+    "origin": "Moggio",
+    "destination": "Klein St. Paul",
+    "occupation": "muratore",
+    "date_evidence": "Death: 1893",
+    "source_reference": "Moggio civil death register 3131, entry 7",
+    "country": "Austria",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0357"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 162,
+    "surname": "Faleschini",
+    "name": "Virginio",
+    "origin": "Moggio",
+    "destination": "Foggia",
+    "occupation": "soldato",
+    "date_evidence": "Death: 1885",
+    "source_reference": "Moggio civil death register 3131, entry 8",
+    "country": "Italia",
+    "notes": "Muore nell'Ospedale di San Giovanni di Dio.",
+    "node_ids": [
+      "P0168",
+      "P0358"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 163,
+    "surname": "Di Gallo",
+    "name": "Umberto",
+    "origin": "Moggio",
+    "destination": "Zurigo",
+    "occupation": "muratore",
+    "date_evidence": "Death: 1894",
+    "source_reference": "Moggio civil death register 3131, entry 9",
+    "country": "Svizzera",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0344"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 164,
+    "surname": "Treu",
+    "name": "Alfredo Samuele",
+    "origin": "",
+    "destination": "",
+    "occupation": "",
+    "date_evidence": "Death: ",
+    "source_reference": "Moggio civil death register 3131, entry 10",
+    "country": "",
+    "notes": "",
+    "node_ids": [],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 165,
+    "surname": "",
+    "name": "",
+    "origin": "",
+    "destination": "",
+    "occupation": "",
+    "date_evidence": "Death: ",
+    "source_reference": "Moggio civil death register 3131, entry 11",
+    "country": "",
+    "notes": "",
+    "node_ids": [],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 166,
+    "surname": "Gardel",
+    "name": "Andrea",
+    "origin": "Moggio",
+    "destination": "Thörl",
+    "occupation": "mattonaio",
+    "date_evidence": "Death: 1894",
+    "source_reference": "Moggio civil death register 3131, entry 12",
+    "country": "Austria",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0359"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 167,
+    "surname": "Di Gallo",
+    "name": "Sabina",
+    "origin": "Moggio",
+    "destination": "Klein St. Paul",
+    "occupation": "",
+    "date_evidence": "Death: 1893",
+    "source_reference": "Moggio civil death register 3131, entry 13",
+    "country": "Austria",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0357"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 168,
+    "surname": "Del Fabbro",
+    "name": "Maria",
+    "origin": "Moggio",
+    "destination": "Udine",
+    "occupation": "serva",
+    "date_evidence": "Death: 1894",
+    "source_reference": "Moggio civil death register 3131, entry 14",
+    "country": "Italia",
+    "notes": "Muore all'Ospedale di Udine.",
+    "node_ids": [
+      "P0013",
+      "P0168"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 169,
+    "surname": "Linossi",
+    "name": "Giovanni",
+    "origin": "Resiutta",
+    "destination": "Moggio | Villacco",
+    "occupation": "",
+    "date_evidence": "Death: 1878",
+    "source_reference": "Moggio civil death register 3131, entry 15",
+    "country": "Austria",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0349",
+      "P0360"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 170,
+    "surname": "Virgolino",
+    "name": "Antonio",
+    "origin": "Moggio",
+    "destination": "Perasto",
+    "occupation": "",
+    "date_evidence": "Death: 1882",
+    "source_reference": "Moggio civil death register 3135, entry 1",
+    "country": "Montenegro",
+    "notes": "SI chiama Virgolino ed è nato a Virgulins, probabilmente andrebbe verificato nel registro dei nati della Parrocchia.",
+    "node_ids": [
+      "P0168",
+      "P0361"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 171,
+    "surname": "Simonetti",
+    "name": "Giovanni Battista",
+    "origin": "Moggio",
+    "destination": "Atene",
+    "occupation": "",
+    "date_evidence": "Death: 1894",
+    "source_reference": "Moggio civil death register 3135, entry 2",
+    "country": "Grecia",
+    "notes": "Non è certa l'identità del morto.",
+    "node_ids": [
+      "P0168",
+      "P0340"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 172,
+    "surname": "Gardel",
+    "name": "Lucia",
+    "origin": "Moggio",
+    "destination": "Gemona",
+    "occupation": "",
+    "date_evidence": "Death: 1895",
+    "source_reference": "Moggio civil death register 3135, entry 3",
+    "country": "Italia",
+    "notes": "Muore all'Ospedale di Gemona.",
+    "node_ids": [
+      "P0052",
+      "P0168"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 173,
+    "surname": "Bulfon",
+    "name": "Anselmo",
+    "origin": "Moggio",
+    "destination": "Campolaro",
+    "occupation": "",
+    "date_evidence": "Death: 1895",
+    "source_reference": "Moggio civil death register 3135, entry 4",
+    "country": "Italia",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0362"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 174,
+    "surname": "Foramitti",
+    "name": "Egidio",
+    "origin": "Moggio",
+    "destination": "Klagenfurt",
+    "occupation": "muratore",
+    "date_evidence": "Death: 1895",
+    "source_reference": "Moggio civil death register 3135, entry 5",
+    "country": "Austria",
+    "notes": "",
+    "node_ids": [
+      "P0122",
+      "P0168"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 175,
+    "surname": "Simonetti",
+    "name": "Osvaldo",
+    "origin": "Moggio",
+    "destination": "Atene",
+    "occupation": "",
+    "date_evidence": "Death: 1894",
+    "source_reference": "Moggio civil death register 3135, entry 6",
+    "country": "Grecia",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0340"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 176,
+    "surname": "Gallizia",
+    "name": "Andrea",
+    "origin": "Moggio",
+    "destination": "Bihać",
+    "occupation": "muratore",
+    "date_evidence": "Death: 1893",
+    "source_reference": "Moggio civil death register 3135, entry 7",
+    "country": "Bosnia ed Erzegovina",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0363"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 177,
+    "surname": "Gallizia",
+    "name": "Francesco",
+    "origin": "Moggio",
+    "destination": "Genova",
+    "occupation": "finanziere",
+    "date_evidence": "Death: 1895",
+    "source_reference": "Moggio civil death register 3135, entry 10",
+    "country": "Italia",
+    "notes": "Muore nell'Ospedale militare di Genova.",
+    "node_ids": [
+      "P0168",
+      "P0364"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 178,
+    "surname": "Paletti",
+    "name": "Pasqua",
+    "origin": "Resia",
+    "destination": "Moggio | Udine",
+    "occupation": "contadina",
+    "date_evidence": "Death: 1895",
+    "source_reference": "Moggio civil death register 3135, entry 11",
+    "country": "Italia",
+    "notes": "Muore all'Ospedale di Udine.",
+    "node_ids": [
+      "P0013",
+      "P0028",
+      "P0168"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 179,
+    "surname": "Faleschini",
+    "name": "Michele",
+    "origin": "Moggio",
+    "destination": "Niš",
+    "occupation": "",
+    "date_evidence": "Death: 1884",
+    "source_reference": "Moggio civil death register 3135, entry 12",
+    "country": "Serbia",
+    "notes": "Muore all'Ospedale di Niš.",
+    "node_ids": [
+      "P0168",
+      "P0365"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 180,
+    "surname": "Treu",
+    "name": "Lorenzo",
+    "origin": "Moggio",
+    "destination": "Istanbul",
+    "occupation": "muratore",
+    "date_evidence": "Death: 1895",
+    "source_reference": "Moggio civil death register 3135, entry 13",
+    "country": "Turchia",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0366"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 181,
+    "surname": "Franz",
+    "name": "Giovannina",
+    "origin": "Moggio",
+    "destination": "Tunisi",
+    "occupation": "",
+    "date_evidence": "Death: 1894",
+    "source_reference": "Moggio civil death register 3135, entry 14",
+    "country": "Tunisia",
+    "notes": "L'atto n. 15 riguarda Elisabetta Treu ed è una rettifica.",
+    "node_ids": [
+      "P0168",
+      "P0367"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 182,
+    "surname": "Di Gallo",
+    "name": "Giovanni",
+    "origin": "Ovedasso",
+    "destination": "Bela Voda",
+    "occupation": "",
+    "date_evidence": "Death: 1883",
+    "source_reference": "Moggio civil death register 3138, entry 1",
+    "country": "Serbia",
+    "notes": "",
+    "node_ids": [
+      "P0323",
+      "P0368"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 183,
+    "surname": "Filippi",
+    "name": "Fausto",
+    "origin": "Pontecurone",
+    "destination": "Lissone",
+    "occupation": "",
+    "date_evidence": "Death: 1896",
+    "source_reference": "Moggio civil death register 3138, entry 2",
+    "country": "Italia",
+    "notes": "",
+    "node_ids": [
+      "P0369",
+      "P0370"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 184,
+    "surname": "Zearo",
+    "name": "Giuseppe",
+    "origin": "Moggio",
+    "destination": "Braunau am Inn",
+    "occupation": "",
+    "date_evidence": "Death: 1896",
+    "source_reference": "Moggio civil death register 3138, entry 3",
+    "country": "Austria",
+    "notes": "Il 4. è una rettifica relativa a Sabina Di Gallo.",
+    "node_ids": [
+      "P0168",
+      "P0371"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 185,
+    "surname": "Cragnolini",
+    "name": "Cristoforo",
+    "origin": "Gemona",
+    "destination": "Moggio | Pezmata",
+    "occupation": "",
+    "date_evidence": "Death: 1896",
+    "source_reference": "Moggio civil death register 3138, entry 5",
+    "country": "Turchia",
+    "notes": "",
+    "node_ids": [
+      "P0052",
+      "P0168",
+      "P0372"
+    ],
+    "uncertain": true
+  },
+  {
+    "source": "Moggio",
+    "row": 186,
+    "surname": "Chieu",
+    "name": "Antonio",
+    "origin": "Moggio",
+    "destination": "Ebersdorf",
+    "occupation": "giornaliero",
+    "date_evidence": "Death: 1895",
+    "source_reference": "Moggio civil death register 3138, entry 6",
+    "country": "Austria",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0373"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 187,
+    "surname": "Di Gallo",
+    "name": "Giovanni Battista",
+    "origin": "Moggio",
+    "destination": "Burgruine Prägrad",
+    "occupation": "muratore",
+    "date_evidence": "Death: 1896",
+    "source_reference": "Moggio civil death register 3138, entry 7",
+    "country": "Austria",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0374"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 188,
+    "surname": "Faleschini",
+    "name": "Michele",
+    "origin": "Moggio",
+    "destination": "Tschwarzen",
+    "occupation": "",
+    "date_evidence": "Death: 1894",
+    "source_reference": "Moggio civil death register 3138, entry 8",
+    "country": "Austria",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0375"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 189,
+    "surname": "Perissutti",
+    "name": "Ulrico",
+    "origin": "Pernegg an der Mur",
+    "destination": "Pernegg an der Mur",
+    "occupation": "muratore",
+    "date_evidence": "Death: 1895",
+    "source_reference": "Moggio civil death register 3138, entry 9",
+    "country": "Austria",
+    "notes": "",
+    "node_ids": [
+      "P0376",
+      "P0377"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 190,
+    "surname": "Foraboschi",
+    "name": "Andrea",
+    "origin": "Moggio",
+    "destination": "Moggio | Venzon",
+    "occupation": "imprenditore",
+    "date_evidence": "Death: 1896",
+    "source_reference": "Moggio civil death register 3142, entry 1",
+    "country": "Italia",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0378"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 191,
+    "surname": "Gallizia",
+    "name": "Pietro",
+    "origin": "Moggio",
+    "destination": "Heilbronn",
+    "occupation": "muratore",
+    "date_evidence": "Death: 1896",
+    "source_reference": "Moggio civil death register 3142, entry 2",
+    "country": "Germania",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0379"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 192,
+    "surname": "Gallizia",
+    "name": "Andrea",
+    "origin": "Moggio",
+    "destination": "Chiusaforte",
+    "occupation": "",
+    "date_evidence": "Death: 1897",
+    "source_reference": "Moggio civil death register 3142, entry 3",
+    "country": "Italia",
+    "notes": "",
+    "node_ids": [
+      "P0022",
+      "P0168"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 193,
+    "surname": "Missoni",
+    "name": "Romana",
+    "origin": "Moggio",
+    "destination": "Scheifling",
+    "occupation": "",
+    "date_evidence": "Death: 1896",
+    "source_reference": "Moggio civil death register 3142, entry 4",
+    "country": "Austria",
+    "notes": "I nn. 5-6 sono delle rettifiche relative a Tommaso (ovv. Nicolò) Di Gallo.",
+    "node_ids": [
+      "P0168",
+      "P0380"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 194,
+    "surname": "Zanotti",
+    "name": "Francesco",
+    "origin": "Moggio",
+    "destination": "Ruse",
+    "occupation": "tagliapietra",
+    "date_evidence": "Death: 1897",
+    "source_reference": "Moggio civil death register 3142, entry 7",
+    "country": "Bulgaria",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0381"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 195,
+    "surname": "Della Schiava",
+    "name": "Andrea",
+    "origin": "Moggio",
+    "destination": "Klagenfurt",
+    "occupation": "giornaliero",
+    "date_evidence": "Death: 1895",
+    "source_reference": "Moggio civil death register 3142, entry 8",
+    "country": "Austria",
+    "notes": "",
+    "node_ids": [
+      "P0122",
+      "P0168"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 196,
+    "surname": "Tolazzi",
+    "name": "Orsola",
+    "origin": "Limberg",
+    "destination": "Sankt Urban",
+    "occupation": "",
+    "date_evidence": "Death: 1896",
+    "source_reference": "Moggio civil death register 3142, entry 9",
+    "country": "Austria",
+    "notes": "Probabilmente la nascita a Limberg è in Carinzia (in uno dei due Limberg esistenti, uno a Frantschach-Sankt Gertraud e l'altro a Griffen).",
+    "node_ids": [
+      "P0382",
+      "P0383"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 197,
+    "surname": "Tolazzi",
+    "name": "Pietro",
+    "origin": "Moggio",
+    "destination": "Kirchbach",
+    "occupation": "falegname",
+    "date_evidence": "Death: 1880",
+    "source_reference": "Moggio civil death register 3142, entry 10",
+    "country": "Austria",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0384"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 198,
+    "surname": "Moroldo",
+    "name": "Giacomo",
+    "origin": "Moggio",
+    "destination": "Langenwang",
+    "occupation": "muratore",
+    "date_evidence": "Death: 1881",
+    "source_reference": "Moggio civil death register 3142, entry 11",
+    "country": "Austria",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0385"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 199,
+    "surname": "Zearo",
+    "name": "Giuseppe",
+    "origin": "Moggio",
+    "destination": "Dřevěné Mlýny",
+    "occupation": "muratore",
+    "date_evidence": "Death: 1896",
+    "source_reference": "Moggio civil death register 3142, entry 12",
+    "country": "Repubblica Ceca",
+    "notes": "Holzmühl è il nome tedesco di Dřevěné Mlýny, in Moravia.",
+    "node_ids": [
+      "P0168",
+      "P0386"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 200,
+    "surname": "Bulfon",
+    "name": "Beniamino",
+    "origin": "Moggio",
+    "destination": "Mengeš",
+    "occupation": "",
+    "date_evidence": "Death: 1879",
+    "source_reference": "Moggio civil death register 3142, entry 13",
+    "country": "Slovenia",
+    "notes": "Menges è in Carniola.",
+    "node_ids": [
+      "P0168",
+      "P0387"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 201,
+    "surname": "Simonetti",
+    "name": "Nicolòl",
+    "origin": "Moggio",
+    "destination": "Graz",
+    "occupation": "",
+    "date_evidence": "Death: 1897",
+    "source_reference": "Moggio civil death register 3142, entry 14",
+    "country": "Austria",
+    "notes": "Muore all'Ospedale di Graz.",
+    "node_ids": [
+      "P0119",
+      "P0168"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 202,
+    "surname": "Pitocco",
+    "name": "Alberto Fortunato",
+    "origin": "Moggio",
+    "destination": "Rottenmann",
+    "occupation": "mattoniere",
+    "date_evidence": "Death: 1897",
+    "source_reference": "Moggio civil death register 3142, entry 15",
+    "country": "Austria",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0388"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 203,
+    "surname": "Not",
+    "name": "Giovanni Pietro",
+    "origin": "Moggio",
+    "destination": "Pakrac",
+    "occupation": "",
+    "date_evidence": "Death: 1891",
+    "source_reference": "Moggio civil death register 3142, entry 16",
+    "country": "Croazia",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0389"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 204,
+    "surname": "Treu",
+    "name": "Giovanni",
+    "origin": "Moggio",
+    "destination": "Tiffen",
+    "occupation": "",
+    "date_evidence": "Death: 1882",
+    "source_reference": "Moggio civil death register 3142, entry 17",
+    "country": "Austria",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0303"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 205,
+    "surname": "Fabbro",
+    "name": "Basilio",
+    "origin": "Moggio",
+    "destination": "Tiffen",
+    "occupation": "",
+    "date_evidence": "Death: 1885",
+    "source_reference": "Moggio civil death register 3142, entry 18",
+    "country": "Austria",
+    "notes": "Il 19 è una rettifica del 18. Il 20 è l'atto di morte di Michele Pugnetti detto Jeur, che muore «nelle ghiaie del fiume Fella», 27 anni, residente a Stavoli, celibe.",
+    "node_ids": [
+      "P0168",
+      "P0303"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 206,
+    "surname": "Not",
+    "name": "Giovanni",
+    "origin": "Moggio",
+    "destination": "Villacco",
+    "occupation": "scalpellino",
+    "date_evidence": "Death: 1896",
+    "source_reference": "Moggio civil death register 3142, entry 21",
+    "country": "Austria",
+    "notes": "Muore all'ospedale di Villach.",
+    "node_ids": [
+      "P0168",
+      "P0349"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 207,
+    "surname": "Zearo",
+    "name": "Caterina",
+    "origin": "Košaki",
+    "destination": "Moggio | Maribor",
+    "occupation": "",
+    "date_evidence": "Death: 1896",
+    "source_reference": "Moggio civil death register 3142, entry 22",
+    "country": "Slovenia",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0390",
+      "P0391"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 208,
+    "surname": "Bulfon",
+    "name": "Teresa",
+    "origin": "Moggio",
+    "destination": "Feldkirchen",
+    "occupation": "contadina",
+    "date_evidence": "Death: 1896",
+    "source_reference": "Moggio civil death register 3142, entry 23",
+    "country": "Austria",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0243"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 209,
+    "surname": "Tolazzi",
+    "name": "Carla",
+    "origin": "Glanegg",
+    "destination": "Glanegg",
+    "occupation": "",
+    "date_evidence": "Death: 1896",
+    "source_reference": "Moggio civil death register 3142, entry 24",
+    "country": "Austria",
+    "notes": "",
+    "node_ids": [
+      "P0392",
+      "P0393"
+    ],
+    "uncertain": true
+  },
+  {
+    "source": "Moggio",
+    "row": 210,
+    "surname": "Zearo",
+    "name": "Andrea",
+    "origin": "Moggio",
+    "destination": "Judendorf",
+    "occupation": "muratore",
+    "date_evidence": "Death: 1898",
+    "source_reference": "Moggio civil death register 3148, entry 1",
+    "country": "Austria",
+    "notes": "",
+    "node_ids": [
+      "P0104",
+      "P0168"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 211,
+    "surname": "Cordignano",
+    "name": "Massimiliano",
+    "origin": "Moggio",
+    "destination": "Ansee",
+    "occupation": "mastro muratore",
+    "date_evidence": "Death: 15/03/1899",
+    "source_reference": "Moggio civil death register 3148, entry 2",
+    "country": "",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0394"
+    ],
+    "uncertain": true
+  },
+  {
+    "source": "Moggio",
+    "row": 212,
+    "surname": "Filaferro",
+    "name": "Elisabetta",
+    "origin": "Moggio",
+    "destination": "Abbazia",
+    "occupation": "",
+    "date_evidence": "Death: 26/03/1899",
+    "source_reference": "Moggio civil death register 3148, entry 3",
+    "country": "Croazia",
+    "notes": "La traduzione la fa don Domenico Tessitori dal tedesco. (C'erano atti anche in precedenza sempre tradotti da lui.)",
+    "node_ids": [
+      "P0168",
+      "P0395"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 213,
+    "surname": "Fabbro",
+    "name": "Pasqua",
+    "origin": "Moggio",
+    "destination": "Abbazia",
+    "occupation": "",
+    "date_evidence": "Death: 1898",
+    "source_reference": "Moggio civil death register 3148, entry 4",
+    "country": "Croazia",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0395"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 214,
+    "surname": "Bulfon",
+    "name": "Anna",
+    "origin": "Moggio",
+    "destination": "Resistencia",
+    "occupation": "",
+    "date_evidence": "Death: 1898",
+    "source_reference": "Moggio civil death register 3148, entry 5",
+    "country": "Argentina",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0396"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 215,
+    "surname": "Faleschini",
+    "name": "Nicolò",
+    "origin": "Moggio",
+    "destination": "Ruse",
+    "occupation": "muratore",
+    "date_evidence": "Death: 1898",
+    "source_reference": "Moggio civil death register 3148, entry 6",
+    "country": "Bulgaria",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0381"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 216,
+    "surname": "Bulfon",
+    "name": "Luigia",
+    "origin": "Moggio",
+    "destination": "Gemona | Gemona",
+    "occupation": "villica",
+    "date_evidence": "Death: 1899",
+    "source_reference": "Moggio civil death register 3148, entry 7",
+    "country": "Italia",
+    "notes": "Muore all'ospedale di Gemona.",
+    "node_ids": [
+      "P0052",
+      "P0168"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 217,
+    "surname": "Bulfon",
+    "name": "Elvira",
+    "origin": "Bucarest",
+    "destination": "Bucarest",
+    "occupation": "",
+    "date_evidence": "Death: 1898",
+    "source_reference": "Moggio civil death register 3148, entry 8",
+    "country": "Romania",
+    "notes": "",
+    "node_ids": [
+      "P0347",
+      "P0397"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 218,
+    "surname": "Tolazzi",
+    "name": "Leonardo Edoardo",
+    "origin": "Sarajevo",
+    "destination": "Sarajevo",
+    "occupation": "",
+    "date_evidence": "Death: 20/12/1899",
+    "source_reference": "Moggio civil death register 3153, entry 1",
+    "country": "Bosnia ed Erzegovina",
+    "notes": "",
+    "node_ids": [
+      "P0398",
+      "P0399"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 219,
+    "surname": "Tolazzi",
+    "name": "Albino",
+    "origin": "Moggio",
+    "destination": "Sarajevo | Sarajevo",
+    "occupation": "",
+    "date_evidence": "Death: 1897",
+    "source_reference": "Moggio civil death register 3153, entry 2",
+    "country": "Bosnia ed Erzegovina",
+    "notes": "È il padre del bambino defunto al n. 1.",
+    "node_ids": [
+      "P0168",
+      "P0398",
+      "P0399"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 220,
+    "surname": "Cordignano",
+    "name": "Silvio",
+    "origin": "Moggio",
+    "destination": "Obodnica Donja",
+    "occupation": "muratore",
+    "date_evidence": "Death: 1892",
+    "source_reference": "Moggio civil death register 3153, entry 3",
+    "country": "Bosnia ed Erzegovina",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0345"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 221,
+    "surname": "Di Gallo",
+    "name": "Sebastiano",
+    "origin": "Moggio",
+    "destination": "Vitez",
+    "occupation": "",
+    "date_evidence": "Death: 1893",
+    "source_reference": "Moggio civil death register 3153, entry 4",
+    "country": "Bosnia ed Erzegovina",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0400"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 222,
+    "surname": "Franz",
+    "name": "Leonardo",
+    "origin": "Moggio",
+    "destination": "Sarajevo",
+    "occupation": "muratore",
+    "date_evidence": "Death: 1892",
+    "source_reference": "Moggio civil death register 3153, entry 5",
+    "country": "Bosnia ed Erzegovina",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0399"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 223,
+    "surname": "Gallizia",
+    "name": "Andrea",
+    "origin": "Moggio",
+    "destination": "Bihać",
+    "occupation": "muratore",
+    "date_evidence": "Death: 1893",
+    "source_reference": "Moggio civil death register 3153, entry 6",
+    "country": "Bosnia ed Erzegovina",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0363"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 224,
+    "surname": "Tolazzi",
+    "name": "Ferdinando",
+    "origin": "Moggio",
+    "destination": "Obodnica Donja",
+    "occupation": "",
+    "date_evidence": "Death: 1893",
+    "source_reference": "Moggio civil death register 3153, entry 7",
+    "country": "Bosnia ed Erzegovina",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0345"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 225,
+    "surname": "Della Schiava",
+    "name": "Giovanni",
+    "origin": "Moggio",
+    "destination": "Offenburg",
+    "occupation": "muratore",
+    "date_evidence": "Death: 1899",
+    "source_reference": "Moggio civil death register 3153, entry 8",
+    "country": "Germania",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0401"
+    ],
+    "uncertain": true
+  },
+  {
+    "source": "Moggio",
+    "row": 226,
+    "surname": "Weingard",
+    "name": "Giuseppa",
+    "origin": "Moggio",
+    "destination": "Bruck an der Mur",
+    "occupation": "",
+    "date_evidence": "Death: 1899",
+    "source_reference": "Moggio civil death register 3153, entry 9",
+    "country": "Austria",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0333"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 227,
+    "surname": "Gallizia",
+    "name": "Paolo",
+    "origin": "Moggio",
+    "destination": "Udine",
+    "occupation": "fornaciaio",
+    "date_evidence": "Death: 1900",
+    "source_reference": "Moggio civil death register 3153, entry 10",
+    "country": "Italia",
+    "notes": "",
+    "node_ids": [
+      "P0013",
+      "P0168"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Moggio",
+    "row": 228,
+    "surname": "Tolazzi",
+    "name": "Valentino",
+    "origin": "Moggio",
+    "destination": "Pöls",
+    "occupation": "muratore",
+    "date_evidence": "Death: 1899",
+    "source_reference": "Moggio civil death register 3153, entry 11",
+    "country": "Austria",
+    "notes": "",
+    "node_ids": [
+      "P0168",
+      "P0402"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 2,
+    "surname": "Mikossi/Micossi",
+    "name": "János/Giovanni",
+    "origin": "Pontebba, Province of Udine, Italy",
+    "destination": "Gelencze–Fűrésztelep (Zernyefűrész), Háromszék County, Austria-Hungary",
+    "occupation": "woodcutter and manual labourer",
+    "date_evidence": "Arrival field: not recorded | Departure field: not recorded",
+    "source_reference": "Gelence birth records, 1896",
+    "country": "",
+    "notes": "aged 34, Roman Catholic, father of Cesario",
+    "node_ids": [
+      "P0001",
+      "P0403"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 3,
+    "surname": "Mikossi/Micossi",
+    "name": "Czezarius/Cesario",
+    "origin": "Gelencze–Fűrésztelep, Háromszék County, Austria-Hungary",
+    "destination": "newborn",
+    "occupation": "not applicable",
+    "date_evidence": "Arrival field: 1896 | Departure field: not recorded",
+    "source_reference": "Gelence birth records, 1896",
+    "country": "",
+    "notes": "date of birth: 6 November 1896, son of Giovanni Micossi",
+    "node_ids": [
+      "P0403"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 4,
+    "surname": "Mikossi/Micossi née Buczi/Buzzi",
+    "name": "Angyal/Angela",
+    "origin": "Pontebba, Province of Udine, Italy",
+    "destination": "Gelencze–Fűrésztelep (Zernyefűrész), Háromszék County, Austria-Hungary",
+    "occupation": "housewife",
+    "date_evidence": "Arrival field: not recorded | Departure field: not recorded",
+    "source_reference": "Gelence birth records, 1896",
+    "country": "",
+    "notes": "aged 31, Roman Catholic, mother of Cesario",
+    "node_ids": [
+      "P0001",
+      "P0403"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 5,
+    "surname": "Micossi",
+    "name": "Felicitas/Felicia",
+    "origin": "Gelencze in colonia comitis Mikes (Zernyefűrész), Háromszék County, Austria-Hungary",
+    "destination": "20-day-old newborn",
+    "occupation": "not applicable",
+    "date_evidence": "Arrival field: 1895 | Departure field: 1895",
+    "source_reference": "Gelence Matricola Defunctorum part 3, 1895, no. 74",
+    "country": "",
+    "notes": "date of death: 22 August 1895, Gelence. Roman Catholic; daughter of Giovanni and Angela.",
+    "node_ids": [
+      "P0403"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 6,
+    "surname": "Vuerich/Wuerich/Vuerić",
+    "name": "Jakab/Giacomo",
+    "origin": "Pontebba, Province of Udine, Italy",
+    "destination": "Gelencze–Fűrésztelep (Zernyefűrész), Háromszék County, Austria-Hungary",
+    "occupation": "woodworker",
+    "date_evidence": "Arrival field: not recorded | Departure field: not recorded",
+    "source_reference": "Gelence birth records, 1897",
+    "country": "",
+    "notes": "aged 28, Roman Catholic, father of Antonia",
+    "node_ids": [
+      "P0001",
+      "P0403"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 7,
+    "surname": "Vuerich/Wuerich/Vuerić née Cecon",
+    "name": "Maria",
+    "origin": "Pontebba, Province of Udine, Italy",
+    "destination": "Gelencze–Fűrésztelep (Zernyefűrész), Háromszék County, Austria-Hungary",
+    "occupation": "housewife",
+    "date_evidence": "Arrival field: not recorded | Departure field: not recorded",
+    "source_reference": "Gelence birth records, 1897",
+    "country": "",
+    "notes": "aged 23, Roman Catholic, mother of Antonia",
+    "node_ids": [
+      "P0001",
+      "P0403"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 8,
+    "surname": "Vuerich/Vuerić",
+    "name": "Antonia",
+    "origin": "Gelencze–Fűrésztelep (Zernyefűrész), Háromszék County, Austria-Hungary",
+    "destination": "newborn",
+    "occupation": "not applicable",
+    "date_evidence": "Arrival field: 1897 | Departure field: likely never left; on 30 October 1932 she became the wife of Stan Ștefan",
+    "source_reference": "Gelence birth records, 1897",
+    "country": "",
+    "notes": "date of birth: 11 October 1897, daughter of Giacomo and Maria",
+    "node_ids": [
+      "P0403"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 9,
+    "surname": "Wuerich/Vuerić",
+    "name": "Maria",
+    "origin": "Gelencze–Fűrésztelep (Zernyefűrész), Háromszék County, Austria-Hungary",
+    "destination": "newborn",
+    "occupation": "not applicable",
+    "date_evidence": "Arrival field: 1905 | Departure field: not recorded",
+    "source_reference": "Gelence birth records, 1905",
+    "country": "",
+    "notes": "date of birth: 17 April 1905, daughter of Giacomo and Maria",
+    "node_ids": [
+      "P0403"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 10,
+    "surname": "Vuerlich/Vuerich/Vuerić",
+    "name": "Péter/Pietro",
+    "origin": "Pontebba, Province of Udine, Italy",
+    "destination": "Gelencze–Fűrésztelep (Zernyefűrész), Háromszék County, Austria-Hungary",
+    "occupation": "monthly-paid sawmill labourer",
+    "date_evidence": "Arrival field: not recorded | Departure field: not recorded",
+    "source_reference": "Gelence birth records, 1895",
+    "country": "",
+    "notes": "aged 32, Roman Catholic, faher of Emma, Rosalia and Teofilo",
+    "node_ids": [
+      "P0001",
+      "P0403"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 11,
+    "surname": "Vuerlich/Vuerich/Vuerić née Tolazzi",
+    "name": "Ágota/Agata",
+    "origin": "Moggio Udinese, Italy",
+    "destination": "Gelencze–Fűrésztelep (Zernyefűrész), Háromszék County, Austria-Hungary",
+    "occupation": "housewife",
+    "date_evidence": "Arrival field: not recorded | Departure field: not recorded",
+    "source_reference": "Gelence birth records, 1895",
+    "country": "",
+    "notes": "aged 30, Roman Catholic, mother of Emma, Rosalia and Teofilo",
+    "node_ids": [
+      "P0168",
+      "P0403"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 12,
+    "surname": "Vuerlich/Vuerić",
+    "name": "Emma",
+    "origin": "Gelencze–Fűrésztelep (Zernyefűrész), Háromszék County, Austria-Hungary",
+    "destination": "newborn",
+    "occupation": "not applicable",
+    "date_evidence": "Arrival field: 1895 | Departure field: 1895",
+    "source_reference": "Gelence birth records, 1895",
+    "country": "",
+    "notes": "date of birth and death: 5 December 1895; 6 December 1895; daughter of Pietro and Agata",
+    "node_ids": [
+      "P0403"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 13,
+    "surname": "Vuerlich/Vuerić",
+    "name": "Anonyma filia/Emma",
+    "origin": "Gelencze in colonia comitis Mikes (Zernyefűrész), Háromszék County, Austria-Hungary",
+    "destination": "one-day-old newborn",
+    "occupation": "not applicable",
+    "date_evidence": "Arrival field: 1895 | Departure field: 1895",
+    "source_reference": "Gelence Matricola Defunctorum part 3, 1895, no. 107",
+    "country": "",
+    "notes": "date of death: 6 December 1895; daughter of Pietro and Agata",
+    "node_ids": [
+      "P0403"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 14,
+    "surname": "Vuerlich/Vuerich/Vuerić",
+    "name": "Rozália/Rosalia",
+    "origin": "Gelencze–Gróf Mikes telep (Zernyefűrész), Háromszék County, Austria-Hungary",
+    "destination": "newborn",
+    "occupation": "not applicable",
+    "date_evidence": "Arrival field: 1897 | Departure field: not recorded",
+    "source_reference": "Gelence birth records, 1897",
+    "country": "",
+    "notes": "date of birth: 7 July 1897; daughter of Pietro and Agata",
+    "node_ids": [
+      "P0403"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 15,
+    "surname": "Vuerich/Vuerić",
+    "name": "Teofil/Teofilo",
+    "origin": "Gelencze–Fűrésztelep (Zernyefűrész), Háromszék County, Austria-Hungary",
+    "destination": "newborn",
+    "occupation": "not applicable",
+    "date_evidence": "Arrival field: 1899 | Departure field: not recorded",
+    "source_reference": "Gelence birth records, 1899",
+    "country": "",
+    "notes": "date of birth: 22 June 1899; son of Pietro and Agata",
+    "node_ids": [
+      "P0403"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 16,
+    "surname": "Wuerich/Vuerić",
+    "name": "Cesare",
+    "origin": "Pontebba, Province of Udine, Italy (note: a reference to the Tolmezzo district – located in Carinthia, Austria-Hungary – appears, although the Austrian part of Pontebba, known as Pontafel, would have belonged to the Tarvis district).",
+    "destination": "Gelencze–Fűrésztelep (Zernyefűrész), Háromszék County, Austria-Hungary",
+    "occupation": "sawmill timber transport contractor",
+    "date_evidence": "Arrival field: not recorded | Departure field: not recorded",
+    "source_reference": "Gelence birth records, 1904",
+    "country": "",
+    "notes": "aged 36, Roman Catholic, father of Stefania and Maria",
+    "node_ids": [
+      "P0001",
+      "P0403"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 17,
+    "surname": "Wuerich/Vuerić née Wuerich?",
+    "name": "Beatrix",
+    "origin": "Pontebba, Province of Udine, Italy",
+    "destination": "Gelencze–Fűrésztelep (Zernyefűrész), Háromszék County, Austria-Hungary",
+    "occupation": "housewife",
+    "date_evidence": "Arrival field: not recorded | Departure field: not recorded",
+    "source_reference": "Gelence birth records, 1904",
+    "country": "",
+    "notes": "aged 28, Roman Catholic, mother of Stefania and Maria",
+    "node_ids": [
+      "P0001",
+      "P0403"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 18,
+    "surname": "Wuerich/Vuerić",
+    "name": "Stefánia/Stefania",
+    "origin": "Gelencze–Fűrésztelep (Zernyefűrész), Háromszék County, Austria-Hungary",
+    "destination": "newborn",
+    "occupation": "not applicable",
+    "date_evidence": "Arrival field: 1904 | Departure field: not recorded",
+    "source_reference": "Gelence birth records, 1904",
+    "country": "",
+    "notes": "date of birth: 25 March 1904, daughter of Wuerich Cesare",
+    "node_ids": [
+      "P0403"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 19,
+    "surname": "Pittino",
+    "name": "Lajos/Luigi",
+    "origin": "Dogna, Province of Udine, Italy",
+    "destination": "Gelencze–Gőzfűrésztelep (Zernyefűrész), Háromszék County, Austria-Hungary",
+    "occupation": "monthly-paid sawmill labourer",
+    "date_evidence": "Arrival field: not recorded | Departure field: not recorded",
+    "source_reference": "Gelence marriage records, 1902",
+    "country": "",
+    "notes": "Luigi’s date of birth: 13 August 1872; date of marriage: 16 August 1902, Gelence; with Anna Mária Szőke. Marriage witness: Giacomo Vuerich (Italian)",
+    "node_ids": [
+      "P0004",
+      "P0403"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 20,
+    "surname": "Pittino",
+    "name": "Antal/Antonio",
+    "origin": "not recorded",
+    "destination": "Szászsebes/Sebeș, Sibiu county, Austria-Hungary",
+    "occupation": "steam-powered sawmill labourer",
+    "date_evidence": "Arrival field: not recorded | Departure field: not recorded",
+    "source_reference": "Gelence marriage records, 1902",
+    "country": "",
+    "notes": "Wife: Antonia Orsario",
+    "node_ids": [
+      "P0132"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 21,
+    "surname": "Brána/Brana?",
+    "name": "György/Giorgio",
+    "origin": "not recorded",
+    "destination": "Gelencze–Zernyetelep (Zernyefűrész), Háromszék County, Austria-Hungary",
+    "occupation": "steam-powered sawmill day labourer",
+    "date_evidence": "Arrival field: not recorded | Departure field: not recorded",
+    "source_reference": "Gelence marriage records, 1914",
+    "country": "",
+    "notes": "Giorgio’s date of birth: 22 April 1889; date of marriage: 29 December 1914, Gelence; with Antonia Vuerich, daughter of Giacomo and Maria Vuerich.",
+    "node_ids": [
+      "P0403"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 22,
+    "surname": "Wuerich/Vuerić",
+    "name": "Virgilius/Virgilio",
+    "origin": "Pontebba, Province of Udine, Italy",
+    "destination": "Gelencze in colonia Mikesiana (Zernyefűrész), Háromszék County, Austria-Hungary",
+    "occupation": "operarius diurnus/day labourer",
+    "date_evidence": "Arrival field: not recorded | Departure field: not recorded",
+    "source_reference": "Gelence Matricola Defunctorum part 3, 1896, no. 70",
+    "country": "",
+    "notes": "aged 29, date of death: 12 October 1896, Cause of death: homicide by stabbing; Roman Catholic, wife: Cecilia Buzzi",
+    "node_ids": [
+      "P0001",
+      "P0403"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 23,
+    "surname": "Cecon",
+    "name": "Károly/Carlo",
+    "origin": "Dogna, Province of Udine, Italy",
+    "destination": "Gelence - Putna (Mikestelep), Háromszék County, Austria-Hungary",
+    "occupation": "woodcutter day labourer",
+    "date_evidence": "Arrival field: not recorded | Departure field: 1905",
+    "source_reference": "Gelence death records, 1905",
+    "country": "",
+    "notes": "aged 25, Roman Catholic, date of death: 8 July 1905; cause of death: crushed by a tree. Parents: Antonio and Lucia Cecon.",
+    "node_ids": [
+      "P0004",
+      "P0404"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 24,
+    "surname": "Cecon",
+    "name": "Antal/Antonio",
+    "origin": "Dogna, Province of Udine, Italy",
+    "destination": "Gelencze–Fűrésztelep (Zernyefűrész), Háromszék County, Austria-Hungary",
+    "occupation": "woodcutter day labourer",
+    "date_evidence": "Arrival field: not recorded | Departure field: not recorded",
+    "source_reference": "Gelence death records, 1905",
+    "country": "",
+    "notes": "Wife: Lucia Cecon née Vidali",
+    "node_ids": [
+      "P0004",
+      "P0403"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 25,
+    "surname": "Cecon née Vidali",
+    "name": "Lucia",
+    "origin": "Dogna, Province of Udine, Italy",
+    "destination": "Gelencze–Fűrésztelep (Zernyefűrész), Háromszék County, Austria-Hungary",
+    "occupation": "",
+    "date_evidence": "Arrival field: not recorded | Departure field: not recorded",
+    "source_reference": "Gelence death records, 1906",
+    "country": "",
+    "notes": "Husband: Antonio Cecon",
+    "node_ids": [
+      "P0004",
+      "P0403"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 26,
+    "surname": "Preiszsutti/Presutti / Presutti / Preissutti",
+    "name": "Mihály/Michele",
+    "origin": "Terni de Sopra, Province of Udine, Italy",
+    "destination": "Gelencze – Putnahavas (Mikestelep), Háromszék County, Austria-Hungary",
+    "occupation": "steam-powered sawmill carpenter’s assistant",
+    "date_evidence": "Arrival field: not recorded | Departure field: not recorded",
+    "source_reference": "Gelence death records, 1909, no 32",
+    "country": "",
+    "notes": "aged 43, Roman Catholic, date of death:  3 AM, 1? April 1909; date of death registration: 3 April 1909; cause of death: tuberculosis.",
+    "node_ids": [
+      "P0404",
+      "P0405"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 27,
+    "surname": "Preiszsutti/Presutti / Presutti / Preissutti",
+    "name": "Giambata/Giambattista",
+    "origin": "Terni de Sopra, Province of Udine, Italy",
+    "destination": "Gelencze – Putnahavas (Mikestelep), Háromszék County, Austria-Hungary",
+    "occupation": "not recorded",
+    "date_evidence": "Arrival field: not recorded | Departure field: not recorded",
+    "source_reference": "Gelence death records, 1909, no 32",
+    "country": "",
+    "notes": "Father of Michele, his wife was Maria Piela.",
+    "node_ids": [
+      "P0404",
+      "P0405"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 28,
+    "surname": "Baron",
+    "name": "Karolina/Carolina",
+    "origin": "Gelencze – Putnahavas (Mikestelep), Háromszék County, Austria-Hungary",
+    "destination": "28-day-old newborn",
+    "occupation": "not applicable",
+    "date_evidence": "Arrival field: 1910 | Departure field: 1910",
+    "source_reference": "Gelence death records, 1910, no 4.",
+    "country": "",
+    "notes": "date of death: 16 January 1910; Roman Catholic, parents: Antnio and Angela Baron",
+    "node_ids": [
+      "P0404"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 29,
+    "surname": "Baron",
+    "name": "Antal/Antonio",
+    "origin": "Pontebba, Province of Udine, Italy",
+    "destination": "Gelencze – Putnahavas (Mikestelep), Háromszék County, Austria-Hungary",
+    "occupation": "steam-powered sawmill day labourer",
+    "date_evidence": "Arrival field: not recorded | Departure field: not recorded",
+    "source_reference": "Gelence death records, 1910, no 4.",
+    "country": "",
+    "notes": "Father of Carolina, wife: Angela Buzzi",
+    "node_ids": [
+      "P0001",
+      "P0404"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 30,
+    "surname": "Baron née Buzzi",
+    "name": "Angyal/Angela",
+    "origin": "Pontebba, Province of Udine, Italy",
+    "destination": "Gelencze – Putnahavas (Mikestelep), Háromszék County, Austria-Hungary",
+    "occupation": "probably housewife",
+    "date_evidence": "Arrival field: not recorded | Departure field: not recorded",
+    "source_reference": "Gelence death records, 1910, no 4.",
+    "country": "",
+    "notes": "Mother of Carolina, husband Antonio Baron",
+    "node_ids": [
+      "P0001",
+      "P0404"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 31,
+    "surname": "Vuerich",
+    "name": "László/Ladislao",
+    "origin": "Pontebba, Province of Udine, Italy",
+    "destination": "Gelencze – Putnahavas (Mikestelep), Háromszék County, Austria-Hungary",
+    "occupation": "not applicable",
+    "date_evidence": "Arrival field: not recorded | Departure field: not recorded",
+    "source_reference": "Gelence death records, 1910, no 76.",
+    "country": "",
+    "notes": "aged 9, Roman Catholic, date of death: 14 July 1910; cause of death: whooping cough (pertussis); parents: Giacomo and Maria Vuerich.",
+    "node_ids": [
+      "P0001",
+      "P0404"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 32,
+    "surname": "Buczi/Buzzi (possible Baron)",
+    "name": "Stefánia/Stefania",
+    "origin": "Gelencze – Putnatelep (Mikestelep), Háromszék County, Austria-Hungary",
+    "destination": "5-month-old infant",
+    "occupation": "not applicable",
+    "date_evidence": "Arrival field: 1910 | Departure field: 1911",
+    "source_reference": "Gelence death records, 1911, no 39.",
+    "country": "",
+    "notes": "Roman Catholic, date of death: 18 April 1911; mother: Angela Buzzi",
+    "node_ids": [
+      "P0404"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 33,
+    "surname": "Vuerich/Wuerich",
+    "name": "János/Giovanni",
+    "origin": "Gelencze – Mikesputnatelep (Mikestelep), Háromszék County, Austria-Hungary",
+    "destination": "young child",
+    "occupation": "not applicable",
+    "date_evidence": "Arrival field: not recorded | Departure field: 1911",
+    "source_reference": "Gelence death records, 1911, no 69.",
+    "country": "",
+    "notes": "aged 3, Roman Catholic, date of death: 29 July 1911; cause of death: diphtheria; parents: Giacomo and Maria Vuerich",
+    "node_ids": [
+      "P0404"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 34,
+    "surname": "Vuerich",
+    "name": "Ilona/Elena",
+    "origin": "Gelencze – Mikesputnatelep (Mikestelep), Háromszék County, Austria-Hungary",
+    "destination": "16-month-old infant",
+    "occupation": "not applicable",
+    "date_evidence": "Arrival field: not recorded | Departure field: 1911",
+    "source_reference": "Gelence death records, 1911, no 86.",
+    "country": "",
+    "notes": "aged 1.3, Roman Catholic, date of death: 11 August 1911, cause of death: congenital weakness; parents:  Giacomo and Maria Vuerich",
+    "node_ids": [
+      "P0404"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 35,
+    "surname": "Vuerich/Wuerich",
+    "name": "Tranguilló/Tranquillo",
+    "origin": "Pontebba, Province of Udine, Italy",
+    "destination": "Gelencze – Putnatelep (Mikestelep), Háromszék County, Austria-Hungary",
+    "occupation": "woodcutter day labourer",
+    "date_evidence": "Arrival field: not recorded | Departure field: 1911",
+    "source_reference": "Gelence death records, 1911, no 74.",
+    "country": "",
+    "notes": "aged 17, Roman Catholic, date of death: 1 AM, 27 September 1911; cause of death: accident - crushed by a tree; parents: Matteo and Albina Vuerich",
+    "node_ids": [
+      "P0001",
+      "P0404"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 36,
+    "surname": "Branó/Brano/Brana",
+    "name": "Erzsébet/Elisabetta",
+    "origin": "Gelence – Zernyetelep (Zernyefűrész), Háromszék County, Austria-Hungary",
+    "destination": "2-month-old infant",
+    "occupation": "not applicable",
+    "date_evidence": "Arrival field: 1917 | Departure field: 1917",
+    "source_reference": "Gelence death records, 1917, no 61.",
+    "country": "",
+    "notes": "Roman Catholic, date of death: 11 July 1917; cause of death: congenital weakness; parents: Giorgio and Antonia Brano",
+    "node_ids": [
+      "P0403"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 37,
+    "surname": "Francescone",
+    "name": "Benő/Benedetto?",
+    "origin": "Kufstein–Wörgl, Tyrol, Austria-Hungary",
+    "destination": "Nagytalmács factory site, Sibiu County, Austria-Hungary",
+    "occupation": "factory official, clerk",
+    "date_evidence": "Arrival field: not recorded | Departure field: not recorded",
+    "source_reference": "Nagytalmács birth records, 1909, no. 1",
+    "country": "",
+    "notes": "Aged 50, Roman Catholic. February 1909: employed at Nagytalmács. Wife: Janka Hofmann, aged 42, Roman Catholic. Newborn son: Pietro.",
+    "node_ids": [
+      "P0406",
+      "P0407"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 38,
+    "surname": "Francescone",
+    "name": "Péter/Pietro",
+    "origin": "Nagytalmács factory site, Sibiu County, Austria-Hungary",
+    "destination": "newborn",
+    "occupation": "not applicable",
+    "date_evidence": "Arrival field: 1909 | Departure field: not recorded",
+    "source_reference": "Nagytalmács birth records, 1909, no. 1",
+    "country": "",
+    "notes": "Roman Catholic, date of birth: 1 February 1909, parents Benedetto? and Janka Francescone.",
+    "node_ids": [
+      "P0407"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 39,
+    "surname": "Dalla Cort",
+    "name": "Lőrincz/Lorenzo",
+    "origin": "Santa Giustina, Province of Belluno, Italy",
+    "destination": "Nagytalmács factory site, Sibiu County, Austria-Hungary",
+    "occupation": "factory worker",
+    "date_evidence": "Arrival field: not recorded | Departure field: not recorded, but an entry dated 17 October 1936 contains information about his divorce from his second wife",
+    "source_reference": "Nagytalmács birth records, 1909, no. 7",
+    "country": "",
+    "notes": "Aged 35, Roman Catholic. April 1909: employed at Nagytalmács. Wife: Maria Popescu, aged 30, Roman Catholic. Newborn son: Pietro e Paolo.",
+    "node_ids": [
+      "P0407",
+      "P0408"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 40,
+    "surname": "Dalla Cort",
+    "name": "Péter-Pál/Pietro e Paolo",
+    "origin": "Nagytalmács factory site, Sibiu County, Austria-Hungary",
+    "destination": "newborn",
+    "occupation": "not applicable",
+    "date_evidence": "Arrival field: 1909 | Departure field: not recorded",
+    "source_reference": "Nagytalmács birth records, 1909, no. 7",
+    "country": "",
+    "notes": "Roman Catholic, date of birth: 10 April 1909, parents Lorenzo and Maria Dalla Cort.",
+    "node_ids": [
+      "P0407"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 41,
+    "surname": "Dalla Cort",
+    "name": "Luiza/Luisa",
+    "origin": "Nagytalmács factory site, Sibiu County, Austria-Hungary",
+    "destination": "newborn",
+    "occupation": "not applicable",
+    "date_evidence": "Arrival field: 1911 | Departure field: not recorded",
+    "source_reference": "Nagytalmács birth records, 1911, no. 17",
+    "country": "",
+    "notes": "Roman Catholic, date of birth: 18 March 1911, parents Lorenzo and Maria Dalla Cort.",
+    "node_ids": [
+      "P0407"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 42,
+    "surname": "de Concini",
+    "name": "Guido",
+    "origin": "Fuenno/Fügen/Fuegen?, Tyrol, Austria-Hungary",
+    "destination": "Nagytalmács factory site, Sibiu County, Austria-Hungary",
+    "occupation": "sawmill supervisor",
+    "date_evidence": "Arrival field: not recorded | Departure field: not recorded",
+    "source_reference": "Nagytalmács birth records, 1914, no. 36",
+    "country": "",
+    "notes": "Aged 33, Roman Catholic, wife: Tullia Sandri, Newborn girl: Amanda.",
+    "node_ids": [
+      "P0407",
+      "P0409"
+    ],
+    "uncertain": true
+  },
+  {
+    "source": "Transylvania",
+    "row": 43,
+    "surname": "de Concini née Sandri",
+    "name": "Tullia",
+    "origin": "not recorded",
+    "destination": "Nagytalmács factory site, Sibiu County, Austria-Hungary",
+    "occupation": "probably housewife",
+    "date_evidence": "Arrival field: not recorded | Departure field: not recorded",
+    "source_reference": "Nagytalmács birth records, 1914, no. 36",
+    "country": "",
+    "notes": "Aged 29, Roman Catholic, husband: Guido de Concini, mother of Amanda.",
+    "node_ids": [
+      "P0407"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 44,
+    "surname": "de Concini",
+    "name": "Amanda",
+    "origin": "Nagytalmács factory site, Sibiu County, Austria-Hungary",
+    "destination": "newborn",
+    "occupation": "not applicable",
+    "date_evidence": "Arrival field: 1914 | Departure field: not recorded",
+    "source_reference": "Nagytalmács birth records, 1914, no. 36",
+    "country": "",
+    "notes": "Roman Catholic, date of birth: 27 August 1914; parents Guido and Tullia de Concini.",
+    "node_ids": [
+      "P0407"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 45,
+    "surname": "Mazzocco (Mazzoca in the 1912 record)",
+    "name": "Veronika/Veronica",
+    "origin": "Felsőbánya, Szatmár County, Austria-Hungary",
+    "destination": "Czód (1912); Nagytalmács factory site (1914), Sibiu County, Austria-Hungary",
+    "occupation": "probably housewife",
+    "date_evidence": "Arrival field: not recorded | Departure field: not recorded",
+    "source_reference": "Nagytalmács birth records, 1914, no. 38; Czód birth records, 1912, no. 2",
+    "country": "",
+    "notes": "Aged 24 in 1912 and 28 in 1914, Roman Catholic. Husband: Nyisztor/Nisztor/Nistor György/Gheorghe, factory foreman (1912), aged 31 in 1912 and 34 in 1914, Greek Catholic. Mother of two daughters: Ilona (born on 16 January 1912 in Czód) and Maria (1914, Nagytalmács).",
+    "node_ids": [
+      "P0410"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 46,
+    "surname": "Soprano",
+    "name": "Gaetano",
+    "origin": "Dogna, Province of Udine, Italy",
+    "destination": "Nagytalmács factory site, Sibiu County, Austria-Hungary",
+    "occupation": "sawmill supervisor",
+    "date_evidence": "Arrival field: not recorded | Departure field: not recorded",
+    "source_reference": "Nagytalmács birth records, 1914, no. 49",
+    "country": "",
+    "notes": "Aged 52, Roman Catholic. Wife Vilma Benedek, aged 28, Roman Catholic. Father of newborn girl Aranka.",
+    "node_ids": [
+      "P0004",
+      "P0407"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 47,
+    "surname": "Soprano",
+    "name": "Aranka",
+    "origin": "Nagytalmács factory site, Sibiu County, Austria-Hungary",
+    "destination": "newborn",
+    "occupation": "not applicable",
+    "date_evidence": "Arrival field: 1914 | Departure field: not recorded",
+    "source_reference": "Nagytalmács birth records, 1914, no. 49",
+    "country": "",
+    "notes": "Roman Catholic, date of birth: 23 November 1914. Parents Gaetano and Vilma Soprano.",
+    "node_ids": [
+      "P0407"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 48,
+    "surname": "Cioni",
+    "name": "Guido József/Guido Giuseppe",
+    "origin": "Montaione, Province of Florence, Italy",
+    "destination": "Nagytalmács factory site, Sibiu County, Austria-Hungary",
+    "occupation": "master baker",
+    "date_evidence": "Arrival field: not recorded | Departure field: not recorded",
+    "source_reference": "Nagytalmács birth records, 1915, no. 11",
+    "country": "",
+    "notes": "Aged 40, Roman Catholic. Wife: Irma Czelli, aged 31, Reformed. Father of newborn son Giuseppe.",
+    "node_ids": [
+      "P0407",
+      "P0411"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 49,
+    "surname": "Cioni",
+    "name": "József/Giuseppe",
+    "origin": "Nagytalmács factory site, Sibiu County, Austria-Hungary",
+    "destination": "newborn",
+    "occupation": "not applicable",
+    "date_evidence": "Arrival field: 1915 | Departure field: not recorded",
+    "source_reference": "Nagytalmács birth records, 1915, no. 11",
+    "country": "",
+    "notes": "Date of birth: 28 March 1915. Parents Guido and Irma Cioni.",
+    "node_ids": [
+      "P0407"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 50,
+    "surname": "Feltrinelli",
+    "name": "Péter/Pietro",
+    "origin": "Milan, Italy",
+    "destination": "Nagytalmács factory site, Sibiu County, Austria-Hungary",
+    "occupation": "sawmill owner",
+    "date_evidence": "Arrival field: not recorded | Departure field: 1913",
+    "source_reference": "Nagytalmács deah records, 1913, no. 2",
+    "country": "",
+    "notes": "Aged 29, Roman Catholic. Date of death: 7 PM, 20 January 1913, Nagytalmács factory site; cause of death: suicide by shooting. Parents Giovanni and Maria Felntrinelli (née Pretz).",
+    "node_ids": [
+      "P0407",
+      "P0412"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 51,
+    "surname": "Mazzocco",
+    "name": "Giovanni",
+    "origin": "not recorded",
+    "destination": "Nagytalmács factory site, Sibiu County, Austria-Hungary",
+    "occupation": "not recorded",
+    "date_evidence": "Arrival field: not recorded | Departure field: not recorded",
+    "source_reference": "Nagytalmács deah records, 1914, no. 18",
+    "country": "",
+    "notes": "Reported on 15 September 1914 the death of his niece, Maria Nyisztor, who had died of scarlet fever two days earlier.",
+    "node_ids": [
+      "P0407"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 52,
+    "surname": "De Cesaro",
+    "name": "Cesare",
+    "origin": "Longarone, Province of Belluno, Italy",
+    "destination": "Nagytalmács factory site, Sibiu County, Austria-Hungary",
+    "occupation": "sawmill worker",
+    "date_evidence": "Arrival field: not recorded | Departure field: not recorded",
+    "source_reference": "Nagytalmács marriage records, 1909, no. 2",
+    "country": "",
+    "notes": "Cesare’s date of birth: 13 November 1873; son of De Cesaro Luigi és De Cesaro Giacoma; date of marriage: 14 March 1909, Nagytalmács; with Mária Joil. Marriage witness: Luigi Dominsegna (Italian)",
+    "node_ids": [
+      "P0407",
+      "P0413"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 53,
+    "surname": "Dominsegna",
+    "name": "Luigi",
+    "origin": "not recorded",
+    "destination": "Nagytalmács factory site, Sibiu County, Austria-Hungary",
+    "occupation": "sawmill worker",
+    "date_evidence": "Arrival field: not recorded | Departure field: not recorded",
+    "source_reference": "Nagytalmács marriage records, 1909, no. 2",
+    "country": "",
+    "notes": "Wedding witness at the marriage of Cesare De Cesaro and Maria Joil, former wife of Stan Nicolae Grumbu, celebrated at Nagytalmács on 14 March 1909.",
+    "node_ids": [
+      "P0407"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 54,
+    "surname": "Garzoni",
+    "name": "Arnold",
+    "origin": "not recorded",
+    "destination": "Nagytalmács factory site, Sibiu County, Austria-Hungary",
+    "occupation": "factory clerk",
+    "date_evidence": "Arrival field: not recorded | Departure field: not recorded",
+    "source_reference": "Nagytalmács marriage records, 1912, no. 6",
+    "country": "",
+    "notes": "Wedding witness with Pietro Feltrinelli at the marriage of Edmond Hartmann and Hildegarde Kranppen, celebrated at Nagytalmács on 25 March 1912.",
+    "node_ids": [
+      "P0407"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 55,
+    "surname": "Gardel",
+    "name": "Gio-Bata (Giovanni Battista)",
+    "origin": "not recorded",
+    "destination": "Riuszád (Rîul Sadului), Sibiu County, Austria-Hungary",
+    "occupation": "day labourer",
+    "date_evidence": "Arrival field: not recorded | Departure field: 1909",
+    "source_reference": "Riuszád death records, 1909, no. 16",
+    "country": "",
+    "notes": "Aged 50, Roman Catholic. Date of death: 7 AM, 26 May 1909, Riuszád; cause of death: stroke, relatives: unknown.",
+    "node_ids": [
+      "P0414"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 56,
+    "surname": "Melchiori",
+    "name": "Gakomo [Giacomo]",
+    "origin": "not recorded",
+    "destination": "Riuszád (Rîul Sadului), Sibiu County, Austria-Hungary",
+    "occupation": "earthworker",
+    "date_evidence": "Arrival field: not recorded | Departure field: 1909",
+    "source_reference": "Riuszád death records, 1909, no. 30",
+    "country": "",
+    "notes": "Aged 44, Roman Catholic. Date of death: 6 AM, 28 November 1909, Riuszád; cause of death: excessive drunkenness, relatives: unknown.",
+    "node_ids": [
+      "P0414"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 57,
+    "surname": "Mutiz",
+    "name": "Giovanni",
+    "origin": "Paluzza, Province of Udine, Italy",
+    "destination": "Riuszád (Rîul Sadului), Sibiu County, Austria-Hungary",
+    "occupation": "day labourer",
+    "date_evidence": "Arrival field: not recorded | Departure field: 1912",
+    "source_reference": "Riuszád death records, 1912, no. 10",
+    "country": "",
+    "notes": "Aged 56, Roman Catholic. Date of death: 11 AM, 27 May 1912, Riuszád; cause of death: died by drowning in the Cód (Sadu) stream, relatives: unknown.",
+    "node_ids": [
+      "P0414",
+      "P0415"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 58,
+    "surname": "Pittino",
+    "name": "András/Andrea",
+    "origin": "Dogna, Province of Udine, Italy",
+    "destination": "Resinár (Rășinari)-Riuszád (Rîul Sadului) no. 175, Sibiu County, Austria-Hungary",
+    "occupation": "forest worker",
+    "date_evidence": "Arrival field: not recorded | Departure field: 1912",
+    "source_reference": "Riuszád death records, 1912, no. 18",
+    "country": "",
+    "notes": "Aged 33, Roman Catholic. Date of death: 5 PM, 18 November 1912, Resinár-Riuszád; cause of death: fatal fall from a cableway at Precovicean Mountain (possibly Prejba), wife: Teréz Kurucz, father Giacomo Pittino.",
+    "node_ids": [
+      "P0004",
+      "P0416"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 59,
+    "surname": "Roncovani",
+    "name": "József/Giuseppe",
+    "origin": "\"Guggio\", Province of \"Aveno\" (reading uncertain), Italy",
+    "destination": "Vesztény II. district, Sibiu County, Austria-Hungary",
+    "occupation": "mason",
+    "date_evidence": "Arrival field: not recorded | Departure field: 1914",
+    "source_reference": "Riuszád death records, 1914, no. 8",
+    "country": "",
+    "notes": "Aged 68, Roman Catholic. Date of death: 5 AM, 13 February 1914 at Runjen/Rânjen Mountain; cause of death: exhaustion, wife: Regina Máthé. Informant: Róza Roncovani.",
+    "node_ids": [
+      "P0417",
+      "P0418"
+    ],
+    "uncertain": true
+  },
+  {
+    "source": "Transylvania",
+    "row": 60,
+    "surname": "Fruchin",
+    "name": "Lino",
+    "origin": "Socchieve (recorded as \"Svechieve\"), Province of Udine, Italy",
+    "destination": "Riuszád (Rîul Sadului), Sibiu County, Austria-Hungary",
+    "occupation": "forest worker",
+    "date_evidence": "Arrival field: not recorded | Departure field: 1914",
+    "source_reference": "Riuszád death records, 1914, no. 20",
+    "country": "",
+    "notes": "Aged 20, Roman Catholic. Date of death: 8 AM, 2 August 1914 at Balindru Mountain; cause of death: unknown. Son of Giambatta Fruchin and Lingia Zigotti. Informant: Osvaldo Fruchin.",
+    "node_ids": [
+      "P0414",
+      "P0419"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 61,
+    "surname": "Fruchin",
+    "name": "Osvaldo",
+    "origin": "Socchieve?, Province of Udine, Italy",
+    "destination": "Riuszád (Rîul Sadului)?, Sibiu County, Austria-Hungary",
+    "occupation": "forest worker?",
+    "date_evidence": "Arrival field: not recorded | Departure field: not recorded",
+    "source_reference": "Riuszád death records, 1914, no. 20",
+    "country": "",
+    "notes": "Informant of the death of Lino Fruchin, a forest worker. He was likely a close relative and co-worker of the deceased.",
+    "node_ids": [
+      "P0420",
+      "P0421"
+    ],
+    "uncertain": true
+  },
+  {
+    "source": "Transylvania",
+    "row": 62,
+    "surname": "Mazzocco",
+    "name": "János/Giovanni",
+    "origin": "Province of Belluno, Italy (recorded as \"Anozó\", possibly Auronzo di Cadore)",
+    "destination": "Riuszád (Rîul Sadului), Sibiu County, Austria-Hungary",
+    "occupation": "contractor",
+    "date_evidence": "Arrival field: not recorded | Departure field: not recorded",
+    "source_reference": "Riuszád marriage records, 1910, no. 3; possibly also Czód death records, 1908, no. 22",
+    "country": "",
+    "notes": "Giovanni’s date of birth: 10 December 1884; son of Mazzocco Aloisio and Rijs/Rys Marianna; date of marriage: 29 March 1910, Riuszád; married Muntean Maria (from Riuszád, Bucsecs Mountain). Marriage witnesses: Oprea and Stana Ciocănea. Possibly identical with János/Giovanni Mazokó, recorded in Czód in 1908 as the father of Terézia/Teresa, who died of whooping cough on 25 May 1908, aged 10 months, at Czód 156. The child's mother was recorded as Mária/Maria Bertagnoli. The discrepancy in the wife's surname may indicate an earlier marriage, although this remains unconfirmed. See also entries no. 51 and 84 for further information.",
+    "node_ids": [
+      "P0414",
+      "P0422"
+    ],
+    "uncertain": true
+  },
+  {
+    "source": "Transylvania",
+    "row": 63,
+    "surname": "Cipriani",
+    "name": "Rocco",
+    "origin": "Cerchio, Province of L'Aquila (today Abruzzo), Italy",
+    "destination": "Riuszád (Rîul Sadului), Sibiu County, Austria-Hungary",
+    "occupation": "stonemason",
+    "date_evidence": "Arrival field: not recorded | Departure field: not recorded",
+    "source_reference": "Riuszád marriage records, 1911, no. 1",
+    "country": "",
+    "notes": "Rocco’s date of birth: 25 November 1875; Roman Catholic, son of Cipriani Antal/Antonio and Sperandio Maria; date of marriage: 15 January 1911, Riuszád; married Bara Teréz, daily labourer (from Riuszád).",
+    "node_ids": [
+      "P0414",
+      "P0423"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 64,
+    "surname": "Cioni",
+    "name": "Guido József/Guido Giuseppe",
+    "origin": "Montaione, Province of Florence, Italy",
+    "destination": "Vesztény II. district, Sibiu County, Austria-Hungary",
+    "occupation": "master baker",
+    "date_evidence": "Arrival field: not recorded | Departure field: not recorded",
+    "source_reference": "Riuszád marriage records, 1912, no. 2",
+    "country": "",
+    "notes": "Guido’s date of birth: 15 October 1875; Roman Catholic, son of Cioni Lajos/Luigi and Munelli Clorinda; date of marriage: 15 September 1912, Resinár-Riuszád; married Czelli Irma (from Vesztény II. district). See also entries nos. 48 and 49 for further information.",
+    "node_ids": [
+      "P0411",
+      "P0418"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 65,
+    "surname": "Garzoni",
+    "name": "Giacomo",
+    "origin": "not recorded",
+    "destination": "Nagytalmács factory site, Sibiu County, Austria-Hungary",
+    "occupation": "factory clerk",
+    "date_evidence": "Arrival field: not recorded | Departure field: not recorded",
+    "source_reference": "Riuszád marriage records, 1912, no. 3",
+    "country": "",
+    "notes": "Wedding witness at the marriage of Grünfeld Lajos inspector and widow of István Schüller, née Alma Wlassziuk, celebrated at Ivántelep (Ivan Colony) on 4 November 1912.",
+    "node_ids": [
+      "P0407"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 66,
+    "surname": "Buzzi",
+    "name": "Lajos/Luigi",
+    "origin": "Pontebba, Province of Udine, Italy",
+    "destination": "Riuszád (Rîul Sadului), Sibiu County, Austria-Hungary",
+    "occupation": "forest worker",
+    "date_evidence": "Arrival field: not recorded | Departure field: not recorded",
+    "source_reference": "Riuszád marriage records, 1913, no. 2",
+    "country": "",
+    "notes": "Luigi’s date of birth: 19 May 1887; Roman Catholic, son of Buzzi János/Giovanni and Blaga/Blagu Alma; date of marriage: 5 February 1913, Riuszád; married Mancher Marianna (from Riuszád – native of Skole, Stryi District, Galicia).",
+    "node_ids": [
+      "P0001",
+      "P0414"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 67,
+    "surname": "Soprano",
+    "name": "Gajetan/Gaetano",
+    "origin": "Dogna, Province of Udine, Italy",
+    "destination": "Riuszád (Rîul Sadului) - Balindru Mountain, Sibiu County, Austria-Hungary",
+    "occupation": "forest contractor",
+    "date_evidence": "Arrival field: not recorded | Departure field: not recorded",
+    "source_reference": "Riuszád marriage records, 1913, no. 3",
+    "country": "",
+    "notes": "Gateano’s date of birth: 8 September 1862; Roman Catholic, son of Soprano Giovanni Carlo and Maddalena Maria; date of marriage: 8 June 1913, Riuszád; married Benedek Vilma (from Riuszád, Balindru Mountain).  See also entries nos. 46 and 47 for further information.",
+    "node_ids": [
+      "P0004",
+      "P0424"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 68,
+    "surname": "Sandri",
+    "name": "Vilmos/Guglielmo",
+    "origin": "Province of Tyrol, Austria - Bis? perhaps Brixen/Bressanone (place name uncertain)",
+    "destination": "Riuszád (Rîul Sadului) - Magura Mountain, Sibiu County, Austria-Hungary",
+    "occupation": "forest foreman",
+    "date_evidence": "Arrival field: not recorded | Departure field: not recorded",
+    "source_reference": "Riuszád marriage records, 1914, no. 3",
+    "country": "",
+    "notes": "Guglielmo’s date of birth: 28 June 1886; Roman Catholic, son of Sandri Amadeo and Oprle? Maria; date of marriage: 30 May 1914, Riuszád; married De Concini Maria (from Riuszád, Magura Mountain – native of Truir/Truio, perhaps Tuenno/Tres/Tione, province of Tirol).  See also entries nos. 42, 43 and 44 for further information.",
+    "node_ids": [
+      "P0425",
+      "P0426"
+    ],
+    "uncertain": true
+  },
+  {
+    "source": "Transylvania",
+    "row": 69,
+    "surname": "Facin",
+    "name": "Antonie/Antonio",
+    "origin": "Cornedo Vicentino (recorded as Cernedo/Cornedo), Province of Vicenza, Italy",
+    "destination": "Riuszád (Rîul Sadului), Sibiu County, Austria-Hungary",
+    "occupation": "forest worker",
+    "date_evidence": "Arrival field: not recorded | Departure field: not recorded",
+    "source_reference": "Riuszád marriage records, 1915, no. 1",
+    "country": "",
+    "notes": "Antonio’s date of birth: 11 May 1871; Roman Catholic, son of Facin Lajos/Luigi and Brentan Teréz/ Teresa; date of marriage: 17 January 1915, Riuszád; married Bobăilă Karolina (from Riuszád).",
+    "node_ids": [
+      "P0414",
+      "P0427"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 70,
+    "surname": "Soprano",
+    "name": "Venanțio/Venanzio",
+    "origin": "not recorded",
+    "destination": "Rîul Sadului, no. 145, Sibiu County, Romania",
+    "occupation": "forest worker",
+    "date_evidence": "Arrival field: not recorded | Departure field: not recorded",
+    "source_reference": "Rîul Sadului marriage records, 1921, no. 5",
+    "country": "",
+    "notes": "Venanzio’s date of birth: 28 August 1887; Roman Catholic, son of deceased Gaetano Soprano and deceased Maria Martino; date of marriage: 21 June 1921, Rășinari; married Rus Rafila, daily labourer (from Rîul Sadului, no. 145). See also entries nos. 46, 47 and 67 for further information.",
+    "node_ids": [
+      "P0428"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 71,
+    "surname": "Pittina [Pittino]",
+    "name": "Antal/Antonio",
+    "origin": "not recorded",
+    "destination": "newborn - Riuszád (Rîul Sadului), Sibiu County, Austria-Hungary",
+    "occupation": "not applicable",
+    "date_evidence": "Arrival field: 1911 | Departure field: not recorded",
+    "source_reference": "Riuszád birth records, 1911, no. 16",
+    "country": "",
+    "notes": "Antonio’s date of birth: 7 August 1911; Roman Catholic, son of Pittino András/Andrea, aged 32, Roman Catholic, day labourer and Kurucz Teréz, aged 31, Roman Catholic. See also entry no. 58 for further information.",
+    "node_ids": [
+      "P0414"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 72,
+    "surname": "Dalla Cort",
+    "name": "Viktória/Vittoria",
+    "origin": "not recorded",
+    "destination": "newborn - Riuszád (Rîul Sadului), Bucsecs Mountain, Sibiu County, Austria-Hungary",
+    "occupation": "not applicable",
+    "date_evidence": "Arrival field: 1912 | Departure field: not recorded",
+    "source_reference": "Riuszád birth records, 1912, no. 21",
+    "country": "",
+    "notes": "Vittoria’s date of birth: 26 April 1911; Roman Catholic [she was erroneously recorded as Greek Catholic; this was subsequently corrected with the note: “The recorded denomination is to be regarded as null and void.”], daughter of Dalla Cort Lörincz/Lorenzo, aged 39, Roman Catholic, storekeeper and Popescu Maria, aged 33, Greek Catholic. See also entries nos. 39, 40 and 41 for further information.",
+    "node_ids": [
+      "P0414"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 73,
+    "surname": "Cipriani",
+    "name": "Ilona/Elena",
+    "origin": "not recorded",
+    "destination": "newborn - Cód, Part II – Ivántelep/Ivan Colony, Sibiu County, Austria-Hungary",
+    "occupation": "not applicable",
+    "date_evidence": "Arrival field: 1914 | Departure field: not recorded",
+    "source_reference": "Riuszád birth records, 1914, no. 1",
+    "country": "",
+    "notes": "Elena’s date of birth: 11 January 1914; Roman Catholic, daughter of Cipriani Rocco, aged 38, Roman Catholic, stonemason and Bara Teréz, aged 23, Roman Catholic. The father's place of origin appears with varying spellings in the registers (e.g. \"Cercchio\", possibly \"Gerchia\"), but it almost certainly refers to Cerchio, Province of L'Aquila, Italy. See also entry no. 63 for further information.",
+    "node_ids": [
+      "P0429"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 74,
+    "surname": "Mazzocco",
+    "name": "Jozefina/Giuseppina",
+    "origin": "not recorded",
+    "destination": "newborn - Cód, Part II, Sibiu County, Austria-Hungary",
+    "occupation": "not applicable",
+    "date_evidence": "Arrival field: 1914 | Departure field: not recorded",
+    "source_reference": "Riuszád birth records, 1914, no. 14",
+    "country": "",
+    "notes": "Giuseppina’s date of birth: 26 May 1914; Eastern Orthodox, daughter of Mazzocco János/Giovanni, aged 28, Roman Catholic, day labourer and Muntean Maria, aged 25, Eastern Orthodox. See also entries no. 51 and 62 for further information.",
+    "node_ids": [
+      "P0429"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 75,
+    "surname": "Fachin/Facchin/Facin",
+    "name": "Lajos/Luigi",
+    "origin": "not recorded",
+    "destination": "newborn - Riuszád (Rîul Sadului), Sibiu County, Austria-Hungary",
+    "occupation": "not applicable",
+    "date_evidence": "Arrival field: 1915 | Departure field: not recorded",
+    "source_reference": "Riuszád birth records, 1915, no. 3",
+    "country": "",
+    "notes": "Luigi’s date of birth: 3 March 1915; the recorded denomination (\"Roman Catholic\") was crossed out, son of Fachin Antonio, aged 44, Roman Catholic, woodworker and Bobăilă Carolina, aged 23, Eastern Orthodox. The father's place of origin is recorded as \"Valdanio\", which almost certainly refers to Valdagno (Province of Vicenza, Italy). Another contemporary register records his place of origin as Cornedo (Cornedo Vicentino), a neighbouring locality. See also entry no. 69 for further information.",
+    "node_ids": [
+      "P0414"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 76,
+    "surname": "Facini/Fachin/Facchin/Facin",
+    "name": "Mária/Maria",
+    "origin": "not recorded",
+    "destination": "newborn - Riuszád (Rîul Sadului), Sibiu County, Austria-Hungary",
+    "occupation": "not applicable",
+    "date_evidence": "Arrival field: 1917 | Departure field: not recorded",
+    "source_reference": "Riuszád birth records, 1917, no. 3",
+    "country": "",
+    "notes": "Maria’s date of birth: 30 August 1916; Eastern Orthodox, daughter of Facini Antonio, aged 45, Roman Catholic, woodworker and Bobăilă Carolina, aged 26, Eastern Orthodox. See also entries nos. 69 and 75 for further information.",
+    "node_ids": [
+      "P0414"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 77,
+    "surname": "Fabbro",
+    "name": "Angelo Giacomo",
+    "origin": "not recorded",
+    "destination": "Resinár (Rășinari) no. 129, Sibiu County, Austria-Hungary",
+    "occupation": "carpenter",
+    "date_evidence": "Arrival field: not recorded | Departure field: not recorded",
+    "source_reference": "Resinár marriage records 1909, no. 21",
+    "country": "",
+    "notes": "Angelo’s date of birth: 26 June 1872; Roman Catholic, son of Fabbro Mattia and Oliva Angela; date of marriage: 4 March 1909, Resinár; with Vidrighin Blanka/Blanca, day labourer, Eastern Orthodox, aged 21.",
+    "node_ids": [
+      "P0430"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 78,
+    "surname": "Risollo",
+    "name": "János/Giovani [Giovanni]",
+    "origin": "not recorded",
+    "destination": "Czód (Sadu) no. 393, Sibiu County, Austria-Hungary",
+    "occupation": "stoneworker",
+    "date_evidence": "Arrival field: not recorded | Departure field: not recorded",
+    "source_reference": "Czód birth records, 1909, no. 51",
+    "country": "",
+    "notes": "Aged 31, Roman Catholic, father of Péter/Pietro, born 27 July 1909; wife Trebaticzki Zsuzsanna, aged 25, Roman Catholic. Birth registered on 28 July 1909.",
+    "node_ids": [
+      "P0431"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 79,
+    "surname": "Risollo",
+    "name": "Péter/Pietro",
+    "origin": "not recorded",
+    "destination": "newborn - Czód (Sadu) no. 393, Sibiu County, Austria-Hungary",
+    "occupation": "not applicable",
+    "date_evidence": "Arrival field: 1909 | Departure field: not recorded",
+    "source_reference": "Czód birth records, 1909, no. 51",
+    "country": "",
+    "notes": "Péter’s date of birth: 27 July 1909; registered on 28 July. Son of Risollo János/Giovani, aged 31, stoneworker, and Trebaticzki Zsuzsanna, aged 25; both parents Roman Catholic. See also entry no. 78.",
+    "node_ids": [
+      "P0431"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 80,
+    "surname": "Curso",
+    "name": "Alessandro",
+    "origin": "not recorded",
+    "destination": "Czód (Sadu), Sibiu County, Austria-Hungary",
+    "occupation": "forest worker",
+    "date_evidence": "Arrival field: not recorded | Departure field: not recorded",
+    "source_reference": "Czód birth records, 1912, no. 65",
+    "country": "",
+    "notes": "Aged 31, Roman Catholic, husband of Kaiser Mária, aged 20, Roman Catholic. Son Hermenegild born 30 July 1912; registered on 5 August. See also the death record of Hermenegild (entry no. 87).",
+    "node_ids": [
+      "P0432"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 81,
+    "surname": "Curso",
+    "name": "Hermenegild",
+    "origin": "not recorded",
+    "destination": "newborn - Czód (Sadu), Sibiu County, Austria-Hungary",
+    "occupation": "not applicable",
+    "date_evidence": "Arrival field: 1912 | Departure field: 1912",
+    "source_reference": "Czód birth records, 1912, no. 65",
+    "country": "",
+    "notes": "Date of birth: 30 July 1912; registered on 5 August. Roman Catholic, son of Curso/Gurso Alessandro, aged 31, Roman Catholic, forest worker, and Kaiser Mária, aged 20, Roman Catholic. See also entries nos. 80 and 87.",
+    "node_ids": [
+      "P0432"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 82,
+    "surname": "Turini",
+    "name": "Matild/Matilde",
+    "origin": "not recorded",
+    "destination": "Czód (Sadu) no. 86, Sibiu County, Austria-Hungary",
+    "occupation": "not recorded",
+    "date_evidence": "Arrival field: not recorded | Departure field: not recorded",
+    "source_reference": "Czód birth records, 1916, no. 4",
+    "country": "",
+    "notes": "Aged 27, Greek Catholic, wife of Dan Mihai, aged 33, Greek Catholic, labourer. Daughter Ida, Greek Catholic, born 29 January 1916; registered on 7 February. Possible Italian surname; place of origin not recorded. Possibly converted to Greek Catholicism upon marrying.",
+    "node_ids": [
+      "P0433"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 83,
+    "surname": "Brandani",
+    "name": "Nunciusz/Nunczio/Nunzio",
+    "origin": "not recorded",
+    "destination": "Czód (Sadu) – Ivántelep/Ivan Colony, Sibiu County, Austria-Hungary",
+    "occupation": "sawmill worker",
+    "date_evidence": "Arrival field: not recorded | Departure field: not recorded",
+    "source_reference": "Czód marriage records, 1912, no. 12",
+    "country": "",
+    "notes": "Date of birth: 2 April 1868; Roman Catholic, son of the deceased Brandani József/Giuseppe and deceased Galiardi Erzsébet/Elisabetta. Date of marriage: 21 September 1912, Czód; married Boariu Eva, domestic servant, Eastern Orthodox, born 14 December 1885, resident of Czód, daughter of Boariu Miklós and Vidrighin Mária. Signed as Nunczio.",
+    "node_ids": [
+      "P0434"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 84,
+    "surname": "Mazzocco/Mazokó",
+    "name": "Terézia/Teresa",
+    "origin": "not recorded",
+    "destination": "10-month-old infant - Czód (Sadu) no. 156, Sibiu County, Austria-Hungary",
+    "occupation": "not applicable",
+    "date_evidence": "Arrival field: not recorded | Departure field: 1908",
+    "source_reference": "Czód death records, 1908, no. 22",
+    "country": "",
+    "notes": "Aged 10 months, Roman Catholic. Date of death: 11 AM, 25 May 1908; registered on 29 May. Cause of death: whooping cough. Daughter of “Mazokó” János/Giovanni and Bertagnoli Mária; informant: her literate mother.",
+    "node_ids": [
+      "P0435"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 85,
+    "surname": "Bertagnoli",
+    "name": "Mária/Maria",
+    "origin": "not recorded",
+    "destination": "Czód (Sadu) no. 156, Sibiu County, Austria-Hungary (child's recorded address)",
+    "occupation": "not recorded",
+    "date_evidence": "Arrival field: not recorded | Departure field: not recorded",
+    "source_reference": "Czód death records, 1908, no. 22",
+    "country": "",
+    "notes": "Mother of Terézia, who died on 25 May 1908 of whooping cough, aged 10 months. Father: “Mazokó” János. Literate informant of the death. See also entry no. 84.",
+    "node_ids": [
+      "P0435"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 86,
+    "surname": "Pessot",
+    "name": "Luigi",
+    "origin": "Favaro, Province of Venezia, Italy (as recorded)",
+    "destination": "Riuszád (Rîul Sadului) settlement, Sibiu County, Austria-Hungary",
+    "occupation": "earthworker",
+    "date_evidence": "Arrival field: not recorded | Departure field: 1909",
+    "source_reference": "Czód death records, 1909, no. 54",
+    "country": "",
+    "notes": "Aged 61, Roman Catholic, Italian national, son of Pessot Giuseppe and Barissa Angela. Date of death: 4 PM, 18 September 1909; registered on 20 September. Cause of death: mushroom poisoning. Informant: literate Fakesch Georg.",
+    "node_ids": [
+      "P0436",
+      "P0437"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 87,
+    "surname": "Curso",
+    "name": "Hermenegild",
+    "origin": "not recorded",
+    "destination": "4-month-old infant - Czód (Sadu) no. 212, Sibiu County, Austria-Hungary",
+    "occupation": "not applicable",
+    "date_evidence": "Arrival field: 1912 | Departure field: 1912",
+    "source_reference": "Czód death records, 1912, no. 47",
+    "country": "",
+    "notes": "Aged 4 months, Roman Catholic. Date of death: 3 PM, 15 December 1912; registered on 16 December. Cause of death: congenital debility. Son of Curso Alexandro/Alessandro and Kaiser Mária. Informant: literate father. See also entries nos. 80 and 81.",
+    "node_ids": [
+      "P0438"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 88,
+    "surname": "Zanela/Zanella",
+    "name": "Candido",
+    "origin": "not recorded",
+    "destination": "Vesztény (Veștem), Sibiu County, Romania",
+    "occupation": "timber worker",
+    "date_evidence": "Arrival field: not recorded | Departure field: not recorded",
+    "source_reference": "Vesztény/Veștem birth records, 1920, no. 19",
+    "country": "",
+    "notes": "Aged 38, Roman Catholic, timber worker. Wife: Catara Rafira, aged 28, Greek Catholic, from Brezoi. Father of newborn girl Rafira, born on 24 April 1920; birth registered on 8 May.",
+    "node_ids": [
+      "P0439"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 89,
+    "surname": "Zanela/Zanella",
+    "name": "Rafira",
+    "origin": "not recorded",
+    "destination": "newborn - Vesztény (Veștem), Sibiu County, Romania",
+    "occupation": "not applicable",
+    "date_evidence": "Arrival field: 1920 | Departure field: not recorded",
+    "source_reference": "Vesztény/Veștem birth records, 1920, no. 19",
+    "country": "",
+    "notes": "Date of birth: 24 April 1920; registered on 8 May. Greek Catholic, daughter of Zanela Candido, aged 38, Roman Catholic, timber worker, and Catara Rafira, aged 28, Greek Catholic, from Brezoi.",
+    "node_ids": [
+      "P0439"
+    ],
+    "uncertain": false
+  },
+  {
+    "source": "Transylvania",
+    "row": 90,
+    "surname": "Zanvettori/Zanvettor",
+    "name": "Francesco",
+    "origin": "not recorded",
+    "destination": "Vesztény (Veștem), no. 242, Sibiu County, Austria-Hungary",
+    "occupation": "factory worker",
+    "date_evidence": "Arrival field: not recorded | Departure field: not recorded",
+    "source_reference": "Vesztény death records, 1910, no. 19",
+    "country": "",
+    "notes": "Husband of Habbenfelner Terézia, who died of pulmonary tuberculosis on 18 July 1910, aged 42. Literate informant of his wife's death.",
+    "node_ids": [
+      "P0439"
+    ],
+    "uncertain": false
+  }
+]

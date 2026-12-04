@@ -1,0 +1,21 @@
+const $=id=>document.getElementById(id),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const nodes=Object.fromEntries(DATA.nodes.map(n=>[n.id,n]));let filtered=[],page=0;const size=40;
+$('country').innerHTML+='<option value="">Country unresolved</option>'+[...new Set(DATA.nodes.map(n=>n.country).filter(Boolean))].sort().map(c=>'<option>'+esc(c)+'</option>').join('');
+$('occupation').innerHTML+=[...new Set(DATA.observations.map(r=>r.occupation).filter(Boolean))].sort().map(c=>'<option>'+esc(c)+'</option>').join('');
+function mode(){return $('mode').value}
+function places(r){return mode()==='edges'?[nodes[r.from],nodes[r.to]]:mode()==='records'?r.node_ids.map(id=>nodes[id]).filter(Boolean):[r]}
+function choose(){const corpus=$('corpus').value,relation=$('relation').value,country=$('country').value,status=$('status').value,q=$('q').value.toLowerCase(),occupation=$('occupation').value;
+ const rows=mode()==='edges'?DATA.edges:mode()==='records'?DATA.observations:DATA.nodes;
+ filtered=rows.filter(r=>{const ns=places(r);return(corpus==='all'||(r.source?r.source===corpus:r.sources.includes(corpus)))&&(relation==='all'||!r.relation||r.relation===relation)&&(country==='all'||ns.some(n=>n.country===country)||(mode()==='records'&&r.country===country))&&(status==='all'||(status==='uncertain'?ns.some(n=>n.status==='uncertain')||r.uncertain:ns.every(n=>n.status!=='uncertain')&&!r.uncertain))&&(mode()!=='records'||occupation==='all'||r.occupation===occupation)&&(!q||JSON.stringify([r,...ns]).toLowerCase().includes(q))});page=0;draw()}
+function headers(){return mode()==='edges'?['Origin / first place','Destination / second place','Relation','Corpus','Weight','Identification']:mode()==='records'?['Corpus / row','Person as recorded','Origin / birthplace','Residence / workplace / death place','Occupation as recorded','Date evidence']:['Place','Current country','Corpora','Identification','Coordinates']}
+function cells(r){return mode()==='edges'?[nodes[r.from].label,nodes[r.to].label,r.relation.replaceAll('_',' '),r.source,r.weight,r.uncertain?'uncertain':'no explicit uncertainty']:mode()==='records'?[r.source+' / '+r.row,[r.surname,r.name].filter(Boolean).join(', '),r.origin,r.destination,r.occupation,r.date_evidence]:[r.label,r.country||'unresolved',r.sources.join('; '),r.status,r.coords?r.coords.join(', '):'not available']}
+function draw(){
+ $('relation').disabled=mode()!=='edges';$('occupation').disabled=mode()!=='records';$('head').innerHTML='<tr>'+headers().map(h=>'<th>'+h+'</th>').join('')+'</tr>';
+ $('rows').innerHTML=filtered.slice(page*size,(page+1)*size).map((r,i)=>'<tr data-index="'+(page*size+i)+'" style="cursor:pointer">'+cells(r).map(v=>'<td>'+esc(v)+'</td>').join('')+'</tr>').join('');
+ $('count').textContent=filtered.length+' results'+(mode()==='edges'?' · '+filtered.reduce((s,r)=>s+r.weight,0)+' attestations':'');$('page').textContent='Page '+(page+1)+' of '+Math.max(1,Math.ceil(filtered.length/size));$('prev').disabled=page===0;$('next').disabled=(page+1)*size>=filtered.length;
+ $('rows').querySelectorAll('tr').forEach(tr=>tr.onclick=()=>{const r=filtered[+tr.dataset.index],ns=places(r);$('detail').innerHTML=(mode()==='records'?'<strong>Source observation</strong><br>'+esc(r.source_reference)+'<br>'+esc(r.notes)+'<hr>':'')+ns.map(n=>'<strong>'+esc(n.label)+'</strong><br>Original forms: '+esc(n.aliases.join('; '))+'<br>References: '+esc(n.refs.join('; '))).join('<hr>')+(mode()==='edges'?'<hr>Relation evidence: '+esc(r.refs.join('; ')):'')});
+}
+['mode','corpus','relation','country','status','occupation'].forEach(id=>$(id).onchange=choose);$('q').oninput=choose;
+$('prev').onclick=()=>{if(page>0){page--;draw()}};$('next').onclick=()=>{if((page+1)*size<filtered.length){page++;draw()}};
+$('reset').onclick=()=>{['corpus','relation','country','status','occupation'].forEach(id=>$(id).value='all');$('q').value='';choose()};
+$('download').onclick=()=>{const lines=filtered.map(cells);const csv='\ufeff'+[headers(),...lines].map(row=>row.map(v=>'"'+String(v??'').replaceAll('"','""')+'"').join(',')).join('\r\n');const url=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download='inwood_filtered_'+mode()+'.csv';a.click();URL.revokeObjectURL(url)};choose();
