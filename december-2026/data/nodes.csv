@@ -1,18 +1,18 @@
 ﻿id,label,country,status,sources,aliases,refs,latitude,longitude
-P0001,Pontebba,Italia,legacy_georeferenced,Moggio;Pontebba;Transylvania,"Pontebba;Pontebba, Province of Udine, Italy;Pontebba, Province of Udine, Italy (note: a reference to the Tolmezzo district – located in Carinthia, Austria-Hungary – appears, although the Austrian part of Pontebba, known as Pontafel, would have belonged to the Tarvis district).;Pontebba, Udine, Friuli-Venezia Giulia, 33016, Italia",Moggio row 127;Moggio row 30;Moggio row 95;N0001;Transylvania row 10;Transylvania row 16;Transylvania row 17;Transylvania row 2;Transylvania row 22;Transylvania row 29;Transylvania row 30;Transylvania row 31;Transylvania row 35;Transylvania row 4;Transylvania row 6;Transylvania row 66;Transylvania row 7,46.50732,13.30607
+P0001,Pontebba,Italia,legacy_georeferenced,Moggio;Pontebba;Transylvania;Dogna,"Pontebba;Pontebba, Province of Udine, Italy;Pontebba, Province of Udine, Italy (note: a reference to the Tolmezzo district – located in Carinthia, Austria-Hungary – appears, although the Austrian part of Pontebba, known as Pontafel, would have belonged to the Tarvis district).;Pontebba, Udine, Friuli-Venezia Giulia, 33016, Italia",Moggio row 127;Moggio row 30;Moggio row 95;N0001;Transylvania row 10;Transylvania row 16;Transylvania row 17;Transylvania row 2;Transylvania row 22;Transylvania row 29;Transylvania row 30;Transylvania row 31;Transylvania row 35;Transylvania row 4;Transylvania row 6;Transylvania row 66;Transylvania row 7;Dogna row 94,46.50732,13.30607
 P0002,Sedm Dvorů,Repubblica Ceca,legacy_georeferenced,Pontebba,"Sedm Dvorů, 793 05 Moravský Beroun, Czechia",N0002,49.776623,17.4382549
 P0003,St. Walburgen,Austria,legacy_georeferenced,Pontebba,"St. Walburgen, 9372 Eberstein, Austria",N0003,46.770649,14.561693
-P0004,Dogna,Italia,legacy_georeferenced,Moggio;Pontebba;Transylvania,"Dogna;Dogna, Province of Udine, Italy;Dogna, Udine, Friuli-Venezia Giulia, 33010, Italia",Moggio row 21;Moggio row 74;Moggio row 8;N0004;Transylvania row 19;Transylvania row 23;Transylvania row 24;Transylvania row 25;Transylvania row 46;Transylvania row 58;Transylvania row 67,46.44792,13.31483
+P0004,Dogna,Italia,legacy_georeferenced,Moggio;Pontebba;Transylvania;Dogna,"Dogna;Dogna, Province of Udine, Italy;Dogna, Udine, Friuli-Venezia Giulia, 33010, Italia",Moggio row 21;Moggio row 74;Moggio row 8;N0004;Transylvania row 19;Transylvania row 23;Transylvania row 24;Transylvania row 25;Transylvania row 46;Transylvania row 58;Transylvania row 67;Dogna row 6;Dogna row 7;Dogna row 8;Dogna row 9;Dogna row 10;Dogna row 11;Dogna row 12;Dogna row 13;Dogna row 14;Dogna row 15;Dogna row 16;Dogna row 18;Dogna row 20;Dogna row 21;Dogna row 22;Dogna row 23;Dogna row 24;Dogna row 25;Dogna row 26;Dogna row 27;Dogna row 28;Dogna row 29;Dogna row 30;Dogna row 31;Dogna row 32;Dogna row 33;Dogna row 34;Dogna row 35;Dogna row 36;Dogna row 37;Dogna row 38;Dogna row 39;Dogna row 40;Dogna row 41;Dogna row 42;Dogna row 43;Dogna row 44;Dogna row 45;Dogna row 46;Dogna row 47;Dogna row 48;Dogna row 49;Dogna row 50;Dogna row 51;Dogna row 52;Dogna row 53;Dogna row 54;Dogna row 55;Dogna row 56;Dogna row 57;Dogna row 58;Dogna row 59;Dogna row 60;Dogna row 61;Dogna row 62;Dogna row 63;Dogna row 64;Dogna row 65;Dogna row 66;Dogna row 67;Dogna row 68;Dogna row 69;Dogna row 70;Dogna row 71;Dogna row 72;Dogna row 73;Dogna row 74;Dogna row 75;Dogna row 76;Dogna row 77;Dogna row 78;Dogna row 79;Dogna row 80;Dogna row 81;Dogna row 82;Dogna row 83;Dogna row 84;Dogna row 85;Dogna row 86;Dogna row 87;Dogna row 88;Dogna row 90;Dogna row 91;Dogna row 92;Dogna row 93;Dogna row 95;Dogna row 96;Dogna row 97;Dogna row 98;Dogna row 99;Dogna row 100;Dogna row 101;Dogna row 102;Dogna row 103;Dogna row 104;Dogna row 105;Dogna row 106;Dogna row 107;Dogna row 108;Dogna row 109;Dogna row 111;Dogna row 112;Dogna row 113;Dogna row 114;Dogna row 115;Dogna row 118;Dogna row 119;Dogna row 120;Dogna row 121,46.44792,13.31483
 P0005,Galați,Romania,legacy_georeferenced,Pontebba,"Galați, Romania",N0005,45.4353208,28.0079945
 P0006,Hațeg,Romania,legacy_georeferenced,Pontebba,"Hațeg, Romania",N0006,45.6080983,22.9485072
-P0007,Nădrag,Romania,legacy_georeferenced,Pontebba,"Nădrag, Romania",N0007,45.6527576,22.1812494
+P0007,Nădrag,Romania,legacy_georeferenced,Pontebba;Dogna,"Nădrag, Romania;Nădrag",N0007;Dogna row 59,45.6527576,22.1812494
 P0008,Kötschach-Mauthen,Austria,legacy_georeferenced,Pontebba,"9640 Kötschach-Mauthen, Austria",N0008,46.6711385,12.9994368
 P0009,Fresach,Austria,legacy_georeferenced,Pontebba,"Fresach, Austria",N0009,46.7129432,13.6895821
 P0010,Tarcento,,legacy_georeferenced,Pontebba,"Tarcento, Udine, Friuli-Venezia Giulia, 33017, Italia",N0010,46.21381,13.22222
 P0011,Vorderberg,Austria,legacy_georeferenced,Pontebba,"8794 Vordernberg, Austria",N0011,47.48904779999999,14.9929158
 P0012,Văliug,Romania,legacy_georeferenced,Pontebba,"327415 Văliug, Romania",N0012,45.2255518,22.0291188
-P0013,Udine,Italia,legacy_georeferenced,Moggio;Pontebba,"33100 Udine, Province of Udine, Italy;Udine",Moggio row 168;Moggio row 178;Moggio row 227;Moggio row 29;Moggio row 31;Moggio row 40;Moggio row 43;Moggio row 59;Moggio row 6;Moggio row 67;Moggio row 71;Moggio row 81;Moggio row 91;Moggio row 98;N0013,46.0652851,13.2373414
-P0014,Vienna,Austria,legacy_georeferenced,Pontebba,"Neulerchenfeld, Wien, Austria",N0014,48.20707030000001,16.3327939
+P0013,Udine,Italia,legacy_georeferenced,Moggio;Pontebba;Dogna,"33100 Udine, Province of Udine, Italy;Udine",Moggio row 168;Moggio row 178;Moggio row 227;Moggio row 29;Moggio row 31;Moggio row 40;Moggio row 43;Moggio row 59;Moggio row 6;Moggio row 67;Moggio row 71;Moggio row 81;Moggio row 91;Moggio row 98;N0013;Dogna row 30;Dogna row 41;Dogna row 63;Dogna row 82,46.0652851,13.2373414
+P0014,Vienna,Austria,legacy_georeferenced,Pontebba;Dogna,"Neulerchenfeld, Wien, Austria;Vienna",N0014;Dogna row 19,48.20707030000001,16.3327939
 P0015,Schladming,Austria,legacy_georeferenced,Pontebba,"Schladming, Austria",N0015,47.3939887,13.6861309
 P0016,Voitsberg,Austria,legacy_georeferenced,Pontebba,"8570 Voitsberg, Austria",N0016,47.043268,15.153633
 P0017,Sachsenburg,Austria,legacy_georeferenced,Pontebba,"9751 Sachsenburg, Austria",N0017,46.8293641,13.353288
@@ -20,7 +20,7 @@ P0018,Gnesau,Austria,legacy_georeferenced,Pontebba,"9563 Gnesau, Austria",N0018,
 P0019,Pfaffenberg,Austria,legacy_georeferenced,Pontebba,"9821 Pfaffenberg, Austria",N0019,46.9288697,13.2321771
 P0020,Wald,Svizzera,legacy_georeferenced,Pontebba,"Wald, Switzerland",N0020,47.27713749999999,8.9155608
 P0021,Hamr,Repubblica Ceca,legacy_georeferenced,Pontebba,"Hamr, Czechia",N0021,48.9494057,14.913429
-P0022,Chiusaforte,Italia,legacy_georeferenced,Moggio;Pontebba,"33010 Chiusaforte, Province of Udine, Italy;Chiusaforte",Moggio row 192;Moggio row 51;Moggio row 59;Moggio row 72;N0022,46.4089224,13.3113946
+P0022,Chiusaforte,Italia,legacy_georeferenced,Moggio;Pontebba;Dogna,"33010 Chiusaforte, Province of Udine, Italy;Chiusaforte",Moggio row 192;Moggio row 51;Moggio row 59;Moggio row 72;N0022;Dogna row 17;Dogna row 23;Dogna row 42;Dogna row 51,46.4089224,13.3113946
 P0023,Brescia,Italia,legacy_georeferenced,Pontebba,"Brescia, Province of Brescia, Italy",N0023,45.5415526,10.2118019
 P0024,Sankt Michael im Lungau,Austria,legacy_georeferenced,Pontebba,"5582 Sankt Michael im Lungau, Austria",N0024,47.0960691,13.6369194
 P0025,Unterthölau,Germania,legacy_georeferenced,Pontebba,"Miedelmühle, Oberredwitz, Oberthölau, Marktredwitz, Landkreis Wunsiedel im Fichtelgebirge, Baviera, 95615, Germania",N0025,50.02969,12.07612
@@ -28,29 +28,29 @@ P0026,Ciucea,Romania,legacy_georeferenced,Pontebba,"407225 Ciucea, Romania",N002
 P0027,Vorderberg (Sankt Stefan im Gailtal),Austria,legacy_georeferenced,Pontebba,"Vorderberg, Gailtal, 9614, Austria",N0027,46.5753461,13.4954432
 P0028,Resia,Italia,legacy_georeferenced,Moggio;Pontebba,"Resia;Resia / Rezija, Udine, Friuli-Venezia Giulia, 33010, Italia",Moggio row 178;N0028,46.3739,13.3034
 P0029,Tury Remety,Ucraina,legacy_georeferenced,Pontebba,"Tur'i Remety, Zakarpattia Oblast, Ukraine, 89221",N0029,48.7131377,22.5959178
-P0030,San Gallo,Svizzera,legacy_georeferenced,Pontebba,"St Gallen, Switzerland",N0030,47.4244818,9.3767173
+P0030,San Gallo,Svizzera,legacy_georeferenced,Pontebba;Dogna,"St Gallen, Switzerland;San Gallo",N0030;Dogna row 60;Dogna row 108;Dogna row 121,47.4244818,9.3767173
 P0031,Neudorf Alsazia,,legacy_georeferenced,Pontebba,"Neudorf, Strasbourg, France",N0031,48.5148,7.7618
-P0032,Basilea,Svizzera,legacy_georeferenced,Pontebba,"Basel, Switzerland",N0032,47.5595986,7.5885761
+P0032,Basilea,Svizzera,legacy_georeferenced,Pontebba;Dogna,"Basel, Switzerland;Basilea",N0032;Dogna row 106,47.5595986,7.5885761
 P0033,Palmanova,Italia,legacy_georeferenced,Pontebba,"33057 Palmanova, Province of Udine, Italy",N0033,45.9067948,13.3100707
-P0034,Petroșani,Romania,legacy_georeferenced,Pontebba,"Petroșani, Romania",N0034,45.4088946,23.3754021
+P0034,Petroșani,Romania,legacy_georeferenced,Pontebba;Dogna,"Petroșani, Romania;Petroșani",N0034;Dogna row 12,45.4088946,23.3754021
 P0035,Magdalensberg,Austria,legacy_georeferenced,Pontebba,"9064 Magdalensberg, Austria",N0035,46.7242823,14.428711
 P0036,Cucerdea,Romania,legacy_georeferenced,Pontebba,"Cucerdea, Romania",N0036,46.4006357,24.2650039
 P0037,Wassen,Svizzera,legacy_georeferenced,Pontebba,"Wassen, Switzerland",N0037,46.7069939,8.599938400000001
 P0038,Faido,Svizzera,legacy_georeferenced,Pontebba,"Faido, Switzerland",N0038,46.47821769999999,8.8009636
 P0039,Heidelberg,Germania,legacy_georeferenced,Pontebba,"69 Heidelberg, Germany",N0039,49.3987524,8.6724335
 P0040,Mehadia,Romania,legacy_georeferenced,Pontebba,"327270 Mehadia, Romania",N0040,44.9038774,22.3640996
-P0041,Tolmezzo,Italia,legacy_georeferenced,Moggio;Pontebba,"33028 Tolmezzo, Province of Udine, Italy;Tolmezzo",Moggio row 130;N0041,46.4059105,13.0147625
+P0041,Tolmezzo,Italia,legacy_georeferenced,Moggio;Pontebba;Dogna,"33028 Tolmezzo, Province of Udine, Italy;Tolmezzo",Moggio row 130;N0041;Dogna row 20,46.4059105,13.0147625
 P0042,Rennweg,Austria,legacy_georeferenced,Pontebba,"Rennweg, Wien, Austria",N0042,48.1930888,16.3919994
 P0043,Torino,Italia,legacy_georeferenced,Pontebba,"Turin, Metropolitan City of Turin, Italy",N0043,45.0703155,7.6868552
 P0044,Cossila,Italia,legacy_georeferenced,Pontebba,"Cossila, 13900 Biella, Province of Biella, Italy",N0044,45.5775717,8.041680699999999
-P0045,Skole,Ucraina,legacy_georeferenced,Pontebba,"Skole, Skole Urban Hromada, Stryi Raion, Oblast' di Leopoli, 82600, Ucraina",N0045,49.0381,23.51383
+P0045,Skole,Ucraina,legacy_georeferenced,Pontebba;Dogna,"Skole, Skole Urban Hromada, Stryi Raion, Oblast' di Leopoli, 82600, Ucraina;Skole",N0045;Dogna row 100,49.0381,23.51383
 P0046,Venezia,Italia,legacy_georeferenced,Moggio;Pontebba,"Venezia;Venice, Metropolitan City of Venice, Italy",Moggio row 20;Moggio row 32;Moggio row 33;Moggio row 96;N0046,45.440379,12.3159547
 P0047,Pietratagliata,,legacy_georeferenced,Pontebba,"Pietratagliata, Pontebba, Udine, Friuli-Venezia Giulia, 33016, Italia",N0047,46.47943,13.29912
 P0048,Łużek Górny,Ucraina,legacy_georeferenced,Pontebba,"Verkhnii Luzhok, Strilky Rural Hromada, Sambir Raion, Oblast' di Leopoli, 82074, Ucraina",N0048,49.35997,23.01713
 P0049,Untervellach,Austria,legacy_georeferenced,Pontebba,"Untervellach, 9620, Austria",N0049,46.6274959,13.4153459
 P0050,Vieste,Italia,legacy_georeferenced,Pontebba,"71019 Vieste, Province of Foggia, Italy",N0050,41.8818815,16.1733917
 P0051,Preganziol,,legacy_georeferenced,Pontebba,"Preganziol, Treviso, Veneto, 31022, Italia",N0051,45.60276,12.23474
-P0052,Gemona del Friuli,Italia,legacy_georeferenced,Moggio;Pontebba,"33013 Gemona del Friuli, Province of Udine, Italy;Gemona;Gemona del Friuli",Moggio row 136;Moggio row 157;Moggio row 172;Moggio row 185;Moggio row 216;Moggio row 89;N0052,46.2743334,13.1258078
+P0052,Gemona del Friuli,Italia,legacy_georeferenced,Moggio;Pontebba;Dogna,"33013 Gemona del Friuli, Province of Udine, Italy;Gemona;Gemona del Friuli",Moggio row 136;Moggio row 157;Moggio row 172;Moggio row 185;Moggio row 216;Moggio row 89;N0052;Dogna row 15;Dogna row 58;Dogna row 104,46.2743334,13.1258078
 P0053,Iacobeni,Romania,legacy_georeferenced,Pontebba,"727315 Iacobeni, Romania",N0053,47.41975739999999,25.3053617
 P0054,Seckau,Austria,legacy_georeferenced,Pontebba,"8732 Seckau, Austria",N0054,47.2745711,14.7855551
 P0055,Viterbo,Italia,legacy_georeferenced,Pontebba,"01100 Viterbo, VT, Italy",N0055,42.4204278,12.1075465
@@ -59,7 +59,7 @@ P0057,Piemia,Austria,legacy_georeferenced,Pontebba,"Styria, Austria",N0057,,
 P0058,Grassenberg,Austria,legacy_georeferenced,Pontebba,"Gressenberg, Bad Schwanberg, Bezirk Deutschlandsberg, Stiria, 8541, Austria",N0058,46.80006,15.11674
 P0059,Gelnica,Slovacchia,legacy_georeferenced,Pontebba,"056 01 Gelnica, Slovakia",N0059,48.8518665,20.9333079
 P0060,Austria,,legacy_georeferenced,Pontebba,,N0060,,
-P0061,Raccolana,Italia,legacy_georeferenced,Pontebba,"Raccolana, Chiusaforte, Udine, Friuli-Venezia Giulia, 33010, Italia",N0061,46.40733,13.31406
+P0061,Raccolana,Italia,legacy_georeferenced,Pontebba;Dogna,"Raccolana, Chiusaforte, Udine, Friuli-Venezia Giulia, 33010, Italia;Raccolana",N0061;Dogna row 7;Dogna row 17,46.40733,13.31406
 P0062,Sankt Lorenzen im Mürztal,Austria,legacy_georeferenced,Pontebba,"Sankt Lorenzen im Mürztal, Austria",N0062,47.4831701,15.3695528
 P0063,Meidling,Austria,legacy_georeferenced,Pontebba,"Meidling, Meidling, Vienna, 1120, Austria",N0063,48.18342,16.32779
 P0064,Schewtschenkowe,Ucraina,legacy_georeferenced,Pontebba,"Shevchenkove, Vyhoda Settlement Hromada, Kalush Raion, Oblast' di Ivano-Frankivs'k, 77556, Ucraina",N0064,48.89988,23.92136
@@ -80,7 +80,7 @@ P0078,San Vito al Tagliamento,Italia,legacy_georeferenced,Pontebba,"33078 San Vi
 P0079,Treffen am Ossiacher See,Austria,legacy_georeferenced,Pontebba,"Treffen am Ossiacher See, Austria",N0079,46.6677914,13.8557152
 P0080,Ohaba Bistra,Romania,legacy_georeferenced,Pontebba,"Oțelu Roșu, Caraș-Severin, 325701, Romania",N0080,45.51667,22.35
 P0081,Caransebeș,Romania,legacy_georeferenced,Pontebba,"325400 Caransebeș, Romania",N0081,45.413619,22.2218641
-P0082,Vyžnycja,Ucraina,legacy_georeferenced,Pontebba,"Vyzhnytsia, Vyzhnytsia Urban Hromada, Vyzhnytsia Raion, Oblast' di Černivci, 59200, Ucraina",N0082,48.24766,25.18942
+P0082,Vyžnycja,Ucraina,legacy_georeferenced,Pontebba;Dogna,"Vyzhnytsia, Vyzhnytsia Urban Hromada, Vyzhnytsia Raion, Oblast' di Černivci, 59200, Ucraina;Vyžnycja",N0082;Dogna row 76,48.24766,25.18942
 P0083,Örményes,Romania,legacy_georeferenced,Pontebba,"327005 Armeniș, Romania",N0083,45.2096841,22.3091321
 P0084,Oțelu Roșu,Romania,legacy_georeferenced,Pontebba,"Oțelu Roșu, Romania",N0084,45.5164244,22.3528911
 P0085,Trapani,,legacy_georeferenced,Pontebba,"Trápani, Sicilia, 91100, Italia",N0085,38.0157,12.5134
@@ -93,7 +93,7 @@ P0091,Interneppo,,legacy_georeferenced,Pontebba,"Interneppo, Bordano, Udine, Fri
 P0092,Campagnola,Italia,legacy_georeferenced,Pontebba,"Via S. Pietro, 97, 33013 Gemona UD, Italy",N0092,46.2865784,13.1142302
 P0093,Cormons,Italia,legacy_georeferenced,Pontebba,"34071 Cormons, Province of Gorizia, Italy",N0093,45.9558594,13.4677301
 P0094,Fojnica,Bosnia Erzegovina,legacy_georeferenced,Pontebba,"71270 Fojnica, Bosnia and Herzegovina",N0094,43.9628433,17.8982875
-P0095,San Daniele del Friuli,Italia,legacy_georeferenced,Moggio;Pontebba,"33038 San Daniele del Friuli, Province of Udine, Italy;San Daniele del Friuli",Moggio row 143;Moggio row 93;N0095,46.1532477,13.0090332
+P0095,San Daniele del Friuli,Italia,legacy_georeferenced,Moggio;Pontebba;Dogna,"33038 San Daniele del Friuli, Province of Udine, Italy;San Daniele del Friuli",Moggio row 143;Moggio row 93;N0095;Dogna row 61,46.1532477,13.0090332
 P0096,Velykyi Bychkiv,Ucraina,legacy_georeferenced,Pontebba,"Velykyi Bychkiv, Zakarpattia Oblast, Ukraine",N0096,47.9691322,24.0065287
 P0097,Székul,Romania,legacy_georeferenced,Pontebba,"320005 Secu, Romania",N0097,45.2712461,21.9793796
 P0098,Fusine,Italia,legacy_georeferenced,Pontebba,"Fusine in Valromana, Tarvisio, Udine, Friuli-Venezia Giulia, 33018, Italia",N0098,46.49556,13.653
@@ -106,7 +106,7 @@ P0104,Judendorf,Austria,legacy_georeferenced,Moggio;Pontebba,"Judendorf;Warmbad-
 P0105,Malborghetto,Italia,legacy_georeferenced,Moggio;Pontebba,"Malborghetto;Piazza Palazzo Veneziano, 7, 33010 Malborghetto UD, Italy",Moggio row 52;N0105,46.50712739999999,13.4398008
 P0106,Castel Maggiore,Italia,legacy_georeferenced,Pontebba,"40013 Castel Maggiore, Metropolitan City of Bologna, Italy",N0106,44.5751454,11.363753
 P0107,Silberegg,Italia,legacy_georeferenced,Pontebba,"9321 Silberegg, Austria",N0107,46.85182,14.4909301
-P0108,Deva,Romania,legacy_georeferenced,Pontebba,"Deva, Romania",N0108,45.86625739999999,22.9143737
+P0108,Deva,Romania,legacy_georeferenced,Pontebba;Dogna,"Deva, Romania;Deva",N0108;Dogna row 57,45.86625739999999,22.9143737
 P0109,Lingolsheim,Francia,legacy_georeferenced,Pontebba,"Lingolsheim, France",N0109,48.554457,7.681749000000001
 P0110,Reana del Rojale,Italia,legacy_georeferenced,Pontebba,"33010 Reana del Rojale, Province of Udine, Italy",N0110,46.1443417,13.233455
 P0111,Berehomet,Ucraina,legacy_georeferenced,Pontebba,"Berehomet, Berehomet Settlement Hromada, Vyzhnytsia Raion, Oblast' di Černivci, 59233, Ucraina",N0111,48.16312,25.31061
@@ -117,10 +117,10 @@ P0115,Vânători-Neamț,Romania,legacy_georeferenced,Pontebba,"Vânători-Neamț
 P0116,Poitschach,Austria,legacy_georeferenced,Pontebba,"Poitschach, 9560 Feldkirchen in Kärnten, Austria",N0116,46.75185,14.09366
 P0117,Malaia,Romania,legacy_georeferenced,Pontebba,"Malaia, Romania",N0117,45.3519532,24.0440494
 P0118,Vyzhnytsia,Ucraina,legacy_georeferenced,Pontebba,"Vyzhnytsya, Chernivtsi Oblast, Ukraine",N0118,48.246534,25.186291
-P0119,Graz,Austria,legacy_georeferenced,Moggio;Pontebba,"Graz;Graz, Austria",Moggio row 10;Moggio row 100;Moggio row 129;Moggio row 201;Moggio row 86;Moggio row 99;N0119,47.0678961,15.4417305
+P0119,Graz,Austria,legacy_georeferenced,Moggio;Pontebba;Dogna,"Graz;Graz, Austria",Moggio row 10;Moggio row 100;Moggio row 129;Moggio row 201;Moggio row 86;Moggio row 99;N0119;Dogna row 97,47.0678961,15.4417305
 P0120,Belgrado,,legacy_georeferenced,Pontebba,"Belgrado, Central Serbia, Serbia",N0120,44.8194,20.4579
 P0121,Belgrado,Serbia,legacy_georeferenced,Pontebba,"Belgrade, Serbia",N0121,44.8125449,20.46123
-P0122,Klagenfurt,Austria,legacy_georeferenced,Moggio;Pontebba,"Klagenfurt;Klagenfurt am Wörthersee, Austria",Moggio row 109;Moggio row 114;Moggio row 131;Moggio row 141;Moggio row 15;Moggio row 17;Moggio row 174;Moggio row 195;N0122,46.625704,14.3137371
+P0122,Klagenfurt,Austria,legacy_georeferenced,Moggio;Pontebba;Dogna,"Klagenfurt;Klagenfurt am Wörthersee, Austria",Moggio row 109;Moggio row 114;Moggio row 131;Moggio row 141;Moggio row 15;Moggio row 17;Moggio row 174;Moggio row 195;N0122;Dogna row 118,46.625704,14.3137371
 P0123,Malaia,,legacy_georeferenced,Pontebba,"Mălaia, Vâlcea, 247335, Romania",N0123,45.35197,24.04401
 P0124,Leopoli,,legacy_georeferenced,Pontebba,"Leopoli, Oblast' di Leopoli, Ucraina",N0124,49.8431,24.0312
 P0125,Leopoli,Ucraina,legacy_georeferenced,Pontebba,"Lviv, Lviv Oblast, Ukraine, 79000",N0125,49.839683,24.029717
@@ -139,13 +139,13 @@ P0137,Venzone,,legacy_georeferenced,Pontebba,"Venzone, Udine, Friuli-Venezia Giu
 P0138,Venzone,Italia,legacy_georeferenced,Moggio;Pontebba,"33010 Venzone, Province of Udine, Italy;Venzone",Moggio row 145;N0138,46.33369769999999,13.139444
 P0139,Gura Putnei,Romania,legacy_georeferenced,Pontebba,"727456 Gura Putnei, Romania",N0139,47.8991975,25.5881174
 P0140,Völkendorf,,legacy_georeferenced,Pontebba,"Völkendorf, Villaco, Carinzia, 9500, Austria",N0140,46.6093,13.83419
-P0141,Friesach,Austria,legacy_georeferenced,Pontebba,"9360 Friesach, Austria",N0141,46.9514451,14.4116247
+P0141,Friesach,Austria,legacy_georeferenced,Pontebba;Dogna,"9360 Friesach, Austria;Friesach",N0141;Dogna row 29;Dogna row 79;Dogna row 119,46.9514451,14.4116247
 P0142,Judendorf,,legacy_georeferenced,Pontebba,"Judendorf, Warmbad-Judendorf, Villaco, Carinzia, 9500, Austria",N0142,46.59969,13.82346
 P0143,Edling,,legacy_georeferenced,Pontebba,,N0143,,
 P0144,Laglesie-San Leopoldo,Italia,legacy_georeferenced,Pontebba,"33016 Laglesie-San Leopoldo, Province of Udine, Italy",N0144,46.5086441,13.3482815
 P0145,Mukačevo,Ucraina,legacy_georeferenced,Pontebba,"Mukachevo, Zakarpattia Oblast, Ukraine, 89611",N0145,48.4493055,22.7117106
 P0146,Petrila,Romania,legacy_georeferenced,Pontebba,"Petrila, Romania",N0146,45.4437689,23.4093784
-P0147,Trieste,Italia,legacy_georeferenced,Pontebba,"Trieste, Province of Trieste, Italy",N0147,45.65083420000001,13.7674486
+P0147,Trieste,Italia,legacy_georeferenced,Pontebba;Dogna,"Trieste, Province of Trieste, Italy;Trieste",N0147;Dogna row 28;Dogna row 45;Dogna row 63;Dogna row 69;Dogna row 89,45.65083420000001,13.7674486
 P0148,Laideregg,Italia,legacy_georeferenced,Pontebba,"Laideregg, 5500 Bischofshofen, Austria",N0148,47.41338,13.19841
 P0149,Boldogfalva,Romania,legacy_georeferenced,Pontebba,"Sântămărie, Romania",N0149,46.2425975,24.1454649
 P0150,Mauterndorf,Austria,legacy_georeferenced,Pontebba,"5570 Mauterndorf, Austria",N0150,47.134432,13.6839228
@@ -166,7 +166,7 @@ P0164,Ghelința,Romania,legacy_georeferenced,Pontebba,"527090 Ghelința, Romania
 P0165,Žepče,,legacy_georeferenced,Pontebba,"Žepče, Zepce municipality, Zenica-Doboj Canton, Federazione di Bosnia ed Erzegovina, 72230, Bosnia ed Erzegovina",N0165,44.42325,18.03749
 P0166,Osovi,Bosnia Erzegovina,legacy_georeferenced,Pontebba,"Zenica-Doboj Canton, Bosnia and Herzegovina",N0166,44.2127109,18.1604625
 P0167,Timau,,legacy_georeferenced,Pontebba,"Timau, Paluzza, Udine, Friuli-Venezia Giulia, 33026, Italia",N0167,46.58265,13.00438
-P0168,Moggio Udinese,Italia,legacy_georeferenced,Moggio;Pontebba;Transylvania,"Moggio;Moggio Udinese, Italy;Moggio Udinese, Udine, Friuli-Venezia Giulia, 33015, Italia",Moggio row 10;Moggio row 100;Moggio row 101;Moggio row 102;Moggio row 103;Moggio row 104;Moggio row 105;Moggio row 106;Moggio row 107;Moggio row 108;Moggio row 109;Moggio row 11;Moggio row 111;Moggio row 112;Moggio row 113;Moggio row 114;Moggio row 115;Moggio row 116;Moggio row 117;Moggio row 118;Moggio row 119;Moggio row 12;Moggio row 121;Moggio row 122;Moggio row 123;Moggio row 124;Moggio row 125;Moggio row 126;Moggio row 127;Moggio row 128;Moggio row 129;Moggio row 13;Moggio row 130;Moggio row 131;Moggio row 132;Moggio row 133;Moggio row 134;Moggio row 135;Moggio row 136;Moggio row 137;Moggio row 138;Moggio row 139;Moggio row 14;Moggio row 140;Moggio row 141;Moggio row 142;Moggio row 143;Moggio row 144;Moggio row 145;Moggio row 146;Moggio row 15;Moggio row 150;Moggio row 151;Moggio row 152;Moggio row 153;Moggio row 154;Moggio row 155;Moggio row 156;Moggio row 157;Moggio row 159;Moggio row 16;Moggio row 160;Moggio row 161;Moggio row 162;Moggio row 163;Moggio row 166;Moggio row 167;Moggio row 168;Moggio row 169;Moggio row 17;Moggio row 170;Moggio row 171;Moggio row 172;Moggio row 173;Moggio row 174;Moggio row 175;Moggio row 176;Moggio row 177;Moggio row 178;Moggio row 179;Moggio row 18;Moggio row 180;Moggio row 181;Moggio row 184;Moggio row 185;Moggio row 186;Moggio row 187;Moggio row 188;Moggio row 19;Moggio row 190;Moggio row 191;Moggio row 192;Moggio row 193;Moggio row 194;Moggio row 195;Moggio row 197;Moggio row 198;Moggio row 199;Moggio row 20;Moggio row 200;Moggio row 201;Moggio row 202;Moggio row 203;Moggio row 204;Moggio row 205;Moggio row 206;Moggio row 207;Moggio row 208;Moggio row 21;Moggio row 210;Moggio row 211;Moggio row 212;Moggio row 213;Moggio row 214;Moggio row 215;Moggio row 216;Moggio row 219;Moggio row 22;Moggio row 220;Moggio row 221;Moggio row 222;Moggio row 223;Moggio row 224;Moggio row 225;Moggio row 226;Moggio row 227;Moggio row 228;Moggio row 23;Moggio row 24;Moggio row 25;Moggio row 26;Moggio row 27;Moggio row 28;Moggio row 29;Moggio row 31;Moggio row 32;Moggio row 33;Moggio row 34;Moggio row 35;Moggio row 36;Moggio row 37;Moggio row 38;Moggio row 39;Moggio row 40;Moggio row 41;Moggio row 42;Moggio row 43;Moggio row 44;Moggio row 45;Moggio row 46;Moggio row 47;Moggio row 48;Moggio row 49;Moggio row 50;Moggio row 51;Moggio row 53;Moggio row 54;Moggio row 55;Moggio row 56;Moggio row 57;Moggio row 58;Moggio row 59;Moggio row 60;Moggio row 61;Moggio row 62;Moggio row 63;Moggio row 64;Moggio row 65;Moggio row 66;Moggio row 67;Moggio row 68;Moggio row 69;Moggio row 7;Moggio row 71;Moggio row 72;Moggio row 73;Moggio row 74;Moggio row 75;Moggio row 76;Moggio row 78;Moggio row 79;Moggio row 8;Moggio row 80;Moggio row 81;Moggio row 82;Moggio row 83;Moggio row 84;Moggio row 85;Moggio row 86;Moggio row 87;Moggio row 88;Moggio row 89;Moggio row 9;Moggio row 90;Moggio row 91;Moggio row 92;Moggio row 93;Moggio row 94;Moggio row 95;Moggio row 96;Moggio row 97;Moggio row 98;Moggio row 99;N0168;Transylvania row 11,46.4095,13.196
+P0168,Moggio Udinese,Italia,legacy_georeferenced,Moggio;Pontebba;Transylvania;Dogna,"Moggio;Moggio Udinese, Italy;Moggio Udinese, Udine, Friuli-Venezia Giulia, 33015, Italia;Moggio Udinese",Moggio row 10;Moggio row 100;Moggio row 101;Moggio row 102;Moggio row 103;Moggio row 104;Moggio row 105;Moggio row 106;Moggio row 107;Moggio row 108;Moggio row 109;Moggio row 11;Moggio row 111;Moggio row 112;Moggio row 113;Moggio row 114;Moggio row 115;Moggio row 116;Moggio row 117;Moggio row 118;Moggio row 119;Moggio row 12;Moggio row 121;Moggio row 122;Moggio row 123;Moggio row 124;Moggio row 125;Moggio row 126;Moggio row 127;Moggio row 128;Moggio row 129;Moggio row 13;Moggio row 130;Moggio row 131;Moggio row 132;Moggio row 133;Moggio row 134;Moggio row 135;Moggio row 136;Moggio row 137;Moggio row 138;Moggio row 139;Moggio row 14;Moggio row 140;Moggio row 141;Moggio row 142;Moggio row 143;Moggio row 144;Moggio row 145;Moggio row 146;Moggio row 15;Moggio row 150;Moggio row 151;Moggio row 152;Moggio row 153;Moggio row 154;Moggio row 155;Moggio row 156;Moggio row 157;Moggio row 159;Moggio row 16;Moggio row 160;Moggio row 161;Moggio row 162;Moggio row 163;Moggio row 166;Moggio row 167;Moggio row 168;Moggio row 169;Moggio row 17;Moggio row 170;Moggio row 171;Moggio row 172;Moggio row 173;Moggio row 174;Moggio row 175;Moggio row 176;Moggio row 177;Moggio row 178;Moggio row 179;Moggio row 18;Moggio row 180;Moggio row 181;Moggio row 184;Moggio row 185;Moggio row 186;Moggio row 187;Moggio row 188;Moggio row 19;Moggio row 190;Moggio row 191;Moggio row 192;Moggio row 193;Moggio row 194;Moggio row 195;Moggio row 197;Moggio row 198;Moggio row 199;Moggio row 20;Moggio row 200;Moggio row 201;Moggio row 202;Moggio row 203;Moggio row 204;Moggio row 205;Moggio row 206;Moggio row 207;Moggio row 208;Moggio row 21;Moggio row 210;Moggio row 211;Moggio row 212;Moggio row 213;Moggio row 214;Moggio row 215;Moggio row 216;Moggio row 219;Moggio row 22;Moggio row 220;Moggio row 221;Moggio row 222;Moggio row 223;Moggio row 224;Moggio row 225;Moggio row 226;Moggio row 227;Moggio row 228;Moggio row 23;Moggio row 24;Moggio row 25;Moggio row 26;Moggio row 27;Moggio row 28;Moggio row 29;Moggio row 31;Moggio row 32;Moggio row 33;Moggio row 34;Moggio row 35;Moggio row 36;Moggio row 37;Moggio row 38;Moggio row 39;Moggio row 40;Moggio row 41;Moggio row 42;Moggio row 43;Moggio row 44;Moggio row 45;Moggio row 46;Moggio row 47;Moggio row 48;Moggio row 49;Moggio row 50;Moggio row 51;Moggio row 53;Moggio row 54;Moggio row 55;Moggio row 56;Moggio row 57;Moggio row 58;Moggio row 59;Moggio row 60;Moggio row 61;Moggio row 62;Moggio row 63;Moggio row 64;Moggio row 65;Moggio row 66;Moggio row 67;Moggio row 68;Moggio row 69;Moggio row 7;Moggio row 71;Moggio row 72;Moggio row 73;Moggio row 74;Moggio row 75;Moggio row 76;Moggio row 78;Moggio row 79;Moggio row 8;Moggio row 80;Moggio row 81;Moggio row 82;Moggio row 83;Moggio row 84;Moggio row 85;Moggio row 86;Moggio row 87;Moggio row 88;Moggio row 89;Moggio row 9;Moggio row 90;Moggio row 91;Moggio row 92;Moggio row 93;Moggio row 94;Moggio row 95;Moggio row 96;Moggio row 97;Moggio row 98;Moggio row 99;N0168;Transylvania row 11;Dogna row 34,46.4095,13.196
 P0169,Voineasa,,legacy_georeferenced,Pontebba,,N0169,,
 P0170,Voineasa,Romania,legacy_georeferenced,Pontebba,"Voineasa, Olt, Romania",N0170,45.4148,23.9639
 P0171,Săvădisla,Romania,legacy_georeferenced,Pontebba,"407505 Săvădisla, Romania",N0171,46.6747139,23.453722
@@ -214,12 +214,12 @@ P0212,Orsago,,legacy_georeferenced,Pontebba,"Orsago, Treviso, Veneto, 31010, Ita
 P0213,Gorizia,Italia,legacy_georeferenced,Pontebba,"34170 Gorizia, Province of Gorizia, Italy",N0213,45.9400855,13.6203249
 P0214,Katszeg,,legacy_georeferenced,Pontebba,,N0214,,
 P0215,Latisana,,legacy_georeferenced,Pontebba,"Latisana, Udine, Friuli-Venezia Giulia, 33053, Italia",N0215,45.7783,12.9955
-P0216,Roma,Italia,legacy_georeferenced,Pontebba,"Rome, Metropolitan City of Rome Capital, Italy",N0216,41.8967068,12.4822025
+P0216,Roma,Italia,legacy_georeferenced,Pontebba;Dogna,"Rome, Metropolitan City of Rome Capital, Italy;Roma",N0216;Dogna row 48;Dogna row 77,41.8967068,12.4822025
 P0217,Embach,Austria,legacy_georeferenced,Pontebba,"5651 Embach, Austria",N0217,47.29018,13.00194
 P0218,Madonna degli Angeli,,legacy_georeferenced,Pontebba,,N0218,,
 P0219,Parigi,Francia,legacy_georeferenced,Pontebba,"Paris, France",N0219,48.8575475,2.3513765
 P0220,Pirano,Slovenia,legacy_georeferenced,Pontebba,"Piran, Slovenia",N0220,45.528319,13.5682895
-P0221,Brașov,Romania,legacy_georeferenced,Pontebba,"Brașov, Romania",N0221,45.6426802,25.5887252
+P0221,Brașov,Romania,legacy_georeferenced,Pontebba;Dogna,"Brașov, Romania;Brașov",N0221;Dogna row 105;Dogna row 110;Dogna row 122,45.6426802,25.5887252
 P0222,Belovo,Bulgaria,legacy_georeferenced,Pontebba,"Belovo, Bulgaria",N0222,42.2147479,24.0180793
 P0223,Tablat,Svizzera,legacy_georeferenced,Pontebba,"Tablat, 9016 St Gallen, Switzerland",N0223,47.436384,9.418607
 P0224,Badia Polesine,Italia,legacy_georeferenced,Pontebba,"Badia Polesine, Province of Rovigo, Italy",N0224,45.092988,11.4930528
@@ -241,7 +241,7 @@ P0239,Elizabeth,Stati Uniti d'America,legacy_georeferenced,Pontebba,"Elizabeth, 
 P0240,Tramoitschig,,legacy_georeferenced,Pontebba,"Tramoitschig, Markstein, Feldkirchen in Kärnten, Bezirk Feldkirchen, Carinzia, 9560, Austria",N0240,46.69367,14.1043
 P0241,Algringen,,legacy_georeferenced,Pontebba,"Algrange, Thionville, Moselle, Grande Est, Francia metropolitana, 57440, Francia",N0241,49.3574,6.04609
 P0242,Innerteuchen,Austria,legacy_georeferenced,Pontebba,"9543 Innerteuchen, Austria",N0242,46.73244,13.93253
-P0243,Feldkirchen,Austria,legacy_georeferenced,Moggio;Pontebba,"Feldkirchen;Feldkirchen, Austria",Moggio row 151;Moggio row 152;Moggio row 208;N0243,46.7221,14.09563
+P0243,Feldkirchen,Austria,legacy_georeferenced,Moggio;Pontebba;Dogna,"Feldkirchen;Feldkirchen, Austria",Moggio row 151;Moggio row 152;Moggio row 208;N0243;Dogna row 81;Dogna row 84;Dogna row 102,46.7221,14.09563
 P0244,Tarvisio,Italia,legacy_georeferenced,Pontebba,"Via Valcanale, 33018 Tarvisio UD, Italy",N0244,46.5011958,13.5002806
 P0245,Neulassig,Austria,legacy_georeferenced,Pontebba,"Neulassing, Selzthal, Bezirk Liezen, Austria",N0245,47.54606,14.30596
 P0246,Percoto,,legacy_georeferenced,Pontebba,"Percoto, Pavia di Udine, Udine, Friuli-Venezia Giulia, 33050, Italia",N0246,45.97425,13.32264
@@ -271,7 +271,7 @@ P0269,Pordenone,,provisional,Moggio,Pordenone,Moggio row 34,,
 P0270,Polcenigo,Italia,provisional,Moggio,Polcenigo,Moggio row 34,,
 P0271,Ostbach,Austria,uncertain,Moggio,Ostbach,Moggio row 35,,
 P0272,Bruckmühl,Germania,provisional,Moggio,Bruckmühl,Moggio row 36,,
-P0273,Celje,Slovenia,provisional,Moggio,Celje,Moggio row 37,,
+P0273,Celje,Slovenia,provisional,Moggio;Dogna,Celje,Moggio row 37;Dogna row 73,,
 P0274,Landl,Austria,provisional,Moggio,Landl,Moggio row 38,,
 P0275,Pleolye,Bosnia ed Erzegovina,uncertain,Moggio,Pleolye,Moggio row 39,,
 P0276,Zoločiv,Ucraina,provisional,Moggio,Zoločiv,Moggio row 41,,
@@ -279,29 +279,29 @@ P0277,Schloßberg,Austria,provisional,Moggio,Schloßberg,Moggio row 42,,
 P0278,Knittelfeld,Austria,provisional,Moggio,Knittelfeld,Moggio row 44,,
 P0279,Steinakirchen am Forst,Austria,provisional,Moggio,Steinakirchen am Forst,Moggio row 45,,
 P0280,Feldkirchen in Kärnten,Austria,provisional,Moggio,Feldkirchen in Kärnten,Moggio row 46,,
-P0281,Sofia,Bulgaria,provisional,Moggio,Sofia,Moggio row 111;Moggio row 120;Moggio row 146;Moggio row 47,,
+P0281,Sofia,Bulgaria,provisional,Moggio;Dogna,Sofia,Moggio row 111;Moggio row 120;Moggio row 146;Moggio row 47;Dogna row 85,,
 P0282,Erlau,Ungheria,provisional,Moggio,Erlau,Moggio row 48,,
 P0283,Caserta,,provisional,Moggio,Caserta,Moggio row 49,,
 P0284,Caserta,Italia,provisional,Moggio,Caserta,Moggio row 49,,
 P0285,Važec,Slovacchia,provisional,Moggio,Važec,Moggio row 50,,
 P0286,Aflenz Kurort,Austria,provisional,Moggio,Aflenz Kurort,Moggio row 53,,
-P0287,Pontafel,Italia,provisional,Moggio,Pontafel,Moggio row 54,,
+P0287,Pontafel,Italia,provisional,Moggio;Dogna,Pontafel,Moggio row 54;Dogna row 56;Dogna row 88;Dogna row 95,,
 P0288,Schela Cladovei,Romania,provisional,Moggio,Schela Cladovei,Moggio row 55,,
 P0289,Neuhaus,Austria,provisional,Moggio,Neuhaus,Moggio row 101;Moggio row 56,,
 P0290,Feistritz im Rosental,Austria,provisional,Moggio,Feistritz im Rosental,Moggio row 57,,
 P0291,Ouled Rahmoune,Algeria,provisional,Moggio,Ouled Rahmoune,Moggio row 58,,
 P0292,Fluntern,Svizzera,provisional,Moggio,Fluntern,Moggio row 60,,
 P0293,Bilek,Repubblica Ceca,uncertain,Moggio,Bilek,Moggio row 61,,
-P0294,Kapfenberg,Austria,provisional,Moggio,Kapfenberg,Moggio row 62,,
+P0294,Kapfenberg,Austria,provisional,Moggio;Dogna,Kapfenberg,Moggio row 62;Dogna row 40,,
 P0295,Gräbern-Prebl,Austria,provisional,Moggio,Gräbern-Prebl,Moggio row 63,,
 P0296,Leutschach an der Weinstraße,Austria,provisional,Moggio,Leutschach an der Weinstraße,Moggio row 64,,
 P0297,Sankt Marein im Mürztal,Austria,provisional,Moggio,Sankt Marein im Mürztal,Moggio row 65,,
 P0298,Trofaiach,Austria,provisional,Moggio,Trofaiach,Moggio row 117;Moggio row 66,,
 P0299,Miskolc,Ungheria,provisional,Moggio,Miskolc,Moggio row 68,,
-P0300,Leoben,Austria,provisional,Moggio,Leoben,Moggio row 69,,
+P0300,Leoben,Austria,provisional,Moggio;Dogna,Leoben,Moggio row 69;Dogna row 9;Dogna row 35,,
 P0301,Finkenstein am Faaker See,,provisional,Moggio,Finkenstein am Faaker See,Moggio row 70,,
 P0302,Finkenstein am Faaker See,Austria,provisional,Moggio,Finkenstein am Faaker See,Moggio row 125;Moggio row 70,,
-P0303,Tiffen,Austria,provisional,Moggio,Tiffen,Moggio row 102;Moggio row 103;Moggio row 104;Moggio row 105;Moggio row 204;Moggio row 205;Moggio row 72;Moggio row 84,,
+P0303,Tiffen,Austria,provisional,Moggio;Dogna,Tiffen,Moggio row 102;Moggio row 103;Moggio row 104;Moggio row 105;Moggio row 204;Moggio row 205;Moggio row 72;Moggio row 84;Dogna row 111,,
 P0304,Čačak,Serbia,uncertain,Moggio,Čačak,Moggio row 73,,
 P0305,Bučač,Ucraina,provisional,Moggio,Bučač,Moggio row 75,,
 P0306,Mürzzuschlag,Austria,provisional,Moggio,Mürzzuschlag,Moggio row 76,,
@@ -331,7 +331,7 @@ P0329,Fidenza,Italia,provisional,Moggio,Fidenza,Moggio row 119,,
 P0330,Sofia,,provisional,Moggio,Sofia,Moggio row 120,,
 P0331,Daruvar,Croazia,provisional,Moggio,Daruvar,Moggio row 121,,
 P0332,Resiutta,Italia,provisional,Moggio,Resiutta,Moggio row 122;Moggio row 138,,
-P0333,Bruck an der Mur,Austria,provisional,Moggio,Bruck an der Mur,Moggio row 123;Moggio row 226,,
+P0333,Bruck an der Mur,Austria,provisional,Moggio;Dogna,Bruck an der Mur,Moggio row 123;Moggio row 226;Dogna row 87,,
 P0334,Aussel,,uncertain,Moggio,Aussel,Moggio row 124,,
 P0335,Costanza,Romania,provisional,Moggio,Costanza,Moggio row 126,,
 P0336,Giaffa,Israle,provisional,Moggio,Giaffa,Moggio row 128,,
@@ -342,10 +342,10 @@ P0340,Atene,Grecia,provisional,Moggio,Atene,Moggio row 134;Moggio row 171;Moggio
 P0341,Ptuj,Slovenia,provisional,Moggio,Ptuj,Moggio row 135,,
 P0342,Glarona,Svizzera,provisional,Moggio,Glarona,Moggio row 139,,
 P0343,Riesbach,,provisional,Moggio,Riesbach,Moggio row 140,,
-P0344,Zurigo,Svizzera,provisional,Moggio,Zurigo,Moggio row 140;Moggio row 150;Moggio row 163,,
+P0344,Zurigo,Svizzera,provisional,Moggio;Dogna,Zurigo,Moggio row 140;Moggio row 150;Moggio row 163;Dogna row 109;Dogna row 120,,
 P0345,Obodnica Donja,Bosnia ed Erzegovina,provisional,Moggio,Obodnica Donja,Moggio row 142;Moggio row 220;Moggio row 224,,
 P0346,San Daniele del Friuli,,provisional,Moggio,San Daniele del Friuli,Moggio row 143,,
-P0347,Bucarest,Romania,provisional,Moggio,Bucarest,Moggio row 144;Moggio row 217,,
+P0347,Bucarest,Romania,provisional,Moggio;Dogna,Bucarest,Moggio row 144;Moggio row 217;Dogna row 98;Dogna row 114,,
 P0348,Venzone,,provisional,Moggio,Venzone,Moggio row 145,,
 P0349,Villach,Austria,provisional,Moggio,Villacco;Villach,Moggio row 153;Moggio row 169;Moggio row 206,,
 P0350,Lamia,Grecia,provisional,Moggio,Lamia,Moggio row 154,,
@@ -375,15 +375,15 @@ P0373,Ebersdorf,Austria,provisional,Moggio,Ebersdorf,Moggio row 186,,
 P0374,Burgruine Prägrad,Austria,provisional,Moggio,Burgruine Prägrad,Moggio row 187,,
 P0375,Tschwarzen,Austria,provisional,Moggio,Tschwarzen,Moggio row 188,,
 P0376,Pernegg an der Mur,,provisional,Moggio,Pernegg an der Mur,Moggio row 189,,
-P0377,Pernegg an der Mur,Austria,provisional,Moggio,Pernegg an der Mur,Moggio row 189,,
+P0377,Pernegg an der Mur,Austria,provisional,Moggio;Dogna,Pernegg an der Mur,Moggio row 189;Dogna row 93,,
 P0378,Venzon,Italia,provisional,Moggio,Venzon,Moggio row 190,,
 P0379,Heilbronn,Germania,provisional,Moggio,Heilbronn,Moggio row 191,,
-P0380,Scheifling,Austria,provisional,Moggio,Scheifling,Moggio row 193,,
+P0380,Scheifling,Austria,provisional,Moggio;Dogna,Scheifling,Moggio row 193;Dogna row 116;Dogna row 117,,
 P0381,Ruse,Bulgaria,provisional,Moggio,Ruse,Moggio row 194;Moggio row 215,,
 P0382,Limberg,,provisional,Moggio,Limberg,Moggio row 196,,
 P0383,Sankt Urban,Austria,provisional,Moggio,Sankt Urban,Moggio row 196,,
 P0384,Kirchbach,Austria,provisional,Moggio,Kirchbach,Moggio row 197,,
-P0385,Langenwang,Austria,provisional,Moggio,Langenwang,Moggio row 198,,
+P0385,Langenwang,Austria,provisional,Moggio;Dogna,Langenwang,Moggio row 198;Dogna row 101,,
 P0386,Dřevěné Mlýny,Repubblica Ceca,provisional,Moggio,Dřevěné Mlýny,Moggio row 199,,
 P0387,Mengeš,Slovenia,provisional,Moggio,Mengeš,Moggio row 200,,
 P0388,Rottenmann,Austria,provisional,Moggio,Rottenmann,Moggio row 202,,
@@ -413,7 +413,7 @@ P0411,Montaione,Italia,provisional,Transylvania,"Montaione, Province of Florence
 P0412,Milan,Italia,provisional,Transylvania,"Milan, Italy",Transylvania row 50,,
 P0413,Longarone,Italia,provisional,Transylvania,"Longarone, Province of Belluno, Italy",Transylvania row 52,,
 P0414,Riuszád (Rîul Sadului),Romania,provisional,Transylvania,"Riuszád (Rîul Sadului), Sibiu County, Austria-Hungary;newborn - Riuszád (Rîul Sadului), Bucsecs Mountain, Sibiu County, Austria-Hungary;newborn - Riuszád (Rîul Sadului), Sibiu County, Austria-Hungary",Transylvania row 55;Transylvania row 56;Transylvania row 57;Transylvania row 60;Transylvania row 62;Transylvania row 63;Transylvania row 66;Transylvania row 69;Transylvania row 71;Transylvania row 72;Transylvania row 75;Transylvania row 76,,
-P0415,Paluzza,Italia,provisional,Transylvania,"Paluzza, Province of Udine, Italy",Transylvania row 57,,
+P0415,Paluzza,Italia,provisional,Transylvania;Dogna,"Paluzza, Province of Udine, Italy;Paluzza",Transylvania row 57;Dogna row 62,,
 P0416,Resinár (Rășinari)-Riuszád (Rîul Sadului) no. 175,Romania,provisional,Transylvania,"Resinár (Rășinari)-Riuszád (Rîul Sadului) no. 175, Sibiu County, Austria-Hungary",Transylvania row 58,,
 P0417,"""Guggio""",Italia,uncertain,Transylvania,"""Guggio"", Province of ""Aveno"" (reading uncertain), Italy",Transylvania row 59,,
 P0418,Vesztény II. district,Romania,provisional,Transylvania,"Vesztény II. district, Sibiu County, Austria-Hungary",Transylvania row 59;Transylvania row 64,,
@@ -438,3 +438,53 @@ P0436,Favaro,Italia,provisional,Transylvania,"Favaro, Province of Venezia, Italy
 P0437,Riuszád (Rîul Sadului) settlement,Romania,provisional,Transylvania,"Riuszád (Rîul Sadului) settlement, Sibiu County, Austria-Hungary",Transylvania row 86,,
 P0438,Czód (Sadu) no. 212,Romania,provisional,Transylvania,"4-month-old infant - Czód (Sadu) no. 212, Sibiu County, Austria-Hungary",Transylvania row 87,,
 P0439,Vesztény (Veștem),Romania,provisional,Transylvania,"Vesztény (Veștem), Sibiu County, Romania;Vesztény (Veștem), no. 242, Sibiu County, Austria-Hungary;newborn - Vesztény (Veștem), Sibiu County, Romania",Transylvania row 88;Transylvania row 89;Transylvania row 90,,
+P0440,Bogovađa,Serbia,uncertain,Dogna,Bogovađa,Dogna row 6,,
+P0441,Gaeta,Italia,provisional,Dogna,Gaeta,Dogna row 8,,
+P0442,Micheldorf,Austria,provisional,Dogna,Micheldorf,Dogna row 10,,
+P0443,Liemberg,Austria,provisional,Dogna,Liemberg,Dogna row 11;Dogna row 86;Dogna row 91,,
+P0444,Tuchów,Polonia,provisional,Dogna,Tuchów,Dogna row 13,,
+P0445,Ettendorf,Austria,provisional,Dogna,Ettendorf,Dogna row 14;Dogna row 27,,
+P0446,Gmünd in Kärnten,Austria,provisional,Dogna,Gmünd in Kärnten,Dogna row 16,,
+P0447,Linz,Austria,uncertain,Dogna,Linz,Dogna row 17,,
+P0448,Stall,Austria,provisional,Dogna,Stall,Dogna row 18,,
+P0449,Deutsch-Griffen,Austria,provisional,Dogna,Deutsch-Griffen,Dogna row 21,,
+P0450,Schüttbach,Austria,provisional,Dogna,Schüttbach,Dogna row 22,,
+P0451,Barize,Polonia,uncertain,Dogna,Barize,Dogna row 24,,
+P0452,Eisenerz,Austria,provisional,Dogna,Eisenerz,Dogna row 25;Dogna row 68,,
+P0453,Göss,Austria,provisional,Dogna,Göss,Dogna row 26,,
+P0454,Martijanec,Croazia,provisional,Dogna,Martijanec,Dogna row 31,,
+P0455,Gams,Austria,provisional,Dogna,Gams,Dogna row 32,,
+P0456,Slovenj Gradec,Slovenia,provisional,Dogna,Slovenj Gradec,Dogna row 33,,
+P0457,Spittal an der Drau,Austria,provisional,Dogna,Spittal an der Drau,Dogna row 36;Dogna row 103,,
+P0458,Sebeșu,Romania,provisional,Dogna,Sebeșu,Dogna row 37,,
+P0459,Rădăuți,Romania,provisional,Dogna,Rădăuți,Dogna row 38,,
+P0460,Techelsberg am Wörther See,Austria,provisional,Dogna,Techelsberg am Wörther See,Dogna row 39,,
+P0461,Turi Remety,Ucraina,provisional,Dogna,Turi Remety,Dogna row 43,,
+P0462,Cluj-Napoca,Romania,provisional,Dogna,Cluj-Napoca,Dogna row 44,,
+P0463,Mszana Dolna,Polonia,provisional,Dogna,Mszana Dolna,Dogna row 46,,
+P0464,Dordolla,Italia,provisional,Dogna,Dordolla,Dogna row 47,,
+P0465,Kryvorivnya,Ucraina,provisional,Dogna,Kryvorivnya,Dogna row 49,,
+P0466,Palermo,Italia,provisional,Dogna,Palermo,Dogna row 50,,
+P0467,Siret,Romania,provisional,Dogna,Siret,Dogna row 52;Dogna row 53,,
+P0468,Oberzeiring,Austria,provisional,Dogna,Oberzeiring,Dogna row 54;Dogna row 55;Dogna row 75;Dogna row 83,,
+P0469,Timau,Italia,provisional,Dogna,Timau,Dogna row 62,,
+P0470,Dordolla,,provisional,Dogna,Dordolla,Dogna row 64,,
+P0471,Seckau,Austria,uncertain,Dogna,Seckau,Dogna row 65,,
+P0472,Roveredo,Italia,provisional,Dogna,Roveredo,Dogna row 66,,
+P0473,Costa da Presa,Italia,uncertain,Dogna,Costa da Presa,Dogna row 67,,
+P0474,Garanas,Austria,provisional,Dogna,Garanas,Dogna row 70,,
+P0475,Valvasone,,provisional,Dogna,Valvasone,Dogna row 71,,
+P0476,Valvasone,Italia,provisional,Dogna,Valvasone,Dogna row 71,,
+P0477,Verkhnia Rozhanka,Ucraina,provisional,Dogna,Verkhnia Rozhanka,Dogna row 72,,
+P0478,Deutschfeistritz,Austria,provisional,Dogna,Deutschfeistritz,Dogna row 74,,
+P0479,Šumiac,Slovacchia,provisional,Dogna,Šumiac,Dogna row 78,,
+P0480,Campoformido,Italia,provisional,Dogna,Campoformido,Dogna row 80,,
+P0481,Kötelach,Austria,uncertain,Dogna,Kötelach,Dogna row 90,,
+P0482,Öblarn,Austria,provisional,Dogna,Öblarn,Dogna row 92,,
+P0483,Damasco,Siria,provisional,Dogna,Damasco,Dogna row 94,,
+P0484,Stift Viktring,Austria,provisional,Dogna,Stift Viktring,Dogna row 96,,
+P0485,Eberndorf,Austria,provisional,Dogna,Eberndorf,Dogna row 99,,
+P0486,Köflach,Austria,provisional,Dogna,Köflach,Dogna row 107,,
+P0487,Aifersdorf,Austria,provisional,Dogna,Aifersdorf,Dogna row 112,,
+P0488,Tolone,Francia,provisional,Dogna,Tolone,Dogna row 113,,
+P0489,Roman,Romania,provisional,Dogna,Roman,Dogna row 115,,

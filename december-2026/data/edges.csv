@@ -465,3 +465,107 @@ P0004,P0424,origin_to_workplace_or_residence,Transylvania,1,False,Transylvania r
 P0425,P0426,origin_to_workplace_or_residence,Transylvania,1,True,Transylvania row 68
 P0427,P0414,origin_to_workplace_or_residence,Transylvania,1,False,Transylvania row 69
 P0436,P0437,origin_to_workplace_or_residence,Transylvania,1,False,Transylvania row 86
+P0004,P0440,birth_to_death,Dogna,1,True,Dogna row 6
+P0004,P0061,birth_to_death,Dogna,1,False,Dogna row 7
+P0004,P0004,birth_to_residence,Dogna,7,False,Dogna row 7;Dogna row 15;Dogna row 23;Dogna row 34;Dogna row 64;Dogna row 104;Dogna row 105
+P0004,P0061,residence_to_death,Dogna,1,False,Dogna row 7
+P0004,P0441,birth_to_death,Dogna,1,False,Dogna row 8
+P0004,P0300,birth_to_death,Dogna,2,False,Dogna row 9;Dogna row 35
+P0004,P0442,birth_to_death,Dogna,1,False,Dogna row 10
+P0004,P0443,birth_to_death,Dogna,3,False,Dogna row 11;Dogna row 86;Dogna row 91
+P0004,P0034,birth_to_death,Dogna,1,False,Dogna row 12
+P0004,P0444,birth_to_death,Dogna,1,False,Dogna row 13
+P0004,P0445,birth_to_death,Dogna,2,False,Dogna row 14;Dogna row 27
+P0004,P0052,birth_to_death,Dogna,3,False,Dogna row 15;Dogna row 58;Dogna row 104
+P0004,P0052,residence_to_death,Dogna,2,False,Dogna row 15;Dogna row 104
+P0004,P0446,birth_to_death,Dogna,1,False,Dogna row 16
+P0061,P0447,birth_to_death,Dogna,1,True,Dogna row 17
+P0061,P0022,birth_to_residence,Dogna,1,False,Dogna row 17
+P0022,P0447,residence_to_death,Dogna,1,True,Dogna row 17
+P0004,P0448,birth_to_death,Dogna,1,False,Dogna row 18
+P0004,P0041,birth_to_death,Dogna,1,False,Dogna row 20
+P0004,P0041,birth_to_residence,Dogna,1,False,Dogna row 20
+P0041,P0041,residence_to_death,Dogna,1,False,Dogna row 20
+P0004,P0449,birth_to_death,Dogna,1,False,Dogna row 21
+P0004,P0450,birth_to_death,Dogna,1,False,Dogna row 22
+P0004,P0022,birth_to_death,Dogna,3,False,Dogna row 23;Dogna row 42;Dogna row 51
+P0004,P0022,residence_to_death,Dogna,1,False,Dogna row 23
+P0004,P0451,birth_to_death,Dogna,1,True,Dogna row 24
+P0004,P0452,birth_to_death,Dogna,2,False,Dogna row 25;Dogna row 68
+P0004,P0453,birth_to_death,Dogna,1,False,Dogna row 26
+P0004,P0147,birth_to_death,Dogna,3,False,Dogna row 28;Dogna row 45;Dogna row 69
+P0004,P0141,birth_to_death,Dogna,3,False,Dogna row 29;Dogna row 79;Dogna row 119
+P0004,P0013,birth_to_death,Dogna,3,False,Dogna row 30;Dogna row 41;Dogna row 82
+P0004,P0454,birth_to_death,Dogna,1,False,Dogna row 31
+P0004,P0455,birth_to_death,Dogna,1,False,Dogna row 32
+P0004,P0456,birth_to_death,Dogna,1,False,Dogna row 33
+P0004,P0168,birth_to_death,Dogna,1,False,Dogna row 34
+P0004,P0168,residence_to_death,Dogna,1,False,Dogna row 34
+P0004,P0457,birth_to_death,Dogna,2,False,Dogna row 36;Dogna row 103
+P0004,P0458,birth_to_death,Dogna,1,False,Dogna row 37
+P0004,P0459,birth_to_death,Dogna,1,False,Dogna row 38
+P0004,P0460,birth_to_death,Dogna,1,False,Dogna row 39
+P0004,P0294,birth_to_death,Dogna,1,False,Dogna row 40
+P0004,P0461,birth_to_death,Dogna,1,False,Dogna row 43
+P0004,P0462,birth_to_death,Dogna,1,False,Dogna row 44
+P0004,P0463,birth_to_death,Dogna,1,False,Dogna row 46
+P0004,P0464,birth_to_death,Dogna,1,False,Dogna row 47
+P0004,P0216,birth_to_death,Dogna,2,False,Dogna row 48;Dogna row 77
+P0004,P0465,birth_to_death,Dogna,1,False,Dogna row 49
+P0004,P0466,birth_to_death,Dogna,1,False,Dogna row 50
+P0004,P0467,birth_to_death,Dogna,2,False,Dogna row 52;Dogna row 53
+P0004,P0468,birth_to_death,Dogna,4,False,Dogna row 54;Dogna row 55;Dogna row 75;Dogna row 83
+P0004,P0287,birth_to_death,Dogna,3,False,Dogna row 56;Dogna row 88;Dogna row 95
+P0004,P0108,birth_to_death,Dogna,1,False,Dogna row 57
+P0004,P0007,birth_to_death,Dogna,1,False,Dogna row 59
+P0004,P0030,birth_to_death,Dogna,3,False,Dogna row 60;Dogna row 108;Dogna row 121
+P0004,P0030,birth_to_residence,Dogna,2,False,Dogna row 60;Dogna row 108
+P0030,P0030,residence_to_death,Dogna,2,False,Dogna row 60;Dogna row 108
+P0004,P0095,birth_to_death,Dogna,1,False,Dogna row 61
+P0415,P0469,birth_to_death,Dogna,1,False,Dogna row 62
+P0415,P0004,birth_to_residence,Dogna,1,False,Dogna row 62
+P0004,P0469,residence_to_death,Dogna,1,False,Dogna row 62
+P0147,P0013,birth_to_death,Dogna,1,False,Dogna row 63
+P0147,P0004,birth_to_residence,Dogna,1,False,Dogna row 63
+P0004,P0013,residence_to_death,Dogna,1,False,Dogna row 63
+P0004,P0470,birth_to_death,Dogna,1,False,Dogna row 64
+P0004,P0470,residence_to_death,Dogna,1,False,Dogna row 64
+P0004,P0471,birth_to_death,Dogna,1,True,Dogna row 65
+P0004,P0472,birth_to_death,Dogna,1,False,Dogna row 66
+P0004,P0473,birth_to_death,Dogna,1,True,Dogna row 67
+P0004,P0474,birth_to_death,Dogna,1,False,Dogna row 70
+P0004,P0476,birth_to_death,Dogna,1,False,Dogna row 71
+P0004,P0475,birth_to_residence,Dogna,1,False,Dogna row 71
+P0475,P0476,residence_to_death,Dogna,1,False,Dogna row 71
+P0004,P0477,birth_to_death,Dogna,1,False,Dogna row 72
+P0004,P0273,birth_to_death,Dogna,1,False,Dogna row 73
+P0004,P0478,residence_to_death,Dogna,1,False,Dogna row 74
+P0004,P0082,birth_to_death,Dogna,1,False,Dogna row 76
+P0004,P0479,birth_to_death,Dogna,1,False,Dogna row 78
+P0004,P0480,birth_to_death,Dogna,1,False,Dogna row 80
+P0004,P0243,birth_to_death,Dogna,3,False,Dogna row 81;Dogna row 84;Dogna row 102
+P0004,P0281,birth_to_death,Dogna,1,False,Dogna row 85
+P0004,P0333,birth_to_death,Dogna,1,False,Dogna row 87
+P0147,P0147,birth_to_death,Dogna,1,False,Dogna row 89
+P0004,P0481,birth_to_death,Dogna,1,True,Dogna row 90
+P0004,P0482,birth_to_death,Dogna,1,False,Dogna row 92
+P0004,P0377,birth_to_death,Dogna,1,False,Dogna row 93
+P0001,P0483,birth_to_death,Dogna,1,False,Dogna row 94
+P0004,P0484,birth_to_death,Dogna,1,False,Dogna row 96
+P0004,P0119,birth_to_death,Dogna,1,False,Dogna row 97
+P0004,P0347,birth_to_death,Dogna,2,False,Dogna row 98;Dogna row 114
+P0004,P0485,birth_to_death,Dogna,1,False,Dogna row 99
+P0004,P0045,birth_to_death,Dogna,1,False,Dogna row 100
+P0004,P0385,birth_to_death,Dogna,1,False,Dogna row 101
+P0004,P0221,birth_to_death,Dogna,1,False,Dogna row 105
+P0004,P0221,residence_to_death,Dogna,1,False,Dogna row 105
+P0004,P0032,birth_to_death,Dogna,1,False,Dogna row 106
+P0004,P0486,birth_to_death,Dogna,1,False,Dogna row 107
+P0004,P0344,birth_to_death,Dogna,2,False,Dogna row 109;Dogna row 120
+P0221,P0221,birth_to_death,Dogna,2,False,Dogna row 110;Dogna row 122
+P0004,P0303,birth_to_death,Dogna,1,False,Dogna row 111
+P0004,P0487,birth_to_death,Dogna,1,False,Dogna row 112
+P0004,P0488,birth_to_death,Dogna,1,False,Dogna row 113
+P0004,P0489,birth_to_death,Dogna,1,False,Dogna row 115
+P0380,P0380,birth_to_death,Dogna,2,False,Dogna row 116;Dogna row 117
+P0004,P0122,birth_to_death,Dogna,1,False,Dogna row 118

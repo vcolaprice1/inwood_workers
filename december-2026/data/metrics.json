@@ -1,40 +1,40 @@
 {
   "All": {
-    "nodes": 375,
-    "directed_pairs": 383,
-    "typed_links": 383,
-    "weight": 612,
-    "weak_components": 20,
-    "largest_component": 335,
-    "density": 0.0027308377896613193,
+    "nodes": 418,
+    "directed_pairs": 458,
+    "typed_links": 458,
+    "weight": 716,
+    "weak_components": 18,
+    "largest_component": 382,
+    "density": 0.0026275630213532524,
     "top": [
       {
         "place": "Pontebba",
-        "strength": 337
+        "strength": 338
       },
       {
         "place": "Moggio Udinese",
-        "strength": 183
+        "strength": 184
+      },
+      {
+        "place": "Dogna",
+        "strength": 114
       },
       {
         "place": "Udine",
-        "strength": 60
+        "strength": 64
+      },
+      {
+        "place": "Gemona del Friuli",
+        "strength": 18
       },
       {
         "place": "Oțelu Roșu",
         "strength": 17
       },
       {
-        "place": "Gemona del Friuli",
-        "strength": 15
-      },
-      {
         "place": "Nădrag",
-        "strength": 13
-      },
-      {
-        "place": "Dogna",
-        "strength": 13
+        "strength": 14
       },
       {
         "place": "Zernyefűrész (Mikes factory colony)",
@@ -42,11 +42,11 @@
       },
       {
         "place": "Graz",
-        "strength": 10
+        "strength": 11
       },
       {
         "place": "Klagenfurt",
-        "strength": 9
+        "strength": 10
       }
     ]
   },
@@ -148,6 +148,57 @@
       },
       {
         "place": "Dogna",
+        "strength": 3
+      }
+    ]
+  },
+  "Dogna": {
+    "nodes": 77,
+    "directed_pairs": 75,
+    "typed_links": 75,
+    "weight": 104,
+    "weak_components": 3,
+    "largest_component": 73,
+    "density": 0.01281613123718387,
+    "top": [
+      {
+        "place": "Dogna",
+        "strength": 101
+      },
+      {
+        "place": "Trieste",
+        "strength": 4
+      },
+      {
+        "place": "Udine",
+        "strength": 4
+      },
+      {
+        "place": "Oberzeiring",
+        "strength": 4
+      },
+      {
+        "place": "Liemberg",
+        "strength": 3
+      },
+      {
+        "place": "Gemona del Friuli",
+        "strength": 3
+      },
+      {
+        "place": "Chiusaforte",
+        "strength": 3
+      },
+      {
+        "place": "Friesach",
+        "strength": 3
+      },
+      {
+        "place": "Pontafel",
+        "strength": 3
+      },
+      {
+        "place": "San Gallo",
         "strength": 3
       }
     ]
